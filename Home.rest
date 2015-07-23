@@ -525,24 +525,36 @@ Install Symfony tool
 
     symfony new dev 2.7.2
 
-cd /d/_WORK/projects/dev
-composer update --prefer-source
+.. code:: bash
+
+    cd /d/_WORK/projects/dev
+    composer update --prefer-source
 
 
 ==============================================================================================================
 
 
 # Client Side
-~/.ssh/config
->>>>>>>>>
-Host 192.168.0.8
-    Port 5022
-<<<<<<<<<
 
-git clone git@192.168.0.8:/var/git/vhosts/dev /d/_WORK/projects/tmp
+.. code:: bash
 
-mv /d/_WORK/projects/tmp/.git /d/_WORK/projects/dev
-rm -Rf /d/_WORK/projects/tmp
+    ~/.ssh/config
+
+*File content:*
+
+    ::
+
+        Host 192.168.0.8
+            Port 5022
+
+.. code:: bash
+
+    git clone git@192.168.0.8:/var/git/vhosts/dev /d/_WORK/projects/tmp
+
+.. code:: bash
+
+    mv /d/_WORK/projects/tmp/.git /d/_WORK/projects/dev
+    rm -Rf /d/_WORK/projects/tmp
 
 
 ==============================================================================================================
@@ -552,10 +564,13 @@ rm -Rf /d/_WORK/projects/tmp
 # Create PhpStorm project from source
 # Install and activate symfony and annotation plugin 
 .gitignore
-append >>>>>>>>>
-/.idea/
-/composer.lock
-<<<<<<<<<
+
+*Append to configuration file:*
+
+    ::
+
+        /.idea/
+        /composer.lock
 
 # add, commit, push
 
@@ -564,11 +579,16 @@ append >>>>>>>>>
 
 
 # Server side
-cd /var/www/vhosts/dev
-sudo setfacl -R -m u:"www-data":rwX app/cache app/logs
-sudo setfacl -dR -m u:"www-data":rwX app/cache app/logs
 
-sudo composer update --prefer-source
+.. code:: bash
+
+    cd /var/www/vhosts/dev
+    sudo setfacl -R -m u:"www-data":rwX app/cache app/logs
+    sudo setfacl -dR -m u:"www-data":rwX app/cache app/logs
+
+.. code:: bash
+
+    sudo composer update --prefer-source
 
 
 ==============================================================================================================
