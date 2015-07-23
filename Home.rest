@@ -63,21 +63,20 @@ Restart network
 
         dev
 
-```bash
-sudo service hostname restart
-```
+.. code:: bash
 
-```bash
-sudo hostname
-```
+    sudo service hostname restart
 
-```bash
-sudo hostname -f
-```
+Both should show dev now
+
+.. code:: bash
+
+    sudo hostname
+    sudo hostname -f
 
 
 Install updates and reboot
------------------------
+--------------------------
 
 ```bash
 sudo apt-get update
