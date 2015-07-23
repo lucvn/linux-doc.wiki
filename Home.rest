@@ -1,7 +1,7 @@
 Docs
 ====
 
-install ubuntu 14 (LTS)
+Install ubuntu 14 (LTS)
 -----------------------
 
 ```bash
