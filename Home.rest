@@ -485,13 +485,21 @@ Install git
 
 
 # Client Side
+
 # Install PHP
+
 # Run laters installer then replace the folder with latest source
+
 # extension_dir = "ext"
+
 # extension=php_pdo_sqlite.dll
+
 # extension=php_curl.dll
+
 # extension=php_openssl.dll
+
 # date.timezone = Europe/Bucharest
+
 # Install VC11 http://www.microsoft.com/en-us/download/details.aspx?id=30679
 
 
@@ -561,8 +569,11 @@ Install Symfony tool
 
 
 # Client Side
+
 # Create PhpStorm project from source
+
 # Install and activate symfony and annotation plugin 
+
 .gitignore
 
 *Append to configuration file:*
