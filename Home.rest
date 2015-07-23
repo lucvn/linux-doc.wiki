@@ -417,25 +417,28 @@ Install git
     exit
 
 
-==============================================================================================================
-
-
 # Client Side
-ssh-keygen -t rsa -C "lucianvoinea@ymail.com"
-cat ~/.ssh/id_rsa.pub | ssh -p 5022 git@192.168.0.8 'cat >> .ssh/authorized_keys'
 
-
-==============================================================================================================
+.. code:: bash
+    ssh-keygen -t rsa -C "lucianvoinea@ymail.com"
+    cat ~/.ssh/id_rsa.pub | ssh -p 5022 git@192.168.0.8 'cat >> .ssh/authorized_keys'
 
 
 # Server Side
 # Remove git password and shell
-sudo passwd -d git
+.. code:: bash
 
-sudo nano /etc/passwd
-append >>>>>>>>>
-git:x:1001:1001:,,,:/home/git:/usr/bin/git-shell
-<<<<<<<<<
+    sudo passwd -d git
+
+.. code:: bash
+
+    sudo nano /etc/passwd
+
+*Append to configuration file:*
+
+    ::
+
+        git:x:1001:1001:,,,:/home/git:/usr/bin/git-shell
 
 
 ==============================================================================================================
