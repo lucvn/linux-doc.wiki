@@ -288,10 +288,17 @@ Install webserver
    
         </Directory>
 
-sudo a2ensite dev
-sudo a2dissite 000-default
-sudo service apache2 restart
-#sudo nano /etc/apache2/apache2.conf
+.. code:: bash
+
+    sudo a2ensite dev
+    sudo a2dissite 000-default
+    sudo service apache2 restart
+
+Location for main configuration file
+
+.. code:: bash
+
+    sudo nano /etc/apache2/apache2.conf
 
 
 ==============================================================================================================
