@@ -16,13 +16,28 @@ sudo nano /etc/network/interfaces
     gateway 192.168.0.1
     dns-nameservers 192.168.0.1
 
+```bash
 sudo ifdown eth0 && sudo ifup eth0
+```
 
+```bash
 sudo nano /etc/hosts
+
+```bash
 sudo nano /etc/hostname
+```
+
+```bash
 sudo service hostname restart
+```
+
+```bash
 sudo hostname
+```
+
+```bash
 sudo hostname -f
+```
 
 
 ==============================================================================================================
