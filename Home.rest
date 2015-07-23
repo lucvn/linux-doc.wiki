@@ -177,7 +177,11 @@ You don't need it to configure a secure system, and it usually causes more probl
     sudo apt-get remove apparmor apparmor-utils
 
 
-sudo apt-get install ntp ntpdate
+Synchronize the system clock with a NTP (network time protocol) server over the Internet
+
+.. code:: bash
+
+    sudo apt-get install ntp ntpdate
 
 
 ==============================================================================================================
