@@ -3,8 +3,10 @@ Docs
 
 install ubuntu 14 (LTS)
 -----------------------
-.. code-block:: bash
-    sudo nano /etc/network/interfaces::
+
+```bash
+sudo nano /etc/network/interfaces::
+```
 
 iface eth0 inet static
 address 192.168.0.8
