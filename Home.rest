@@ -12,7 +12,6 @@ Configure network and hostname
 Update network configuration to use a static IP address
 
     .. code:: bash
-        :linenos:
 
         sudo nano /etc/network/interfaces
 
