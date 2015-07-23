@@ -16,8 +16,7 @@ Install ubuntu 14 (LTS)
     gateway 192.168.0.1
     dns-nameservers 192.168.0.1
 ..
-
-    Block quote 5.
+    *Block* quote 5.
 
 ```bash
 sudo ifdown eth0 && sudo ifup eth0
