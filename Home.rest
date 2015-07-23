@@ -4,7 +4,9 @@ Copy/Paste Linux Install
 Install ubuntu 14 (LTS)
 -----------------------
 
-```bash sudo nano /etc/network/interfaces```
+```bash
+sudo nano /etc/network/interfaces
+```
 ::
     iface eth0 inet static
     address 192.168.0.8
@@ -61,26 +63,35 @@ sudo reboot
 
 ==============================================================================================================
 
-
+```bash
 sudo apt-get install openssh-server
+```
+
+```bash
 sudo nano /etc/ssh/sshd_config
-edit >>>>>>>>>
-Port 5022
-PermitRootLogin no
-ChallengeResponseAuthentication no
+```
 
-KerberosAuthentication no
-PasswordAuthentication yes
-PubkeyAuthentication yes
+edit
+::
+    Port 5022
+    PermitRootLogin no
+    ChallengeResponseAuthentication no
 
-append >>>>>>>>>
-MaxAuthTries 2
-UseDNS no
-GSSAPIAuthentication no
-RSAAuthentication no
-RhostsRSAAuthentication no
-<<<<<<<<<
+    KerberosAuthentication no
+    PasswordAuthentication yes
+    PubkeyAuthentication yes
+
+append
+::
+    MaxAuthTries 2
+    UseDNS no
+    GSSAPIAuthentication no
+    RSAAuthentication no
+    RhostsRSAAuthentication no
+
+```bash
 sudo service ssh restart
+```
 
 
 ==============================================================================================================
