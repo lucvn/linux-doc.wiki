@@ -9,7 +9,8 @@ Follow the wizard :wink:
 Configure network and hostname
 ------------------------------
 
-### Update network configuration to use a static IP address
+Update network configuration to use a static IP address
+~~~~~~~~~~~~~~~~~~~~~~
 
 .. code:: bash
 
