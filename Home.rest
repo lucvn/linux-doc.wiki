@@ -15,6 +15,7 @@ Update network configuration to use a static IP address
 
     sudo nano /etc/network/interfaces
 
+asd
     .. code:: ini
 
         iface eth0 inet static
