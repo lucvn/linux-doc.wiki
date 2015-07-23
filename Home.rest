@@ -15,8 +15,6 @@ Update network configuration to use a static IP address
 
     sudo nano /etc/network/interfaces
 
-**
-
 *File content:*
 
     ::
