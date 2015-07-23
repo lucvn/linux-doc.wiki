@@ -10,8 +10,8 @@ Generate databases and users
 
 .. code:: bash
 
-    CREATE USER 'dev'@'localhost' IDENTIFIED BY '';
-    GRANT ALL PRIVILEGES ON dev.* TO 'dev'@'localhost' WITH GRANT OPTION;
+    CREATE USER 'dev'@'127.0.0.1' IDENTIFIED BY '';
+    GRANT ALL PRIVILEGES ON dev.* TO 'dev'@'127.0.0.1' WITH GRANT OPTION;
 
 .. code:: bash
 
@@ -20,8 +20,8 @@ Generate databases and users
 
 .. code:: bash
 
-    # CREATE USER 'dev_generator'@'localhost' IDENTIFIED BY '';
-    # GRANT ALL PRIVILEGES ON *.* TO 'dev_generator'@'localhost' WITH GRANT OPTION;
+    # CREATE USER 'dev_generator'@'127.0.0.1' IDENTIFIED BY '';
+    # GRANT ALL PRIVILEGES ON *.* TO 'dev_generator'@'127.0.0.1' WITH GRANT OPTION;
 
 .. code:: bash
 
