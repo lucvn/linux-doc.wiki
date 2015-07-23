@@ -185,6 +185,7 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 
 
 Install MySQL
+-------------
 
 .. code:: bash
 
@@ -195,7 +196,6 @@ Install MySQL
 
     sudo nano /etc/mysql/conf.d/dev.cnf
 
->>>>>>>>>
 [mysqld]
 
 #The server's default character set.
@@ -209,7 +209,7 @@ port=5306
 
 # Disable DNS lookup
 skip-name-resolve
-<<<<<<<<<
+
 sudo service mysql restart
 #sudo netstat -tapln
 
