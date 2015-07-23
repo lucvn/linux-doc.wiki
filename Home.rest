@@ -196,22 +196,33 @@ Install MySQL
 
     sudo nano /etc/mysql/conf.d/dev.cnf
 
-[mysqld]
+*File content:*
 
-#The server's default character set.
-character-set-server=utf8
+    ::
 
-#The server's default collation.
-collation-server=utf8_general_ci
+        [mysqld]
 
-# Change default port
-port=5306
+        #The server's default character set.
+        character-set-server=utf8
 
-# Disable DNS lookup
-skip-name-resolve
+        #The server's default collation.
+        collation-server=utf8_general_ci
 
-sudo service mysql restart
-#sudo netstat -tapln
+        # Change default port
+        port=5306
+
+        # Disable DNS lookup
+        skip-name-resolve
+
+.. code:: bash
+
+    sudo service mysql restart
+
+Check is MySQL is using the corect port
+
+.. code:: bash
+
+    sudo netstat -tapln
 
 
 ==============================================================================================================
