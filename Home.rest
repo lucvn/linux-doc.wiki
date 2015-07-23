@@ -310,28 +310,35 @@ Install PHP and modules
     sudo apt-get install libapache2-mod-php5 php5 php5-mysql php5-imap php5-intl php5-mcrypt php5-xdebug php5-apcu php5-curl
 
 
-sudo php5enmod mcrypt
+.. code:: bash
 
-sudo nano /etc/php5/mods-available/dev.ini
->>>>>>>>>
-; DEV configuration
-; priority=40
+    sudo php5enmod mcrypt
 
-session.name = __utnd
-date.timezone = Europe/Bucharest
+.. code:: bash
+    sudo nano /etc/php5/mods-available/dev.ini
 
-short_open_tag = Off
-magic_quotes_gpc = Off
-register_globals = Off
-session.autostart = Off
+*File content:*
 
-expose_php = Off
+    .. code:: ini
 
-max_execution_time = 30
-max_input_time = 30
+        ; DEV configuration
+        ; priority=40
 
-xdebug.max_nesting_level = 250
-<<<<<<<<<
+        session.name = __utnd
+        date.timezone = Europe/Bucharest
+
+        short_open_tag = Off
+        magic_quotes_gpc = Off
+        register_globals = Off
+        session.autostart = Off
+
+        expose_php = Off
+
+        max_execution_time = 30
+        max_input_time = 30
+
+        xdebug.max_nesting_level = 250
+
 sudo php5enmod dev
 
 sudo nano /etc/php5/mods-available/apcu.ini
