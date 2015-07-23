@@ -348,7 +348,7 @@ Install PHP and modules
     sudo nano /etc/php5/mods-available/apcu.ini
 
 
-*Append to file:*
+*Append to configuration file:*
 
     .. code:: ini
 
