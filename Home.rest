@@ -22,6 +22,7 @@ sudo ifdown eth0 && sudo ifup eth0
 
 ```bash
 sudo nano /etc/hosts
+```
 
 ```bash
 sudo nano /etc/hostname
