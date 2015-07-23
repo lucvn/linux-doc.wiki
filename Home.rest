@@ -53,9 +53,15 @@ Restart network
         ff02::1 ip6-allnodes
         ff02::2 ip6-allrouters
 
-```bash
-sudo nano /etc/hostname
-```
+.. code:: bash
+
+    sudo nano /etc/hostname
+
+*File content:*
+
+    ::
+
+        dev
 
 ```bash
 sudo service hostname restart
