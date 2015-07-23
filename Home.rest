@@ -225,59 +225,69 @@ Check is MySQL is using the corect port
     sudo netstat -tapln
 
 
-==============================================================================================================
+Install webserver
+-----------------
+
+.. code:: bash
+
+    sudo apt-get install apache2
+
+.. code:: bash
+
+    sudo nano /etc/apache2/sites-available/dev.conf
 
 
-sudo apt-get install apache2
-sudo nano /etc/apache2/sites-available/dev.conf
->>>>>>>>>
-ServerName dev
+*File content:*
 
-<VirtualHost *:80>
-	ServerAdmin webmaster@localhost
-	DocumentRoot /var/www/vhosts/dev/web
-	ErrorLog ${APACHE_LOG_DIR}/dev-error.log
-	CustomLog ${APACHE_LOG_DIR}/dev-access.log combined
-</VirtualHost>
+    ::
 
-<Directory "/var/www/vhosts/dev/web">
+        ServerName dev
 
-	Options FollowSymlinks
-	AllowOverride None
-	Require all granted
+        <VirtualHost *:80>
+        	ServerAdmin webmaster@localhost
+        	DocumentRoot /var/www/vhosts/dev/web
+        	ErrorLog ${APACHE_LOG_DIR}/dev-error.log
+        	CustomLog ${APACHE_LOG_DIR}/dev-access.log combined
+        </VirtualHost>
 
-	DirectoryIndex app.php
+        <Directory "/var/www/vhosts/dev/web">
 
-	<IfModule mod_negotiation.c>
-		Options -MultiViews
-	</IfModule>
+        	Options FollowSymlinks
+        	AllowOverride None
+        	Require all granted
 
-	<IfModule mod_rewrite.c>
-		RewriteEngine On
+        	DirectoryIndex app.php
 
-		RewriteCond %{REQUEST_URI}::$1 ^(/.+)/(.*)::\2$
-		RewriteRule ^(.*) - [E=BASE:%1]
+        	<IfModule mod_negotiation.c>
+	        	Options -MultiViews
+        	</IfModule>
 
-		RewriteCond %{HTTP:Authorization} .
-		RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+        	<IfModule mod_rewrite.c>
+        		RewriteEngine On
 
-		RewriteCond %{ENV:REDIRECT_STATUS} ^$
-		RewriteRule ^app\.php(?:/(.*)|$) %{ENV:BASE}/$1 [R=301,L]
+        		RewriteCond %{REQUEST_URI}::$1 ^(/.+)/(.*)::\2$
+        		RewriteRule ^(.*) - [E=BASE:%1]
 
-		RewriteCond %{REQUEST_FILENAME} -f
-		RewriteRule ^ - [L]
+        		RewriteCond %{HTTP:Authorization} .
+        		RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
 
-		RewriteRule ^ %{ENV:BASE}/app.php [L]
-	</IfModule>
+        		RewriteCond %{ENV:REDIRECT_STATUS} ^$
+        		RewriteRule ^app\.php(?:/(.*)|$) %{ENV:BASE}/$1 [R=301,L]
 
-	<IfModule !mod_rewrite.c>
-		<IfModule mod_alias.c>
-			RedirectMatch 302 ^/$ /app.php/
-		</IfModule>
-	</IfModule>
+        		RewriteCond %{REQUEST_FILENAME} -f
+        		RewriteRule ^ - [L]
+
+        		RewriteRule ^ %{ENV:BASE}/app.php [L]
+        	</IfModule>
+
+        	<IfModule !mod_rewrite.c>
+        		<IfModule mod_alias.c>
+        			RedirectMatch 302 ^/$ /app.php/
+        		</IfModule>
+        	</IfModule>
    
-</Directory>
-<<<<<<<<<
+        </Directory>
+
 sudo a2ensite dev
 sudo a2dissite 000-default
 sudo service apache2 restart
