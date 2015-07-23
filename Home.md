@@ -11,6 +11,8 @@ broadcast 192.168.0.255
 gateway 192.168.0.1
 dns-nameservers 192.168.0.1
 ``
+::
+
 sudo ifdown eth0 && sudo ifup eth0
 
 sudo nano /etc/hosts
