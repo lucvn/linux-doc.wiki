@@ -339,23 +339,38 @@ Install PHP and modules
 
         xdebug.max_nesting_level = 250
 
-sudo php5enmod dev
+.. code:: bash
 
-sudo nano /etc/php5/mods-available/apcu.ini
-append >>>>>>>>>
-apc.enabled=1
-apc.enable_cli=0
-apc.shm_size = 32M
-apc.enable_opcode_cache=0
-<<<<<<<<<
+    sudo php5enmod dev
 
-sudo nano /etc/php5/mods-available/opcache.ini
-append >>>>>>>>>
-opcache.memory_consumption=512
-opcache.max_accelerated_files=50000
-<<<<<<<<<
+.. code:: bash
 
-sudo service apache2 restart
+    sudo nano /etc/php5/mods-available/apcu.ini
+
+
+*Append to file:*
+
+    .. code:: ini
+
+        apc.enabled=1
+        apc.enable_cli=0
+        apc.shm_size = 32M
+        apc.enable_opcode_cache=0
+
+.. code:: bash
+
+    sudo nano /etc/php5/mods-available/opcache.ini
+
+*Append to file:*
+
+    .. code:: ini
+
+        opcache.memory_consumption=512
+        opcache.max_accelerated_files=50000
+
+.. code:: bash
+
+    sudo service apache2 restart
 
 
 ==============================================================================================================
