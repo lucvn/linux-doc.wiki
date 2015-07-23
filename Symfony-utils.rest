@@ -61,3 +61,7 @@ Useful commands
 .. code:: bash
 
     sudo /usr/local/bin/phpunit -c app
+
+.. code:: bash
+
+    git push origin master -f
