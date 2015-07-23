@@ -18,4 +18,10 @@ Node js
     sudo npm install -g inherits
     sudo npm install -g gulp
 
-sudo npm install --save-dev gulp
+.. code:: bash
+
+    sudo npm install --save-dev gulp
+
+.. code:: bash
+
+    sudo npm install --save-dev normalize.css
