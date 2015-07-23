@@ -398,17 +398,23 @@ Install git
 
     sudo apt-get install git
 
-sudo adduser git
-sudo passwd git
+.. code:: bash
 
-su git
-cd
-mkdir .ssh
-touch .ssh/authorized_keys
-chmod 700 .ssh
-chmod 640 .ssh/authorized_keys
+    sudo adduser git
+    sudo passwd git
 
-exit
+.. code:: bash
+
+    su git
+    cd
+    mkdir .ssh
+    touch .ssh/authorized_keys
+    chmod 700 .ssh
+    chmod 640 .ssh/authorized_keys
+
+.. code:: bash
+
+    exit
 
 
 ==============================================================================================================
