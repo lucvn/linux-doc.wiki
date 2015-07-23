@@ -373,21 +373,29 @@ Install PHP and modules
     sudo service apache2 restart
 
 
-==============================================================================================================
+Enable firewall
+---------------
 
+.. code:: bash
 
-sudo ufw enable
-sudo ufw allow 5022
-sudo ufw default deny
+    sudo ufw enable
+    sudo ufw allow 5022
+    sudo ufw default deny
 
-// HTTP ports
-sudo ufw allow 80 && sudo ufw allow 8080 && sudo ufw allow 443
+.. code:: bash
 
-// MySQL ports
-sudo ufw allow 5306
+    // HTTP ports
+    sudo ufw allow 80 && sudo ufw allow 8080 && sudo ufw allow 443
 
-// Email ports
-sudo ufw allow 465 && sudo ufw allow 25 && sudo ufw allow 587 && sudo ufw allow 143 && sudo ufw allow 993 && sudo ufw allow 110 && sudo ufw allow 995
+.. code:: bash
+
+    // MySQL ports
+    sudo ufw allow 5306
+
+.. code:: bash
+
+    // Email ports
+    sudo ufw allow 465 && sudo ufw allow 25 && sudo ufw allow 587 && sudo ufw allow 143 && sudo ufw allow 993 &&     sudo ufw allow 110 && sudo ufw allow 995
 
 
 ==============================================================================================================
