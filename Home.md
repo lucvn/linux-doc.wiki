@@ -1,6 +1,8 @@
 install ubuntu 14 (LTS)
 =======================
-``sudo nano /etc/network/interfaces``::
+.. code-block:: bash
+sudo nano /etc/network/interfaces
+
 iface eth0 inet static
 address 192.168.0.8
 netmask 255.255.255.0
