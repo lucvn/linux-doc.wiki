@@ -30,7 +30,7 @@ Generate databases and users
 
 .. code:: bash
 
-    SELECT User FROM mysql.user;
+    SELECT Host, User FROM mysql.user;
 
 .. code:: bash
 
