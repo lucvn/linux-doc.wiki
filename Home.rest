@@ -10,7 +10,6 @@ Configure network and hostname
 ------------------------------
 
 Update network configuration to use a static IP address
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code:: bash
 
@@ -35,7 +34,6 @@ Restart network
     sudo ifdown eth0 && sudo ifup eth0
 
 Update hosts
-~~~~~~~~~~~~
 
 .. code:: bash
 
