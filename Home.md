@@ -1,5 +1,5 @@
 install ubuntu 14 (LTS)
-=======================
+-----------------------
 .. code-block:: bash
     sudo nano /etc/network/interfaces
 
