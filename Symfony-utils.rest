@@ -1,2 +1,30 @@
 Symfony utils
 =============
+
+.. code:: bash
+
+    sudo mysql --user=root --password
+
+.. code:: bash
+
+    CREATE USER 'dev'@'localhost' IDENTIFIED BY '';
+    GRANT ALL PRIVILEGES ON dev.* TO 'dev'@'localhost' WITH GRANT OPTION;
+
+.. code:: bash
+
+    CREATE USER 'dev_remote'@'%' IDENTIFIED BY '';
+    GRANT ALL PRIVILEGES ON dev.* TO 'dev_remote'@'%' WITH GRANT OPTION;
+
+.. code:: bash
+
+    # CREATE USER 'dev_generator'@'localhost' IDENTIFIED BY '';
+    # GRANT ALL PRIVILEGES ON *.* TO 'dev_generator'@'localhost' WITH GRANT OPTION;
+
+.. code:: bash
+
+    CREATE USER 'god_remote'@'%' IDENTIFIED BY '';
+    GRANT ALL PRIVILEGES ON *.* TO 'god_remote'@'%' WITH GRANT OPTION;
+
+.. code:: bash
+
+    exit
