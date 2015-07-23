@@ -581,6 +581,7 @@ Install Symfony tool
     ::
 
         /.idea/
+        /nbproject/
         /composer.lock
 
 # add, commit, push
