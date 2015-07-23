@@ -107,7 +107,7 @@ SSH install and config
 
     sudo nano /etc/ssh/sshd_config
 
-*Update existing settings*
+*Update existing settings:*
 
     ::
 
@@ -119,7 +119,7 @@ SSH install and config
         PasswordAuthentication yes
         PubkeyAuthentication yes
 
-*Append to configuration file*
+*Append to configuration file:*
 
     ::
 
