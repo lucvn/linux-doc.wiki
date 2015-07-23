@@ -34,11 +34,13 @@ Restart network
     sudo ifdown eth0 && sudo ifup eth0
 
 .. code:: bash
+
     sudo nano /etc/hosts
 
 *File content:*
 
     ::
+
         127.0.0.1      localhost
         192.168.0.8    dev.ro    dev
 
