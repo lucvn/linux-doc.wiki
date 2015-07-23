@@ -7,22 +7,17 @@ Install ubuntu 14 (LTS)
 ```bash
     sudo nano /etc/network/interfaces
 ```
-John Doe wrote::
-
->> Great idea!
->
-> Why didn't I think of that?
-
-You just did!  ;-)
-
 ::
-    >> iface eth0 inet static
-    > address 192.168.0.8
-    > netmask 255.255.255.0
-    > network 192.168.0.0
-    > broadcast 192.168.0.255
-    > gateway 192.168.0.1
-    > dns-nameservers 192.168.0.1
+    iface eth0 inet static
+    address 192.168.0.8
+    netmask 255.255.255.0
+    network 192.168.0.0
+    broadcast 192.168.0.255
+    gateway 192.168.0.1
+    dns-nameservers 192.168.0.1
+..
+
+    Block quote 5.
 
 ```bash
 sudo ifdown eth0 && sudo ifup eth0
