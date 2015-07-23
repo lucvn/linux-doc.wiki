@@ -41,8 +41,7 @@ Useful commands
     cd /var/www/vhosts/dev
     sudo php app/console doctrine:database:drop --force
     sudo php app/console doctrine:database:create
-
-sudo php apps/hope/app/console doctrine:schema:update --force
+    sudo php app/console doctrine:schema:update --force
 
 .. code:: bash
 
