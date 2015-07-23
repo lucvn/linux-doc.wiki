@@ -35,3 +35,18 @@ Generate databases and users
 
 Useful commands
 ---------------
+
+.. code:: bash
+
+    sudo composer update --prefer-source --no-dev
+    sudo php app/console cache:clear --env=dev --no-debug
+    sudo php app/console assetic:dump --env=dev --no-debug
+
+.. code:: bash
+
+    sudo php app/console cache:clear --env=test --no-debug --no-warmup
+    sudo php app/console cache:warmup --env=test --no-debug
+
+.. code:: bash
+
+    sudo /usr/local/bin/phpunit -c app
