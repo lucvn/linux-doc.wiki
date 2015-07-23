@@ -426,6 +426,7 @@ Install git
 
 # Server Side
 # Remove git password and shell
+
 .. code:: bash
 
     sudo passwd -d git
@@ -440,33 +441,44 @@ Install git
 
         git:x:1001:1001:,,,:/home/git:/usr/bin/git-shell
 
+.. code:: bash
 
-==============================================================================================================
+    sudo apt-get install acl
 
+.. code:: bash
 
-sudo apt-get install acl
+    sudo mkdir /var/www/vhosts
+    sudo mkdir /var/www/vhosts/dev
+    sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
+    sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
 
-sudo mkdir /var/www/vhosts
-sudo mkdir /var/www/vhosts/dev
-sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
-sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
+.. code:: bash
 
-sudo mkdir /var/git
-sudo mkdir /var/git/vhosts
-sudo mkdir /var/git/vhosts/dev
-sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/git/vhosts/dev
-sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/git/vhosts/dev
+    sudo mkdir /var/git
+    sudo mkdir /var/git/vhosts
+    sudo mkdir /var/git/vhosts/dev
+    sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/git/vhosts/dev
+    sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/git/vhosts/dev
 
-cd /var/git/vhosts/dev
+.. code:: bash
 
-sudo git init --bare
+    cd /var/git/vhosts/dev
+    sudo git init --bare
 
-sudo nano hooks/post-receive
->>>>>>>>>
-#!/bin/sh
-GIT_WORK_TREE=/var/www/vhosts/dev git checkout -f
-<<<<<<<<<
-sudo chmod +x hooks/post-receive
+.. code:: bash
+
+    sudo nano hooks/post-receive
+
+*File content:*
+
+    .. code:: bash
+
+        #!/bin/sh
+        GIT_WORK_TREE=/var/www/vhosts/dev git checkout -f
+
+.. code:: bash
+
+    sudo chmod +x hooks/post-receive
 
 
 ==============================================================================================================
