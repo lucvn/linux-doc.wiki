@@ -209,6 +209,16 @@ Install MySQL
 
 .. code:: bash
 
+    sudo nano /etc/mysql/my.cnf
+
+*Comment the :*
+
+    .. code:: ini
+
+    # bind-address = 127.0.0.1
+
+.. code:: bash
+
     sudo service mysql restart
 
 Check is MySQL is using the corect port
