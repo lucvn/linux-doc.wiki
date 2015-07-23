@@ -301,10 +301,15 @@ Location for main configuration file
     sudo nano /etc/apache2/apache2.conf
 
 
-==============================================================================================================
+
+Install PHP and modules
+-----------------------
+
+.. code:: bash
+
+    sudo apt-get install libapache2-mod-php5 php5 php5-mysql php5-imap php5-intl php5-mcrypt php5-xdebug php5-apcu php5-curl
 
 
-sudo apt-get install libapache2-mod-php5 php5 php5-mysql php5-imap php5-intl php5-mcrypt php5-xdebug php5-apcu php5-curl
 sudo php5enmod mcrypt
 
 sudo nano /etc/php5/mods-available/dev.ini
