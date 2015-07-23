@@ -12,11 +12,12 @@ Configure network and hostname
 Update network configuration to use a static IP address
 
 .. code:: bash
+    :linenos:
 
     sudo nano /etc/network/interfaces
 
 ::
-:linenos:
+    :linenos:
 
     iface eth0 inet static
     address 192.168.0.8
