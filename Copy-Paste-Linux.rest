@@ -225,11 +225,11 @@ Install MySQL
 
     sudo nano /etc/mysql/my.cnf
 
-*Comment existing settings:*
+*Update existing settings:*
 
     .. code:: ini
 
-        # bind-address = 0.0.0.0
+        bind-address = 0.0.0.0
 
 .. code:: bash
 
