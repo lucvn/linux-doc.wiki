@@ -1,6 +1,9 @@
 Symfony utils
 =============
 
+Generate databases and users
+----------------------------
+
 .. code:: bash
 
     sudo mysql --user=root --password
@@ -28,3 +31,7 @@ Symfony utils
 .. code:: bash
 
     exit
+
+
+Useful commands
+---------------
