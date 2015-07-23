@@ -67,6 +67,26 @@ Both should show ``dev`` now
     sudo hostname
     sudo hostname -f
 
+Disable ipv6
+------------
+
+.. code:: bash
+
+    sudo nano /etc/sysctl.conf
+
+*Append to configuration file:*
+
+    .. code:: ini
+
+        # IPv6 disabled
+        net.ipv6.conf.all.disable_ipv6 = 1
+        net.ipv6.conf.default.disable_ipv6 = 1
+        net.ipv6.conf.lo.disable_ipv6 = 1
+
+.. code:: bash
+
+    sudo sysctl -p
+
 Install updates and reboot
 --------------------------
 
@@ -120,6 +140,7 @@ SSH install and config
         GSSAPIAuthentication no
         RSAAuthentication no
         RhostsRSAAuthentication no
+        AddressFamily inet
 
 Restart service
 
@@ -208,7 +229,7 @@ Install MySQL
 
     .. code:: ini
 
-        # bind-address = 127.0.0.1
+        # bind-address = 0.0.0.0
 
 .. code:: bash
 
