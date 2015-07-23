@@ -4,6 +4,9 @@ Copy/Paste Linux
 Install ubuntu 14 (LTS)
 -----------------------
 
+Configure network and hostname
+------------------------------
+
 .. code-block:: bash
 
     sudo nano /etc/network/interfaces
