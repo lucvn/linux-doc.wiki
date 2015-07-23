@@ -15,9 +15,7 @@ Configure network and hostname
 
     sudo nano /etc/network/interfaces
 
-*
-
-    Update network configuration
+Update network configuration to use a static IP address
 
 ::
 
