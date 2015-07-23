@@ -6,7 +6,7 @@ Install ubuntu 14 (LTS)
 
 ..
 
-    *TODO*
+    Follow the wizard :wink:
 
 Configure network and hostname
 ------------------------------
