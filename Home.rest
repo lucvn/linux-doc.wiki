@@ -98,35 +98,42 @@ Reboot
 
 SSH install and config
 ----------------------
-```bash
-sudo apt-get install openssh-server
-```
 
-```bash
-sudo nano /etc/ssh/sshd_config
-```
+.. code:: bash
 
-edit
-::
-    Port 5022
-    PermitRootLogin no
-    ChallengeResponseAuthentication no
+    sudo apt-get install openssh-server
 
-    KerberosAuthentication no
-    PasswordAuthentication yes
-    PubkeyAuthentication yes
+.. code:: bash
 
-append
-::
-    MaxAuthTries 2
-    UseDNS no
-    GSSAPIAuthentication no
-    RSAAuthentication no
-    RhostsRSAAuthentication no
+    sudo nano /etc/ssh/sshd_config
 
-```bash
-sudo service ssh restart
-```
+*Update existing settings*
+
+    ::
+
+        Port 5022
+        PermitRootLogin no
+        ChallengeResponseAuthentication no
+
+        KerberosAuthentication no
+        PasswordAuthentication yes
+        PubkeyAuthentication yes
+
+*Append to configuration file*
+
+    ::
+
+        MaxAuthTries 2
+        UseDNS no
+        GSSAPIAuthentication no
+        RSAAuthentication no
+        RhostsRSAAuthentication no
+
+Restart service
+
+.. code:: bash
+
+    sudo service ssh restart
 
 
 ==============================================================================================================
