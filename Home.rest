@@ -1,11 +1,14 @@
+================
 Copy/Paste Linux
-========================
+================
 
+-----------------------
 Install ubuntu 14 (LTS)
 -----------------------
 
 Follow the wizard :wink:
 
+------------------------------
 Configure network and hostname
 ------------------------------
 
@@ -75,6 +78,7 @@ Both should show ``dev`` now
     sudo hostname -f
 
 
+--------------------------
 Install updates and reboot
 --------------------------
 
@@ -96,6 +100,7 @@ Reboot
 
     sudo reboot
 
+----------------------
 SSH install and config
 ----------------------
 
@@ -137,9 +142,7 @@ Restart service
 
 
 
-.. role:: red
-
-    Login with PUTTY
+Login with PUTTY
 
 =========================================================================================
 
