@@ -4,9 +4,7 @@ Copy/Paste Linux
 Install ubuntu 14 (LTS)
 -----------------------
 
-..
-
-    Follow the wizard :wink:
+Follow the wizard :wink:
 
 Configure network and hostname
 ------------------------------
