@@ -7,6 +7,7 @@ Install ubuntu 14 (LTS)
 ```bash
     sudo nano /etc/network/interfaces
 ```
+.. parsed-literal::
     | iface eth0 inet static
     | address 192.168.0.8
     | netmask 255.255.255.0
