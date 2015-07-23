@@ -155,8 +155,12 @@ Remember sudo password
 
         vexxx ALL=(ALL) NOPASSWD: ALL
 
-sudo dpkg-reconfigure dash
-<--- No
+Change the default shell to bash ``<-- No``
+
+.. code:: bash
+
+    sudo dpkg-reconfigure dash
+
 
 # stop
 sudo service apparmor stop
