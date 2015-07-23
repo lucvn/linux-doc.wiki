@@ -142,10 +142,18 @@ Restart service
 
 =========================================================================================
 
-sudo nano /etc/sudoers.d/vexxx
->>>>>>>>>
-vexxx ALL=(ALL) NOPASSWD: ALL
-<<<<<<<<<
+Remember sudo password 
+
+.. code:: bash
+
+    sudo nano /etc/sudoers.d/vexxx
+
+
+*File content:*
+
+    ::
+
+        vexxx ALL=(ALL) NOPASSWD: ALL
 
 sudo dpkg-reconfigure dash
 <--- No
