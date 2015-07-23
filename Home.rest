@@ -19,7 +19,7 @@ Update network configuration to use a static IP address
 
 ::
 
-    <i>iface eth0 inet static</i>
+    **iface eth0 *inet* static**
     address 192.168.0.8
     netmask 255.255.255.0
     network 192.168.0.0
