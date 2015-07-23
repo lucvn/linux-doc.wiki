@@ -1,5 +1,5 @@
-Docs
-====
+Copy/Paste Linux Install
+========================
 
 Install ubuntu 14 (LTS)
 -----------------------
