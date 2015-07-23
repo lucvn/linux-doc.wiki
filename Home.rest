@@ -340,10 +340,10 @@ Install PHP and modules
 
     .. code:: ini
 
-        apc.enabled=1
-        apc.enable_cli=0
+        apc.enabled = 1
+        apc.enable_cli = 0
         apc.shm_size = 32M
-        apc.enable_opcode_cache=0
+        apc.enable_opcode_cache = 0
 
 .. code:: bash
 
@@ -353,8 +353,8 @@ Install PHP and modules
 
     .. code:: ini
 
-        opcache.memory_consumption=512
-        opcache.max_accelerated_files=50000
+        opcache.memory_consumption = 512
+        opcache.max_accelerated_files = 50000
 
 .. code:: bash
 
