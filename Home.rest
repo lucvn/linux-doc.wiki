@@ -1,18 +1,16 @@
-================
 Copy/Paste Linux
 ================
 
------------------------
 Install ubuntu 14 (LTS)
 -----------------------
 
 Follow the wizard :wink:
 
-------------------------------
 Configure network and hostname
 ------------------------------
 
-**Update network configuration to use a static IP address**
+Update network configuration to use a static IP address
+_______________________________________________________
 
 .. code:: bash
 
@@ -36,7 +34,8 @@ Restart network
 
     sudo ifdown eth0 && sudo ifup eth0
 
-**Update hosts and hostname**
+Update hosts and hostname
+_________________________
 
 .. code:: bash
 
@@ -77,8 +76,6 @@ Both should show ``dev`` now
     sudo hostname
     sudo hostname -f
 
-
---------------------------
 Install updates and reboot
 --------------------------
 
@@ -100,7 +97,6 @@ Reboot
 
     sudo reboot
 
-----------------------
 SSH install and config
 ----------------------
 
@@ -142,10 +138,7 @@ Restart service
 
 
 
-Login with PUTTY
-________________
-
-=========================================================================================
+    | Login with PUTTY
 
 Remember sudo password 
 
