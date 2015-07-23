@@ -25,11 +25,9 @@ Update network configuration to use a static IP address
     gateway 192.168.0.1
     dns-nameservers 192.168.0.1
 
-*
+Restart network
 
-    Restart network
-
-.. code-block:: bash
+.. code:: bash
 
     sudo ifdown eth0 && sudo ifup eth0
 
