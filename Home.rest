@@ -78,21 +78,23 @@ Both should show ``dev`` now
 Install updates and reboot
 --------------------------
 
-```bash
-sudo apt-get update
-```
+Update the apt package database
 
-```bash
-sudo apt-get upgrade
-```
+.. code:: bash
 
-```bash
-# lsb_release -a
-```
+    sudo apt-get update
 
-```bash
-sudo reboot
-```
+Install the latest updates
+
+.. code:: bash
+
+    sudo apt-get upgrade
+
+Reboot
+
+.. code:: bash
+
+    sudo reboot
 
 SSH install and config
 ----------------------
