@@ -185,7 +185,6 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 
 
 Install MySQL
--------------
 
 .. code:: bash
 
