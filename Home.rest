@@ -495,13 +495,18 @@ Install git
 # Install VC11 http://www.microsoft.com/en-us/download/details.aspx?id=30679
 
 
-==============================================================================================================
+Install Symfony tool
+--------------------
 
 
 # Client Side
-mkdir /c/ProgramData/Symfony
-mkdir /c/ProgramData/Symfony/bin
-php -r "readfile('http://symfony.com/installer');" > /c/ProgramData/Symfony/bin/symfony
+
+.. code:: bash
+
+    mkdir /c/ProgramData/Symfony
+    mkdir /c/ProgramData/Symfony/bin
+    php -r "readfile('http://symfony.com/installer');" > /c/ProgramData/Symfony/bin/symfony
+
 # append to Path ;C:\ProgramData\Symfony\bin
 
 
@@ -509,9 +514,16 @@ php -r "readfile('http://symfony.com/installer');" > /c/ProgramData/Symfony/bin/
 
 
 # Client Side
-cd /d/_WORK/projects
+
+.. code:: bash
+
+    cd /d/_WORK/projects
+
 # symfony demo dev
-symfony new dev 2.7.2
+
+.. code:: bash
+
+    symfony new dev 2.7.2
 
 cd /d/_WORK/projects/dev
 composer update --prefer-source
