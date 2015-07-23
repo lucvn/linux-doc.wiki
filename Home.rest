@@ -15,9 +15,9 @@ Configure network and hostname
 
     sudo nano /etc/network/interfaces
 
-..
+*
 
-    update file
+    Update network configuration
 
 ::
 
@@ -29,9 +29,13 @@ Configure network and hostname
     gateway 192.168.0.1
     dns-nameservers 192.168.0.1
 
-```bash
-sudo ifdown eth0 && sudo ifup eth0
-```
+*
+
+    Restart network
+
+.. code-block:: bash
+
+    sudo ifdown eth0 && sudo ifup eth0
 
 ```bash
 sudo nano /etc/hosts
