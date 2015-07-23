@@ -3,5 +3,15 @@ Node js
 
 .. code:: bash
 
+    sudo apt-get update
+    curl -sL https://deb.nodesource.com/setup | sudo bash -
     sudo apt-get install nodejs
-    sudo apt-get install npm
+    sudo apt-get install build-essential
+
+cd /var/www/vhosts/dev
+sudo npm init
+
+sudo npm install -g inherits
+sudo npm install -g gulp
+
+sudo npm install --save-dev gulp
