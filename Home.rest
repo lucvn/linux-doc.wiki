@@ -515,7 +515,7 @@ Install Symfony tool
     mkdir /c/ProgramData/Symfony/bin
     php -r "readfile('http://symfony.com/installer');" > /c/ProgramData/Symfony/bin/symfony
 
-# append to Path ;C:\ProgramData\Symfony\bin
+# append to Path ``;C:\ProgramData\Symfony\bin``
 
 
 ==============================================================================================================
