@@ -67,7 +67,7 @@ Restart network
 
     sudo service hostname restart
 
-Both should show ***dev*** now
+Both should show ``**dev**`` now
 
 .. code:: bash
 
