@@ -138,7 +138,7 @@ Restart service
 
 
 
-    | Login with PUTTY
+Login with PUTTY
 
 Remember sudo password 
 
