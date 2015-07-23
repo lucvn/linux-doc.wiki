@@ -19,6 +19,9 @@ Install ubuntu 14 (LTS)
 
     *Block* quote 5.
 
+>>> print 'this is a Doctest block'
+this is a Doctest block
+
 ```bash
 sudo ifdown eth0 && sudo ifup eth0
 ```
