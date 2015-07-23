@@ -11,7 +11,7 @@ Configure network and hostname
 
 Update network configuration to use a static IP address
 
-.. code-block:: bash
+.. code:: bash
 
     sudo nano /etc/network/interfaces
 
