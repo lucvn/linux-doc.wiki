@@ -33,7 +33,7 @@ Restart network
 
     sudo ifdown eth0 && sudo ifup eth0
 
-* Update hosts
+* Update hosts and hostname
 
 .. code:: bash
 
@@ -67,7 +67,7 @@ Restart network
 
     sudo service hostname restart
 
-Both should show dev now
+Both should show **dev** now
 
 .. code:: bash
 
