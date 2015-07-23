@@ -65,3 +65,7 @@ Useful commands
 .. code:: bash
 
     git push origin master -f
+
+.. code:: bash
+
+    php app/console generate:doctrine:crud
