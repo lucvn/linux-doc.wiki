@@ -451,6 +451,17 @@ Install PHP and modules
 Enable firewall
 ---------------
 
+
+.. code:: bash
+
+    sudo nano /etc/default/ufw
+
+*Update the configuration file:*
+
+    ::
+
+        #IPV6=yes
+
 .. code:: bash
 
     sudo ufw enable
