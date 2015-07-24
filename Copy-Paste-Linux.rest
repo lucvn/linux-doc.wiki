@@ -363,6 +363,16 @@ Install webserver
     sudo a2dissite 000-default
     sudo service apache2 restart
 
+.. code:: bash
+
+    sudo nano /etc/apache2/ports.conf
+
+*Append to configuration file:*
+
+    ::
+
+        Listen 81
+
 Location for main configuration file
 
 .. code:: bash
