@@ -26,3 +26,7 @@ Node js
 .. code:: bash
 
     sudo npm install --save-dev normalize.css
+
+.. code:: bash
+
+    sudo git log --pretty=format:"%h - %s" --graph
