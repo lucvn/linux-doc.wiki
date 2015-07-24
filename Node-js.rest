@@ -29,4 +29,4 @@ Node js
 
 .. code:: bash
 
-    sudo git log --pretty=format:"%h: an - %s" --graph
+    sudo git log --pretty=format:"%h: %an - %s" --graph
