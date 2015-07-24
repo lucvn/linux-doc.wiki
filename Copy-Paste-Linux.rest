@@ -502,15 +502,15 @@ Install git
 
         while read oldrev newrev ref
         do
-            branch=`echo $ref | cut -d/ -f3`
+            branch = `echo $ref | cut -d/ -f3`
 
             if [ "master" == "$branch" ]; then
-                git --work-tree=/var/www/vhosts/dev checkout -f $branch
+                git --work-tree = /var/www/vhosts/dev checkout -f $branch
                 echo 'Changes pushed live.'
             fi
 
             if [ "tmp" == "$branch" ]; then
-                git --work-tree=/var/www/vhosts/dev-tmp checkout -f $branch
+                git --work-tree = /var/www/vhosts/dev-tmp checkout -f $branch
                 echo 'Changes pushed to tmp.'
             fi
         done
