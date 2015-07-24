@@ -311,7 +311,7 @@ Install webserver
 
     ::
 
-        <VirtualHost *:81>
+        <VirtualHost *:1080>
         	ServerAdmin webmaster@localhost
         	DocumentRoot /var/www/vhosts/dev-tmp/web
         	ErrorLog ${APACHE_LOG_DIR}/dev-tmp-error.log
@@ -371,7 +371,7 @@ Install webserver
 
     ::
 
-        Listen 81
+        Listen 1080
 
 Location for main configuration file
 
@@ -460,7 +460,7 @@ Enable firewall
 .. code:: bash
 
     // HTTP ports
-    sudo ufw allow 80 && ufw allow 81 && sudo ufw allow 8080 && sudo ufw allow 443
+    sudo ufw allow 80 && ufw allow 1080 && sudo ufw allow 8080 && sudo ufw allow 443
 
 .. code:: bash
 
