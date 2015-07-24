@@ -311,8 +311,6 @@ Install webserver
 
     ::
 
-        ServerName dev
-
         <VirtualHost *:81>
         	ServerAdmin webmaster@localhost
         	DocumentRoot /var/www/vhosts/dev-tmp/web
