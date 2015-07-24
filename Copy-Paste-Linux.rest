@@ -682,6 +682,10 @@ Install Symfony tool
     mv /d/_WORK/projects/tmp/.git /d/_WORK/projects/dev
     rm -Rf /d/_WORK/projects/tmp
 
+.. code:: bash
+
+    git config core.autocrlf false
+
 
 ==============================================================================================================
 
