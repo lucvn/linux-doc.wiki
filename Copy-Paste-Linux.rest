@@ -699,5 +699,14 @@ Install Symfony tool
 
     sudo composer update --prefer-source
 
+.. code:: bash
+
+    cd /var/www/vhosts/dev-tmp
+    sudo setfacl -R -m u:"www-data":rwX app/cache app/logs
+    sudo setfacl -dR -m u:"www-data":rwX app/cache app/logs
+
+.. code:: bash
+
+    sudo composer update --prefer-source
 
 ==============================================================================================================
