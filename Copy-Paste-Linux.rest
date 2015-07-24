@@ -530,6 +530,10 @@ Install git
     sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
     sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
 
+    sudo mkdir /var/www/vhosts/dev-tmp
+    sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-tmp
+    sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-tmp
+
 .. code:: bash
 
     sudo mkdir /var/git
