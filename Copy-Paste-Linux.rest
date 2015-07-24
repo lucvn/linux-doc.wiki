@@ -271,7 +271,9 @@ Install webserver
         	AllowOverride None
         	Require all granted
 
-        	DirectoryIndex app.php
+                <IfModule mod_dir.c>
+        	    DirectoryIndex app.php
+        	</IfModule>
 
         	<IfModule mod_negotiation.c>
 	        	Options -MultiViews
