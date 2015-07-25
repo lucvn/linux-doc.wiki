@@ -394,6 +394,7 @@ Install PHP and modules
     sudo php5enmod mcrypt
 
 .. code:: bash
+
     sudo nano /etc/php5/mods-available/dev.ini
 
 *File content:*
