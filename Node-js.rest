@@ -21,6 +21,7 @@ Node js
 .. code:: bash
 
     sudo npm install --save-dev gulp
+    sudo npm install --save-dev gulp-debug
     sudo npm install --save-dev gulp-rename
     sudo npm install --save-dev gulp-sass
 
