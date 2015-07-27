@@ -529,6 +529,7 @@ Install git
 # Client Side
 
 .. code:: bash
+
     ssh-keygen -t rsa -C "lucianvoinea@ymail.com"
     cat ~/.ssh/id_rsa.pub | ssh -p 5022 git@192.168.0.8 'cat >> .ssh/authorized_keys'
 
