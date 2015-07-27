@@ -64,6 +64,8 @@ Useful commands
 
 .. code:: bash
 
+    git branch -a
+    git checkout master
     git push origin master -f
 
 .. code:: bash
