@@ -75,3 +75,8 @@ Useful commands
 .. code:: bash
 
     sudo git log --pretty=format:"%h: %an - %s" --graph
+
+.. code:: bash
+
+    git remote -v
+    git remote add origin_work git@10.197.69.147:/var/git/vhost/dev
