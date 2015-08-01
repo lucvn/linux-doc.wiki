@@ -88,3 +88,7 @@ Useful commands
     git pull origin master
     git merge tmp
     git push origin master
+
+.. code:: bash
+
+    php app/console generate:doctrine:entity
