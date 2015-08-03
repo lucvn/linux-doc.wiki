@@ -79,7 +79,7 @@ Useful commands
 .. code:: bash
 
     git remote -v
-    git remote add origin_work git@10.197.69.147:/var/git/vhost/dev
+    git remote add origin_work git@10.197.69.147:/var/git/vhosts/dev
     git remote rm origin_work
 
 .. code:: bash
