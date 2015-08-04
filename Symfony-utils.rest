@@ -92,3 +92,7 @@ Useful commands
 .. code:: bash
 
     php app/console generate:doctrine:entity
+
+.. code:: bash
+
+    php app/console doctrine:fixtures:load
