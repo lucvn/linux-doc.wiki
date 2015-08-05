@@ -95,4 +95,8 @@ Useful commands
 
 .. code:: bash
 
+    sudo php app/console adm:user:create
+
+.. code:: bash
+
     sudo php app/console doctrine:fixtures:load
