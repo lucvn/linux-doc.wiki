@@ -70,7 +70,7 @@ Useful commands
 
 .. code:: bash
 
-    php app/console generate:doctrine:crud
+    sudo php app/console generate:doctrine:crud
 
 .. code:: bash
 
@@ -91,8 +91,8 @@ Useful commands
 
 .. code:: bash
 
-    php app/console generate:doctrine:entity
+    sudo php app/console generate:doctrine:entity
 
 .. code:: bash
 
-    php app/console doctrine:fixtures:load
+    sudo php app/console doctrine:fixtures:load
