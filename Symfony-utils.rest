@@ -68,6 +68,8 @@ Useful commands
     git checkout master
     git push origin master -f
 
+    git reset --soft HEAD~1
+
 .. code:: bash
 
     sudo php app/console generate:doctrine:crud
