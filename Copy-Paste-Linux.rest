@@ -608,14 +608,14 @@ Install git
             if [ "master" == "$branch" ]; then
                 git --work-tree=/var/www/vhosts/dev checkout -f $branch
                 if git diff --name-only $oldrev $newrev | grep -q '.scss$'; then
-                    gulp --cwd=/var/www/vhosts/dev  compileScss
+                    gulp --cwd=/var/www/vhosts/dev/bin  compileScss
                 fi
             fi
 
             if [ "tmp" == "$branch" ]; then
                 git --work-tree=/var/www/vhosts/dev-tmp checkout -f $branch
                 if git diff --name-only $oldrev $newrev | grep -q '.scss$'; then
-                    gulp --cwd=/var/www/vhosts/dev-tmp  compileScss
+                    gulp --cwd=/var/www/vhosts/dev-tmp/bin  compileScss
                 fi
             fi
         done
