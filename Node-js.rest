@@ -10,7 +10,7 @@ Node js
 
 .. code:: bash
 
-    cd /var/www/vhosts/dev
+    cd /var/www/vhosts/dev/bin
     sudo npm init
 
 .. code:: bash
