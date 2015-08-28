@@ -29,3 +29,11 @@ Node js
 .. code:: bash
 
     sudo npm install --save-dev normalize.css
+
+.. code:: bash
+
+    npm outdated -g --depth=0
+
+    npm ls
+    npm outdated
+    npm update
