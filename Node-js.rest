@@ -25,6 +25,7 @@ Node js
     sudo npm install --save-dev gulp-sass
     sudo npm install --save-dev gulp-autoprefixer
     sudo npm install --save-dev gulp-debug
+    sudo npm install --save-dev gulp-clean
 
     sudo npm install --save-dev gulp-babel
     sudo npm install --save-dev gulp-rollup
