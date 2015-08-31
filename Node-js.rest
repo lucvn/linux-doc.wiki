@@ -27,6 +27,7 @@ Node js
     sudo npm install --save-dev gulp-debug
 
     sudo npm install --save-dev gulp-babel
+    sudo npm install --save-dev gulp-rollup
 
 .. code:: bash
 
