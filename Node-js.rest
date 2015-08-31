@@ -26,6 +26,8 @@ Node js
     sudo npm install --save-dev gulp-autoprefixer
     sudo npm install --save-dev gulp-debug
 
+    sudo npm install --save-dev gulp-babel
+
 .. code:: bash
 
     sudo npm install --save-dev normalize.css
