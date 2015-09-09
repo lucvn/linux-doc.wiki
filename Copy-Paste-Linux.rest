@@ -546,7 +546,7 @@ Install git
 
 
 # Server Side
-# Remove git password and shell
+*Remove git password and shell*
 
 .. code:: bash
 
