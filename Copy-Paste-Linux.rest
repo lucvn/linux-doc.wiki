@@ -44,7 +44,7 @@ Update hosts and hostname
     ::
 
         127.0.0.1      localhost
-        192.168.0.8    dev.ro    dev
+        192.168.0.8    dev
 
 .. code:: bash
 
