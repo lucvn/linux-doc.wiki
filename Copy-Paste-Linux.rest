@@ -459,7 +459,7 @@ Install PHP and modules
 
     sudo service apache2 restart
 
-Install Varnish
+Install Varnish (only on load-balancer)
 ---------------
 
 .. code:: bash
