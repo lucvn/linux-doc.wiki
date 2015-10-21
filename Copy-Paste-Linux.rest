@@ -123,7 +123,7 @@ SSH install and config
 
     ::
 
-        Port 5022
+        Port 1022
         PermitRootLogin no
 
         ChallengeResponseAuthentication no
@@ -217,7 +217,7 @@ Install MySQL
         collation-server=utf8_general_ci
 
         # Change default port
-        port=5306
+        port=1306
 
         # Disable DNS lookup
         skip-name-resolve
@@ -487,7 +487,7 @@ Enable firewall
 .. code:: bash
 
     sudo ufw enable
-    sudo ufw allow 5022
+    sudo ufw allow 1022
     sudo ufw default deny
 
 .. code:: bash
@@ -498,7 +498,7 @@ Enable firewall
 .. code:: bash
 
     // MySQL ports
-    sudo ufw allow 5306
+    sudo ufw allow 1306
 
 .. code:: bash
 
@@ -543,7 +543,7 @@ Install git
 .. code:: bash
 
     ssh-keygen -t rsa -C "lucianvoinea@ymail.com"
-    cat ~/.ssh/id_rsa.pub | ssh -p 5022 git@192.168.0.8 'cat >> .ssh/authorized_keys'
+    cat ~/.ssh/id_rsa.pub | ssh -p 1022 git@192.168.0.8 'cat >> .ssh/authorized_keys'
 
 
 # Server Side
@@ -699,7 +699,7 @@ Install Symfony tool
     ::
 
         Host 192.168.0.8
-            Port 5022
+            Port 1022
 
 .. code:: bash
 
