@@ -482,7 +482,7 @@ Enable firewall
 
     ::
 
-        #IPV6=yes
+        IPV6=no
 
 .. code:: bash
 
