@@ -493,7 +493,7 @@ Enable firewall
 .. code:: bash
 
     // HTTP ports
-    sudo ufw allow 80 && ufw allow 1080 && sudo ufw allow 443
+    sudo ufw allow 80 && sudo ufw allow 1080 && sudo ufw allow 443
 
 .. code:: bash
 
