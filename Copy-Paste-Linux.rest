@@ -125,9 +125,13 @@ SSH install and config
 
         Port 5022
         PermitRootLogin no
-        ChallengeResponseAuthentication no
 
+        ChallengeResponseAuthentication no
+        GSSAPIAuthentication no
+        RSAAuthentication no
+        RhostsRSAAuthentication no
         KerberosAuthentication no
+
         PasswordAuthentication yes
         PubkeyAuthentication yes
 
@@ -137,9 +141,6 @@ SSH install and config
 
         MaxAuthTries 2
         UseDNS no
-        GSSAPIAuthentication no
-        RSAAuthentication no
-        RhostsRSAAuthentication no
         AddressFamily inet
 
 Restart service
