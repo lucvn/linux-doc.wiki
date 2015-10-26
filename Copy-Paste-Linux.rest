@@ -82,6 +82,8 @@ Reboot to take effect
 
     sudo reboot
 
+Activate home network
+
 .. code:: bash
 
     activate_home
