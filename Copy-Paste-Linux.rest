@@ -40,23 +40,8 @@ Update hosts and hostname
         127.0.0.1      localhost
         192.168.0.30    dev
 
-Switch between interfaces
 
-.. code:: bash
-
-    sudo nano /etc/bash.bashrc
-
-*Append to configuration file:*
-
-    ::
-  
-        alias activate_home='sudo cp /etc/network/interfaces_home /etc/network/interfaces && sudo cp /etc/hosts_home /etc/hosts && sudo ifdown eth0 && sudo ifup eth0'
-
-Restart network
-
-.. code:: bash
-
-    sudo ifdown eth0 && sudo ifup eth0
+Set hostname
 
 .. code:: bash
 
@@ -78,6 +63,24 @@ Both should show ``dev`` now
 
     sudo hostname
     sudo hostname -f
+
+Switch between interfaces
+
+.. code:: bash
+
+    sudo nano /etc/bash.bashrc
+
+*Append to configuration file:*
+
+    ::
+  
+        alias activate_home='sudo cp /etc/network/interfaces_home /etc/network/interfaces && sudo cp /etc/hosts_home /etc/hosts && sudo ifdown eth0 && sudo ifup eth0'
+
+Restart network
+
+.. code:: bash
+
+    sudo ifdown eth0 && sudo ifup eth0
 
 Disable ipv6
 ------------
