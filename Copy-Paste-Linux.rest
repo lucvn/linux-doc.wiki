@@ -31,7 +31,7 @@ Switch between interfaces
 
 .. code:: bash
 
-    sudo nano /etc/bashrc
+    sudo nano /etc/bash.bashrc
 
 *File content:*
 
