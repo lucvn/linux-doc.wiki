@@ -568,7 +568,7 @@ Install git
 .. code:: bash
 
     ssh-keygen -t rsa -C "lucianvoinea@ymail.com"
-    cat ~/.ssh/id_rsa.pub | ssh -p 1022 git@192.168.0.8 'cat >> .ssh/authorized_keys'
+    cat ~/.ssh/id_rsa.pub | ssh -p 1022 git@192.168.0.30 'cat >> .ssh/authorized_keys'
 
 
 # Server Side
@@ -723,12 +723,12 @@ Install Symfony tool
 
     ::
 
-        Host 192.168.0.8
+        Host 192.168.0.30
             Port 1022
 
 .. code:: bash
 
-    git clone git@192.168.0.8:/var/git/vhosts/dev /d/_WORK/projects/tmp
+    git clone git@192.168.0.30:/var/git/vhosts/dev /d/_WORK/projects/tmp
 
 .. code:: bash
 
