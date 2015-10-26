@@ -27,6 +27,8 @@ Update network configuration to use a static IP address
         gateway 192.168.0.1
         dns-nameservers 192.168.0.1
 
+Switch between interfaces
+
 .. code:: bash
 
     sudo nano /etc/bashrc
