@@ -37,7 +37,7 @@ Switch between interfaces
 
     ::
   
-        alias activate_home="sudo cp /etc/network/interfaces_home /etc/network/interfaces && sudo ifdown eth0 && sudo ifup eth0"
+        alias activate_home='sudo cp /etc/network/interfaces_home /etc/network/interfaces && sudo ifdown eth0 && sudo ifup eth0'
 
 Restart network
 
