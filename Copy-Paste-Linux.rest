@@ -38,7 +38,7 @@ Update hosts and hostname
     ::
 
         127.0.0.1      localhost
-        192.168.0.8    dev
+        192.168.0.30    dev
 
 Switch between interfaces
 
