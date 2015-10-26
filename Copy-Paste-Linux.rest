@@ -27,6 +27,19 @@ Update network configuration to use a static IP address
         gateway 192.168.0.1
         dns-nameservers 192.168.0.1
 
+Update hosts and hostname
+
+.. code:: bash
+
+    sudo nano /etc/hosts
+
+*File content:*
+
+    ::
+
+        127.0.0.1      localhost
+        192.168.0.8    dev
+
 Switch between interfaces
 
 .. code:: bash
@@ -44,19 +57,6 @@ Restart network
 .. code:: bash
 
     sudo ifdown eth0 && sudo ifup eth0
-
-Update hosts and hostname
-
-.. code:: bash
-
-    sudo nano /etc/hosts
-
-*File content:*
-
-    ::
-
-        127.0.0.1      localhost
-        192.168.0.8    dev
 
 .. code:: bash
 
