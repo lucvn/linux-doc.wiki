@@ -33,7 +33,7 @@ Switch between interfaces
 
     sudo nano /etc/bash.bashrc
 
-*File content:*
+*Append to configuration file:*
 
     ::
   
