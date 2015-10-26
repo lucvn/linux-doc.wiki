@@ -31,7 +31,7 @@ Update hosts and hostname
 
 .. code:: bash
 
-    sudo nano /etc/hosts
+    sudo nano /etc/hosts_home
 
 *File content:*
 
