@@ -76,11 +76,15 @@ Switch between interfaces
   
         alias activate_home='sudo cp /etc/network/interfaces_home /etc/network/interfaces && sudo cp /etc/hosts_home /etc/hosts && sudo ifdown eth0 && sudo ifup eth0'
 
-Restart network
+Reboot to take effect
 
 .. code:: bash
 
-    sudo ifdown eth0 && sudo ifup eth0
+    sudo reboot
+
+.. code:: bash
+
+    activate_home
 
 Disable ipv6
 ------------
