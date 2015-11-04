@@ -728,12 +728,17 @@ Install Symfony tool
 
 .. code:: bash
 
-    git clone git@192.168.0.30:/var/git/vhosts/dev /d/_WORK/projects/tmp
+    git clone git://github.com/symfony/symfony-standard.git --branch master --single-branch /c/www/dev
 
 .. code:: bash
 
-    mv /d/_WORK/projects/tmp/.git /d/_WORK/projects/dev
-    rm -Rf /d/_WORK/projects/tmp
+    git clone git@192.168.0.30:/var/git/vhosts/dev /c/www/tmp
+
+.. code:: bash
+
+    rm -Rf /c/www/dev/.git
+    mv /c/www/tmp/.git /c/www/dev
+    rm -Rf /c/www/tmp
 
 .. code:: bash
 
