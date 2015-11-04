@@ -703,6 +703,11 @@ Install git
 
     git config core.autocrlf false
 
+.. code:: bash
+
+    git remote -v
+    git remote add origin_work git@10.197.69.130:/var/git/vhosts/dev
+    git remote rm origin
 
 ==============================================================================================================
 
