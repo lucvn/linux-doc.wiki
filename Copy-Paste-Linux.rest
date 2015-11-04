@@ -740,8 +740,8 @@ Install git
 .. code:: bash
 
     cd /var/www/vhosts/dev
-    sudo setfacl -R -m u:"www-data":rwX app/cache app/logs
-    sudo setfacl -dR -m u:"www-data":rwX app/cache app/logs
+    sudo setfacl -R -m u:"www-data":rwX var/cache var/logs var/sessions
+    sudo setfacl -dR -m u:"www-data":rwX var/cache var/logs var/sessions
 
 .. code:: bash
 
@@ -750,8 +750,8 @@ Install git
 .. code:: bash
 
     cd /var/www/vhosts/dev-tmp
-    sudo setfacl -R -m u:"www-data":rwX app/cache app/logs
-    sudo setfacl -dR -m u:"www-data":rwX app/cache app/logs
+    sudo setfacl -R -m u:"www-data":rwX var/cache var/logs var/sessions
+    sudo setfacl -dR -m u:"www-data":rwX var/cache var/logs var/sessions
 
 .. code:: bash
 
