@@ -706,6 +706,7 @@ Install git
 .. code:: bash
 
     git remote -v
+    git remote add origin_home git@192.168.0.30:/var/git/vhosts/dev
     git remote add origin_work git@10.197.69.130:/var/git/vhosts/dev
     git remote rm origin
 
