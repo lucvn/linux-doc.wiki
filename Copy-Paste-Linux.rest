@@ -669,6 +669,8 @@ Install git
 
 # extension=php_openssl.dll
 
+# extension=php_gd2.dll
+
 # date.timezone = Europe/Bucharest
 
 # Install VC11 http://www.microsoft.com/en-us/download/details.aspx?id=30679
