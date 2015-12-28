@@ -629,7 +629,7 @@ Install git
                 fi
             fi
 
-            if [ "delevop" == "$branch" ]; then
+            if [ "develop" == "$branch" ]; then
                 git --work-tree=/var/www/vhosts/dev-develop checkout -f $branch
                 if git diff --name-only $oldrev $newrev | grep -q '.scss$'; then
                     gulp --cwd=/var/www/vhosts/dev-develop/bin  compileScss
