@@ -668,7 +668,7 @@ Install git
 
 .. code:: bash
 
-    ~/.ssh/config
+    vim ~/.ssh/config
 
 *File content:*
 
