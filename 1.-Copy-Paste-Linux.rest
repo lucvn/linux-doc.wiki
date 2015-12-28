@@ -333,7 +333,7 @@ Configuration for dev branch
 
 .. code:: bash
 
-    sudo nano /etc/apache2/sites-available/dev-tmp.conf
+    sudo nano /etc/apache2/sites-available/dev-develop.conf
 
 *File content:*
 
@@ -341,12 +341,12 @@ Configuration for dev branch
 
         <VirtualHost *:1080>
         	ServerAdmin webmaster@localhost
-        	DocumentRoot /var/www/vhosts/dev-tmp/web
-        	ErrorLog ${APACHE_LOG_DIR}/dev-tmp-error.log
-        	CustomLog ${APACHE_LOG_DIR}/dev-tmp-access.log combined
+        	DocumentRoot /var/www/vhosts/dev-develop/web
+        	ErrorLog ${APACHE_LOG_DIR}/dev-develop-error.log
+        	CustomLog ${APACHE_LOG_DIR}/dev-develop-access.log combined
         </VirtualHost>
 
-        <Directory "/var/www/vhosts/dev-tmp/web">
+        <Directory "/var/www/vhosts/dev-develop/web">
 
         	Options FollowSymlinks
         	AllowOverride None
