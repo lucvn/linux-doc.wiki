@@ -679,7 +679,11 @@ Install git
 
 .. code:: bash
 
-    php -r "readfile('https://symfony.com/installer');" > /c/www/symfony
+    # Git CMD
+    cd c:\www
+    php -r "file_put_contents('symfony', file_get_contents('https://symfony.com/installer'));"
+
+    # Git Bash
     php symfony new dev 3.0.1
     # git clone git://github.com/symfony/symfony-standard.git --branch master --single-branch /c/www/dev
 
