@@ -389,7 +389,7 @@ Configuration for dev branch
     sudo a2enmod rewrite
 
     sudo a2ensite dev
-    sudo a2ensite dev-tmp
+    sudo a2ensite dev-develop
     sudo a2dissite 000-default
 
     sudo service apache2 restart
@@ -600,9 +600,9 @@ Install git
     sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
     sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
 
-    sudo mkdir /var/www/vhosts/dev-tmp
-    sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-tmp
-    sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-tmp
+    sudo mkdir /var/www/vhosts/dev-develop
+    sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
+    sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
 
 .. code:: bash
 
@@ -640,9 +640,9 @@ Install git
             fi
 
             if [ "tmp" == "$branch" ]; then
-                git --work-tree=/var/www/vhosts/dev-tmp checkout -f $branch
+                git --work-tree=/var/www/vhosts/dev-develop checkout -f $branch
                 if git diff --name-only $oldrev $newrev | grep -q '.scss$'; then
-                    gulp --cwd=/var/www/vhosts/dev-tmp/bin  compileScss
+                    gulp --cwd=/var/www/vhosts/dev-develop/bin  compileScss
                 fi
             fi
         done
@@ -752,7 +752,7 @@ Install git
 
 .. code:: bash
 
-    cd /var/www/vhosts/dev-tmp
+    cd /var/www/vhosts/dev-develop
     sudo mkdir var
     sudo setfacl -R -m u:"www-data":rwX var
     sudo setfacl -dR -m u:"www-data":rwX var
