@@ -415,7 +415,7 @@ Install PHP and modules
 
 .. code:: bash
 
-    sudo apt-get install libapache2-mod-php5 php5 php5-mysql php5-imap php5-intl php5-mcrypt php5-xdebug php5-apcu php5-curl
+    sudo apt-get install libapache2-mod-php5 php5 php5-mysql php5-imap php5-intl php5-mcrypt php5-apcu php5-curl
 
 
 .. code:: bash
@@ -424,7 +424,7 @@ Install PHP and modules
 
 .. code:: bash
 
-    sudo php5dismod xdebug
+    # sudo php5dismod xdebug
 
 .. code:: bash
 
