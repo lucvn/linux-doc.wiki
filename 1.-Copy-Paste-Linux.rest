@@ -699,6 +699,7 @@ Install git
 
 .. code:: bash
 
+    cd /c/www/dev
     git config core.autocrlf false
 
 .. code:: bash
