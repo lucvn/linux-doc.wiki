@@ -450,7 +450,7 @@ Install PHP and modules
         max_execution_time = 30
         max_input_time = 30
 
-        xdebug.max_nesting_level = 250
+        ; xdebug.max_nesting_level = 250
 
 .. code:: bash
 
