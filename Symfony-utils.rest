@@ -60,7 +60,14 @@ Useful commands
 
 .. code:: bash
 
+    cd /usr/local/bin
+    sudo bash -c "curl -o phpunit  https://phar.phpunit.de/phpunit.phar"
+    sudo chmod +x phpunit
+
+    cd /var/www/vhosts/dev
     sudo /usr/local/bin/phpunit -c app
+
+    sudo php ./phpunit symfony
 
 .. code:: bash
 
