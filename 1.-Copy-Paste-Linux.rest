@@ -724,6 +724,10 @@ Install git
 
     ::
 
+        /bin/
+        !/bin/console
+        !/bin/symfony_requirements
+
         /.idea/
         /nbproject/
         /composer.lock
