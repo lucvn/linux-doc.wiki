@@ -43,20 +43,20 @@ Useful commands
 .. code:: bash
 
     cd /var/www/vhosts/dev
-    sudo php app/console doctrine:database:drop --force
-    sudo php app/console doctrine:database:create
-    sudo php app/console doctrine:schema:update --force
+    sudo php bin/console doctrine:database:drop --force
+    sudo php bin/console doctrine:database:create
+    sudo php bin/console doctrine:schema:update --force
 
 .. code:: bash
 
     sudo composer update --prefer-source --no-dev
-    sudo php app/console cache:clear --env=dev --no-debug
-    sudo php app/console assetic:dump --env=dev --no-debug
+    sudo php bin/console cache:clear --env=dev --no-debug
+    sudo php bin/console assetic:dump --env=dev --no-debug
 
 .. code:: bash
 
-    sudo php app/console cache:clear --env=test --no-debug --no-warmup
-    sudo php app/console cache:warmup --env=test --no-debug
+    sudo php bin/console cache:clear --env=test --no-debug --no-warmup
+    sudo php bin/console cache:warmup --env=test --no-debug
 
 .. code:: bash
 
@@ -72,7 +72,7 @@ Useful commands
 
 .. code:: bash
 
-    sudo php app/console generate:doctrine:crud
+    sudo php bin/console generate:doctrine:crud
 
 .. code:: bash
 
@@ -93,12 +93,12 @@ Useful commands
 
 .. code:: bash
 
-    sudo php app/console generate:doctrine:entity
+    sudo php bin/console generate:doctrine:entity
 
 .. code:: bash
 
-    sudo php app/console adm:user:create
+    sudo php bin/console adm:user:create
 
 .. code:: bash
 
-    sudo php app/console doctrine:fixtures:load
+    sudo php bin/console doctrine:fixtures:load
