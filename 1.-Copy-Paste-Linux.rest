@@ -728,6 +728,15 @@ Install git
         /nbproject/
         /composer.lock
 
+
+composer.json
+
+*Change configuration file:*
+
+    ::
+
+        "symfony-assets-install": "hard"
+
 # add, commit, push
 
 
