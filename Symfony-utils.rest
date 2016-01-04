@@ -60,6 +60,9 @@ Useful commands
 
 .. code:: bash
 
+    sudo add-apt-repository ppa:ondrej/php5-5.6
+    sudo apt-get update && sudo apt-get dist-upgrade
+
     cd /usr/local/bin
     sudo bash -c "curl -o phpunit  https://phar.phpunit.de/phpunit.phar"
     sudo chmod +x phpunit
