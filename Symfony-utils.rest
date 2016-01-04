@@ -67,6 +67,8 @@ Useful commands
     sudo bash -c "curl -o phpunit  https://phar.phpunit.de/phpunit.phar"
     sudo chmod +x phpunit
 
+    sudo phpunit --self-update
+
     cd /var/www/vhosts/dev
     sudo /usr/local/bin/phpunit -c app
 
