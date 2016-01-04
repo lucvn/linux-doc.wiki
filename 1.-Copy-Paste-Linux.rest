@@ -748,7 +748,6 @@ composer.json
 .. code:: bash
 
     cd /var/www/vhosts/dev
-    sudo mkdir var
     sudo setfacl -R -m u:"www-data":rwX var
     sudo setfacl -dR -m u:"www-data":rwX var
 
@@ -759,7 +758,6 @@ composer.json
 .. code:: bash
 
     cd /var/www/vhosts/dev-develop
-    sudo mkdir var
     sudo setfacl -R -m u:"www-data":rwX var
     sudo setfacl -dR -m u:"www-data":rwX var
 
