@@ -7,7 +7,7 @@ Install ubuntu 14 (LTS)
 Follow the wizard :wink:
 
 
-SSH install and config
+SSH install
 ----------------------
 
 .. code:: bash
