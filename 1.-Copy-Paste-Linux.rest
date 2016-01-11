@@ -6,6 +6,14 @@ Install ubuntu 14 (LTS)
 
 Follow the wizard :wink:
 
+
+SSH install and config
+----------------------
+
+.. code:: bash
+
+    sudo apt-get install openssh-server
+
 Configure network and hostname
 ------------------------------
 
@@ -131,12 +139,8 @@ Reboot
 
     sudo reboot
 
-SSH install and config
+SSH config
 ----------------------
-
-.. code:: bash
-
-    sudo apt-get install openssh-server
 
 .. code:: bash
 
