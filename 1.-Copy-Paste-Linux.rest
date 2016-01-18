@@ -459,8 +459,11 @@ Install PHP and modules
 
 .. code:: bash
 
-    sudo add-apt-repository ppa:ondrej/php-7.0
+    sudo add-apt-repository ppa:ondrej/php
+    sudo apt-get update
 
+    sudo apt-get install libapache2-mod-php7.0 php7.0 php7.0-mysql php7.0-imap php7.0-intl php7.0-mcrypt php7.0-curl php-apcu
+ 
     sudo apt-get install libapache2-mod-php5 php5 php5-mysql php5-imap php5-intl php5-mcrypt php5-apcu php5-curl
 
 
