@@ -18,9 +18,14 @@ Node js
     sudo npm install -g inherits
     sudo npm install -g gulp
 
+    sudo npm install -g gulpjs/gulp-cli#4.0
+
 .. code:: bash
 
     sudo npm install --save-dev gulp
+
+    sudo npm install --save-dev gulpjs/gulp.git#4.0
+
     sudo npm install --save-dev gulp-rename
     sudo npm install --save-dev gulp-sass
     sudo npm install --save-dev gulp-autoprefixer
