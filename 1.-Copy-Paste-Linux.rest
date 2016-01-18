@@ -479,6 +479,8 @@ Install PHP and modules
 
 .. code:: bash
 
+    sudo nano /etc/php/mods-available/dev.ini
+
     sudo nano /etc/php5/mods-available/dev.ini
 
 *File content:*
@@ -505,9 +507,13 @@ Install PHP and modules
 
 .. code:: bash
 
+    sudo phpenmod dev
+
     sudo php5enmod dev
 
 .. code:: bash
+
+    sudo nano /etc/php/mods-available/apcu.ini
 
     sudo nano /etc/php5/mods-available/apcu.ini
 
@@ -521,6 +527,8 @@ Install PHP and modules
         apc.enable_opcode_cache = 0
 
 .. code:: bash
+
+    sudo nano /etc/php/mods-available/opcache.ini
 
     sudo nano /etc/php5/mods-available/opcache.ini
 
