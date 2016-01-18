@@ -544,6 +544,7 @@ Install PHP and modules
 .. code:: bash
 
     sudo service apache2 restart
+    sudo service apache2 reload
 
 
 Install composer
