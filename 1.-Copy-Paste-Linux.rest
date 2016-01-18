@@ -437,6 +437,7 @@ Configuration for dev branch
     sudo a2dissite 000-default
 
     sudo service apache2 restart
+    sudo service apache2 reload
 
 .. code:: bash
 
