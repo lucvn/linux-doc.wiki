@@ -26,6 +26,7 @@ Node js
     sudo npm install --save-dev gulp
 
     sudo npm install --save-dev gulpjs/gulp.git#4.0
+    sudo npm install --save-dev try-thread-sleep
 
     sudo npm install --save-dev gulp-rename
     sudo npm install --save-dev gulp-sass
