@@ -27,9 +27,13 @@ Uninstall node.js
     curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
     sudo apt-get install nodejs
 
-    #sudo apt-get install build-essential
+    sudo apt-get install build-essential
 
 .. code:: bash
+
+    npm uninstall -g gulp
+    sudo rm /usr/local/bin/gulp
+    sudo rm -rf /usr/local/lib/node_modules/gulp
 
     cd /var/www/vhosts/dev/bin
     sudo npm -g install npm@latest
