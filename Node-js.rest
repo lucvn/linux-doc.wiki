@@ -3,6 +3,9 @@ Node js
 
 Uninstall node.js
 
+.. code:: bash
+
+    sudo apt-get remove node
 
 + go to /usr/local/lib and delete any node and node_modules
 + go to /usr/local/include and delete any node and node_modules directory
