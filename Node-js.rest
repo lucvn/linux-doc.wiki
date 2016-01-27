@@ -1,11 +1,29 @@
 Node js
 =======
 
+Uninstall node.js
+
+
++ go to /usr/local/lib and delete any node and node_modules
++ go to /usr/local/include and delete any node and node_modules directory
++ check your Home directory for any "local" or "lib" or "include" folders, and delete any "node" or "node_modules" from there
++ go to /usr/local/bin and delete any node executable
+
++ remove: /usr/local/bin/npm
++ remove: /usr/local/share/man/man1/node.1
++ remove: /usr/local/lib/dtrace/node.d
++ execute: rm -rf /Users/[homedir]/.npm
+
 .. code:: bash
 
     sudo apt-get update
     curl -sL https://deb.nodesource.com/setup | sudo bash -
     sudo apt-get install nodejs
+
+
+    curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
+    sudo apt-get install nodejs
+
     #sudo apt-get install build-essential
 
 .. code:: bash
