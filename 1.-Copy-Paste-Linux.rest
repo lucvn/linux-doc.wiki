@@ -434,6 +434,7 @@ Configuration for dev branch
 .. code:: bash
 
     sudo a2enmod rewrite
+    sudo a2enmod http2
 
     sudo a2ensite dev
     sudo a2ensite dev-develop
