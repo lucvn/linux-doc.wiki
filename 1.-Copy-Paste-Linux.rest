@@ -328,6 +328,12 @@ Install webserver
     ::
 
         ServerName dev
+        
+        # For HTTPS Support
+        Protocols h2 http/1.1
+
+        # For HTTP Support
+        Protocols h2c http/1.1
 
         <VirtualHost *:80>
         	ServerAdmin webmaster@localhost
