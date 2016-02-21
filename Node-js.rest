@@ -74,3 +74,7 @@ Uninstall node.js
     npm ls
     npm outdated
     npm update
+
+.. code:: bash
+
+    sudo npm install npm -g
