@@ -78,3 +78,4 @@ Uninstall node.js
 .. code:: bash
 
     sudo npm install npm -g
+    sudo npm list --depth=0
