@@ -27,9 +27,9 @@ Update network configuration to use a static IP address
 
     ::
 
-        auto lo eth0
+        auto lo enp0s3
 
-        iface eth0 inet static
+        iface enp0s3 inet static
         address 192.168.0.30
         netmask 255.255.255.0
         network 192.168.0.0
@@ -84,9 +84,9 @@ Switch between interfaces
 
     ::
   
-        alias activate_home='sudo cp /etc/network/interfaces_home /etc/network/interfaces && sudo cp /etc/hosts_home /etc/hosts && sudo ifdown eth0 && sudo ifup eth0'
+        alias activate_home='sudo cp /etc/network/interfaces_home /etc/network/interfaces && sudo cp /etc/hosts_home /etc/hosts && sudo ifdown enp0s3 && sudo ifup enp0s3'
 
-        alias activate_work='sudo cp /etc/network/interfaces_work /etc/network/interfaces && sudo cp /etc/hosts_work /etc/hosts && sudo ifdown eth0 && sudo ifup eth0'
+        alias activate_work='sudo cp /etc/network/interfaces_work /etc/network/interfaces && sudo cp /etc/hosts_work /etc/hosts && sudo ifdown enp0s3 && sudo ifup enp0s3'
 
         alias byebye='sudo shutdown -h now'
 
