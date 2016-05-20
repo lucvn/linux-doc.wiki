@@ -28,8 +28,17 @@ Update network configuration to use a static IP address
 
     ::
 
-        auto lo enp0s3
+        # This file describes the network interfaces available on your system
+        # and how to activate them. For more information, see interfaces(5).
 
+        source /etc/network/interfaces.d/*
+
+        # The loopback network interface
+        auto lo
+        iface lo inet loopback
+
+        # The primary network interface
+        auto enp0s3
         iface enp0s3 inet static
         address 192.168.0.30
         netmask 255.255.255.0
@@ -58,9 +67,17 @@ Update hosts
 *File content:*
 
     ::
+        # This file describes the network interfaces available on your system
+        # and how to activate them. For more information, see interfaces(5).
 
-        auto lo enp0s3
+        source /etc/network/interfaces.d/*
 
+        # The loopback network interface
+        auto lo
+        iface lo inet loopback
+
+        # The primary network interface
+        auto enp0s3
         iface enp0s3 inet static
         address 192.168.1.130
         netmask 255.255.255.0
