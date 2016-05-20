@@ -67,6 +67,7 @@ Update hosts
 *File content:*
 
     ::
+
         # This file describes the network interfaces available on your system
         # and how to activate them. For more information, see interfaces(5).
 
