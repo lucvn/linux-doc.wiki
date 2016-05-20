@@ -279,6 +279,7 @@ Enable firewall
 
 .. code:: bash
 
+    sudo apt-get install ufw
     sudo nano /etc/default/ufw
 
 *Update the configuration file:*
