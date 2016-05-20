@@ -12,7 +12,7 @@ SSH install
 
 .. code:: bash
 
-    sudo apt-get install openssh-server
+    sudo apt-get install nano openssh-server
 
 Configure network and hostname
 ------------------------------
