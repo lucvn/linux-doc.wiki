@@ -51,7 +51,7 @@ Useful commands
 
     sudo composer update --prefer-source --no-dev
     sudo php bin/console cache:clear --env=dev --no-debug
-    sudo php bin/console assetic:dump --env=dev --no-debug
+    sudo php bin/console assets:install
 
 .. code:: bash
 
