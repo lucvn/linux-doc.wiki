@@ -350,7 +350,7 @@ Install MySQL
 
     .. code:: ini
 
-    !include /etc/mysql/conf.d/dev.cnf
+        !include /etc/mysql/conf.d/dev.cnf
 
 .. code:: bash
 
