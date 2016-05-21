@@ -114,3 +114,4 @@ Useful commands
 .. code:: bash
 
     sudo php bin/console doctrine:fixtures:load
+    sudo php bin/console hautelook_alice:doctrine:fixtures:load
