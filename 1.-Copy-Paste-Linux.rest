@@ -134,9 +134,11 @@ Switch between interfaces
 
     ::
   
-        alias activate_home='sudo cp /etc/network/interfaces_home /etc/network/interfaces && sudo cp /etc/hosts_home /etc/hosts && sudo ifdown enp0s3 && sudo ifup enp0s3'
+        alias activate_home='sudo cp /etc/network/interfaces_home /etc/network/interfaces && sudo cp /etc/hosts_home /etc/hosts && sudo ifdown -a && sudo ifup -a'
 
-        alias activate_work='sudo cp /etc/network/interfaces_work /etc/network/interfaces && sudo cp /etc/hosts_work /etc/hosts && sudo ifdown enp0s3 && sudo ifup enp0s3'
+        alias activate_work='sudo cp /etc/network/interfaces_work /etc/network/interfaces && sudo cp /etc/hosts_work /etc/hosts && sudo ifdown -a && sudo ifup -a'
+
+        alias activate_host_only='sudo cp /etc/network/interfaces_host_only /etc/network/interfaces && sudo cp /etc/hosts_host_only /etc/hosts && sudo ifdown -a && sudo ifup -a'
 
         alias byebye='sudo shutdown -h now'
 
