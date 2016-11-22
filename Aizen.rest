@@ -1,0 +1,1 @@
+Application (PHP7 + opcache + apcu)
