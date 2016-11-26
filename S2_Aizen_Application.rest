@@ -10,7 +10,7 @@ Add two network cards (1 NAT + 1 Host-Only)
 Install ubuntu 16 (LTS)
 -----------------------
 
-| Follow the wizard :wink:
+Follow the wizard :wink:
 
 
 SSH install
@@ -187,4 +187,4 @@ Restart service
 
     sudo service ssh restart
 
-| Login with PUTTY :wink:
+Login with PUTTY :wink:
