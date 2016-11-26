@@ -148,3 +148,43 @@ Reboot
 .. code:: bash
 
     sudo reboot
+
+
+SSH config
+----------------------
+
+.. code:: bash
+
+    sudo nano /etc/ssh/sshd_config
+
+*Update existing settings:*
+
+    ::
+
+        Port 1022
+        PermitRootLogin no
+
+        ChallengeResponseAuthentication no
+        GSSAPIAuthentication no
+        RSAAuthentication no
+        RhostsRSAAuthentication no
+        KerberosAuthentication no
+
+        PasswordAuthentication yes
+        PubkeyAuthentication yes
+
+*Append to configuration file:*
+
+    ::
+
+        MaxAuthTries 2
+        UseDNS no
+        AddressFamily inet
+
+Restart service
+
+.. code:: bash
+
+    sudo service ssh restart
+
+| Login with PUTTY
