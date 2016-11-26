@@ -86,3 +86,21 @@ Both should show ``aizen`` now
 
     sudo hostname
     sudo hostname -f
+
+Useful shortcuts
+
+.. code:: bash
+
+    sudo nano /etc/bash.bashrc
+
+*Append to configuration file:*
+
+    ::
+  
+        alias byebye='sudo shutdown -h now'
+
+Reboot to take effect
+
+.. code:: bash
+
+    sudo reboot
