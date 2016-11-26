@@ -10,3 +10,83 @@ Install ubuntu 16 (LTS)
 -----------------------
 
 Follow the wizard :wink:
+
+
+SSH install
+----------------------
+
+.. code:: bash
+
+    sudo apt-get update
+    sudo apt-get install nano openssh-server
+
+
+Configure network and hostname
+------------------------------
+
+Update network configuration to use a static IP address
+
+.. code:: bash
+
+    sudo nano /etc/network/interfaces
+
+*File content:*
+
+    ::
+
+        # This file describes the network interfaces available on your system
+        # and how to activate them. For more information, see interfaces(5).
+
+        source /etc/network/interfaces.d/*
+
+        # The loopback network interface
+        auto lo
+        iface lo inet loopback
+
+        # The primary network interface
+        auto enp0s3
+        iface enp0s3 inet dhcp
+
+        # The secondary network interface
+        auto enp0s8
+        iface enp0s8 inet static
+        address 192.168.56.111
+        netmask 255.255.255.0
+        network 192.168.56.0
+        broadcast 192.168.56.255
+
+Update hosts
+
+.. code:: bash
+
+    sudo nano /etc/hosts
+
+*File content:*
+
+    ::
+
+        127.0.0.1      localhost localhost.localdomain localhost4 localhost4.localdomain4
+        192.168.56.111    aizen
+
+Update hostname
+
+.. code:: bash
+
+    sudo nano /etc/hostname
+
+*File content:*
+
+    ::
+
+        dev
+
+.. code:: bash
+
+    sudo service hostname restart
+
+Both should show ``dev`` now
+
+.. code:: bash
+
+    sudo hostname
+    sudo hostname -f
