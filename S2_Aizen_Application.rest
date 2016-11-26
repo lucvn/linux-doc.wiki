@@ -78,13 +78,13 @@ Update hostname
 
     ::
 
-        dev
+        aizen
 
 .. code:: bash
 
     sudo service hostname restart
 
-Both should show ``dev`` now
+Both should show ``aizen`` now
 
 .. code:: bash
 
