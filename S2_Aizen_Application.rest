@@ -187,4 +187,4 @@ Restart service
 
     sudo service ssh restart
 
-| Login with PUTTY
+Login with PUTTY :wink:
