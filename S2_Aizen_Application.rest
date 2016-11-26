@@ -80,10 +80,6 @@ Update hostname
 
         aizen
 
-.. code:: bash
-
-    sudo service hostname restart
-
 Both should show ``aizen`` now
 
 .. code:: bash
