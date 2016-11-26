@@ -1,5 +1,6 @@
 Application (PHP7 + opcache + apcu)
 
+
 Create virtual machine
 -----------------------
 
@@ -100,6 +101,49 @@ Useful shortcuts
         alias byebye='sudo shutdown -h now'
 
 Reboot to take effect
+
+.. code:: bash
+
+    sudo reboot
+
+
+Disable ipv6
+------------
+
+.. code:: bash
+
+    sudo nano /etc/sysctl.conf
+
+*Append to configuration file:*
+
+    .. code:: ini
+
+        # IPv6 disabled
+        net.ipv6.conf.all.disable_ipv6 = 1
+        net.ipv6.conf.default.disable_ipv6 = 1
+        net.ipv6.conf.lo.disable_ipv6 = 1
+
+.. code:: bash
+
+    sudo sysctl -p
+
+
+Install updates and reboot
+--------------------------
+
+Update the apt package database
+
+.. code:: bash
+
+    sudo apt-get update
+
+Install the latest updates
+
+.. code:: bash
+
+    sudo apt-get upgrade
+
+Reboot
 
 .. code:: bash
 
