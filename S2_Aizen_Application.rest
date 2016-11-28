@@ -184,11 +184,11 @@ SSH config
 
         ChallengeResponseAuthentication no
         GSSAPIAuthentication no
-        RSAAuthentication no
         RhostsRSAAuthentication no
         KerberosAuthentication no
+        PasswordAuthentication no
 
-        PasswordAuthentication yes
+        RSAAuthentication yes
         PubkeyAuthentication yes
 
 *Append to configuration file:*
@@ -197,6 +197,7 @@ SSH config
 
         MaxAuthTries 2
         UseDNS no
+        # Disable ipv6
         AddressFamily inet
 
 Restart service
