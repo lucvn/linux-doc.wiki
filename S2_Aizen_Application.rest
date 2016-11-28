@@ -181,12 +181,16 @@ SSH config
 
         Port 1022
         PermitRootLogin no
+        UsePrivilegeSeparation yes
+        StrictModes yes
+        X11Forwarding no
 
         ChallengeResponseAuthentication no
         GSSAPIAuthentication no
         RhostsRSAAuthentication no
         KerberosAuthentication no
         PasswordAuthentication no
+        HostbasedAuthentication no
 
         RSAAuthentication yes
         PubkeyAuthentication yes
@@ -199,6 +203,9 @@ SSH config
         UseDNS no
         # Disable ipv6
         AddressFamily inet
+        # Do you need port forwarding?
+        AllowTcpForwarding no
+
 
 Restart service
 
