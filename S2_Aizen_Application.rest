@@ -272,7 +272,7 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
     sudo apt-get install ntp ntpdate
 
 
-Enable firewall
+Enable firewall :fire:
 ---------------
 
 
