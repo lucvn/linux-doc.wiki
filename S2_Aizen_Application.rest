@@ -56,6 +56,8 @@ Update network configuration to use a static IP address
         network 192.168.56.0
         broadcast 192.168.56.255
 
+Login with PUTTY :wink:
+
 Update hosts
 
 .. code:: bash
@@ -203,4 +205,4 @@ Restart service
 
     sudo service ssh restart
 
-Login with PUTTY :wink:
+Relogin with PUTTY with the new settings :wink:
