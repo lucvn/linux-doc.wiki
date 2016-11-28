@@ -219,7 +219,7 @@ Update welcome banner
 
     sudo nano /etc/issue.net
 
-*Replace file content:*
+*File content:*
 
     ::
   
@@ -235,3 +235,31 @@ Restart service
     sudo service ssh restart
 
 Relogin with PUTTY with the new settings :wink:
+
+Change the default shell to bash ``<-- No``
+
+.. code:: bash
+
+    sudo dpkg-reconfigure dash
+
+Disable AppArmor
+
+You don't need it to configure a secure system, and it usually causes more problems than advantages
+
+.. code:: bash
+
+    # stop service
+    sudo service apparmor stop
+
+    # remove from startup
+    sudo update-rc.d -f apparmor remove 
+
+    # uninstall
+    sudo apt-get remove apparmor apparmor-utils
+
+
+Synchronize the system clock with a NTP (network time protocol) server over the Internet
+
+.. code:: bash
+
+    sudo apt-get install ntp ntpdate
