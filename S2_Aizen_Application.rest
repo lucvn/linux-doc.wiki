@@ -223,7 +223,7 @@ Update welcome banner
 
     ::
   
-        WARNING: You are accessing a U.S. Government information system.
+        WARNING: You are accessing a U.S. Government informational system.
 
         Unauthorized or improper use of this system may result in disciplinary action, as well as civil and criminal penalties.
 
