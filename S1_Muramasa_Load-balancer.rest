@@ -1,1 +1,1 @@
-Load balancer (Varnish + Nginx + SSL)
+Load balancer (Varnish + Nginx + SSL) - 192.168.56.110
