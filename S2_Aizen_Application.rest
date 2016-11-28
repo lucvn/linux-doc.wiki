@@ -4,17 +4,20 @@ Application (PHP7 + opcache + apcu) - 192.168.56.111
 Create virtual machine
 -----------------------
 
+
 Add two network cards (1 NAT + 1 Host-Only)
 
 
 Install ubuntu 16 (LTS)
 -----------------------
 
+
 Follow the wizard :wink:
 
 
 SSH install
 ----------------------
+
 
 .. code:: bash
 
@@ -24,6 +27,7 @@ SSH install
 
 Configure network and hostname
 ------------------------------
+
 
 Update network configuration to use a static IP address
 
@@ -112,6 +116,7 @@ Reboot to take effect
 Disable ipv6
 ------------
 
+
 .. code:: bash
 
     sudo nano /etc/sysctl.conf
@@ -132,6 +137,7 @@ Disable ipv6
 
 Install updates and reboot
 --------------------------
+
 
 Update the apt package database
 
@@ -154,6 +160,7 @@ Reboot
 
 SSH config
 ----------------------
+
 
 .. code:: bash
 
@@ -263,3 +270,40 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 .. code:: bash
 
     sudo apt-get install ntp ntpdate
+
+
+Enable firewall
+---------------
+
+
+.. code:: bash
+
+    sudo apt-get install ufw
+    sudo nano /etc/default/ufw
+
+*Update the configuration file:*
+
+    ::
+
+        IPV6=no
+
+.. code:: bash
+
+    sudo ufw enable
+    sudo ufw allow 1022
+    sudo ufw default deny
+
+.. code:: bash
+
+    // HTTP ports
+    sudo ufw allow 80 && sudo ufw allow 1080 && sudo ufw allow 443
+
+.. code:: bash
+
+    // MySQL ports
+    sudo ufw allow 1306
+
+.. code:: bash
+
+    // Email ports
+    sudo ufw allow 465 && sudo ufw allow 25 && sudo ufw allow 587 && sudo ufw allow 143 && sudo ufw allow 993 && sudo ufw allow 110 && sudo ufw allow 995
