@@ -180,10 +180,13 @@ SSH config
     ::
 
         Port 1022
+        Protocol 2
         PermitRootLogin no
         UsePrivilegeSeparation yes
         StrictModes yes
         X11Forwarding no
+        IgnoreRhosts yes
+        Banner /etc/issue.net
 
         ChallengeResponseAuthentication no
         GSSAPIAuthentication no
@@ -205,6 +208,24 @@ SSH config
         AddressFamily inet
         # Do you need port forwarding?
         AllowTcpForwarding no
+        # Configure Idle Log Out Timeout Interval
+        ClientAliveInterval 300
+        ClientAliveCountMax 0
+
+
+Update welcome banner
+
+.. code:: bash
+
+    sudo nano /etc/issue.net
+
+*Replace file content:*
+
+    ::
+  
+        WARNING: You are accessing a U.S. Government information system.
+
+        Unauthorized or improper use of this system may result in disciplinary action, as well as civil and criminal penalties.
 
 
 Restart service
