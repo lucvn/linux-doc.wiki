@@ -45,6 +45,7 @@ Uninstall node.js
     sudo npm install -g gulp
 
     sudo npm install -g gulpjs/gulp-cli#4.0
+    sudo npm install -g gulp-cli@1.2.2
 
 .. code:: bash
 
