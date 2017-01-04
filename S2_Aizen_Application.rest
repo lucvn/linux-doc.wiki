@@ -230,7 +230,7 @@ Update welcome banner
 
     ::
   
-        WARNING: You are accessing a Zimbabwe Government informational system.
+        WARNING: You are accessing a Chinese Government informational system.
 
         Unauthorized or improper use of this system may result in disciplinary action, as well as civil and criminal penalties.
 
