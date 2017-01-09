@@ -113,6 +113,8 @@ Reboot to take effect
     sudo reboot
 
 
+Change PUTTY settings :wink:
+
 Disable ipv6
 ------------
 
