@@ -25,6 +25,8 @@ SSH install
     sudo apt-get install nano openssh-server
 
 
+Login with PUTTY :wink:
+
 Configure network and hostname
 ------------------------------
 
@@ -59,8 +61,6 @@ Update network configuration to use a static IP address
         netmask 255.255.255.0
         network 192.168.56.0
         broadcast 192.168.56.255
-
-Login with PUTTY :wink:
 
 Update hosts
 
