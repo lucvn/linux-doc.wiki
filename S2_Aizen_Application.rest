@@ -43,6 +43,11 @@ Update network configuration to use a static IP address
         auto enp0s8
         iface enp0s8 inet dhcp
 
+Restart network
+
+.. code:: bash
+
+    sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a
 
 Login with PUTTY :wink:
 
