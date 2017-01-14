@@ -51,6 +51,8 @@ Restart network
 
 Get temporary ip address
 
+.. code:: bash
+
     sudo ifconfig|more
 
 Login with PUTTY :wink:
