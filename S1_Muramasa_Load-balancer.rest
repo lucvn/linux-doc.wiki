@@ -1,1 +1,327 @@
 Load balancer (Varnish + Nginx + SSL) - 192.168.56.110
+
+Create virtual machine
+-----------------------
+
+Add two network cards (1 NAT + 1 Host-Only -> DHCP)
+
+Install ubuntu 16 (LTS)
+-----------------------
+
+Follow the wizard :wink:
+
+SSH install
+----------------------
+
+.. code:: bash
+
+    sudo apt-get update
+    sudo apt-get install nano openssh-server
+
+Temporary Configure network and hostname
+------------------------------
+
+Update network configuration to use a static IP address
+
+.. code:: bash
+
+    sudo nano /etc/network/interfaces
+
+*Append to configuration file:*
+
+    ::
+
+        # The secondary network interface
+        auto enp0s8
+        iface enp0s8 inet dhcp
+
+Restart network
+
+.. code:: bash
+
+    sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a
+
+Get temporary ip address
+
+.. code:: bash
+
+    sudo ifconfig|more
+
+****
+
+Login with PUTTY (with temporary settings) :wink:
+=================================================
+
+****
+
+Configure network and hostname
+------------------------------
+
+Update network configuration to use a static IP address
+
+.. code:: bash
+
+    sudo nano /etc/network/interfaces
+
+*File content:*
+
+    ::
+
+        # This file describes the network interfaces available on your system
+        # and how to activate them. For more information, see interfaces(5).
+
+        source /etc/network/interfaces.d/*
+
+        # The loopback network interface
+        auto lo
+        iface lo inet loopback
+
+        # The primary network interface
+        auto enp0s3
+        iface enp0s3 inet dhcp
+
+        # The secondary network interface
+        auto enp0s8
+        iface enp0s8 inet static
+        address 192.168.56.110
+        netmask 255.255.255.0
+        network 192.168.56.0
+        broadcast 192.168.56.255
+
+Update hosts
+
+.. code:: bash
+
+    sudo nano /etc/hosts
+
+*File content:*
+
+    ::
+
+        127.0.0.1      localhost localhost.localdomain localhost4 localhost4.localdomain4
+        192.168.56.110    muramasa
+
+Update hostname
+
+.. code:: bash
+
+    sudo nano /etc/hostname
+
+*File content:*
+
+    ::
+
+        muramasa
+
+Both should show ``muramasa`` now
+
+.. code:: bash
+
+    sudo hostname
+    sudo hostname -f
+
+SSH config
+----------------------
+
+.. code:: bash
+
+    cd
+    mkdir .ssh
+    touch .ssh/authorized_keys
+    chmod 700 .ssh
+    chmod 640 .ssh/authorized_keys
+
+
+🏷 Client Side
+
+.. code:: bash
+
+    ssh-keygen -t rsa -b 4096 -C "lucian.voinea.2005@gmail.com"
+    cat ~/.ssh/id_rsa.pub | ssh -p 22 vexxx@192.168.56.110 'cat >> .ssh/authorized_keys'
+
+💻 Server Side
+
+.. code:: bash
+
+    sudo nano /etc/ssh/sshd_config
+
+*Update existing settings:*
+
+    ::
+
+        Port 1022
+        Protocol 2
+        PermitRootLogin no
+        UsePrivilegeSeparation yes
+        StrictModes yes
+        X11Forwarding no
+        IgnoreRhosts yes
+        Banner /etc/issue.net
+
+        ChallengeResponseAuthentication no
+        GSSAPIAuthentication no
+        RhostsRSAAuthentication no
+        KerberosAuthentication no
+        PasswordAuthentication no
+        HostbasedAuthentication no
+
+        RSAAuthentication yes
+        PubkeyAuthentication yes
+
+*Append to configuration file:*
+
+    ::
+
+        MaxAuthTries 2
+        UseDNS no
+        # Disable ipv6
+        AddressFamily inet
+        # Do you need port forwarding?
+        AllowTcpForwarding no
+        # Configure Idle Log Out Timeout Interval
+        ClientAliveInterval 300
+        ClientAliveCountMax 0
+
+Update welcome banner
+
+.. code:: bash
+
+    sudo nano /etc/issue.net
+
+*File content:*
+
+    ::
+  
+        WARNING: You are accessing a Chinese Government informational system.
+
+        Unauthorized or improper use of this system may result in disciplinary action, as well as civil and criminal penalties.
+
+Restart service
+
+.. code:: bash
+
+    sudo service ssh restart
+
+Shutdown to change network (Host-Only without DHCP)
+
+.. code:: bash
+
+    sudo shutdown -h now
+
+****
+
+Relogin with PUTTY (with the new settings)  :wink:
+================================================
+
+****
+
+Useful shortcuts
+----------------
+
+.. code:: bash
+
+    sudo nano /etc/bash.bashrc
+
+*Append to configuration file:*
+
+    ::
+  
+        alias byebye='sudo shutdown -h now'
+        alias network_restart='sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a'
+
+Disable ipv6
+------------
+
+.. code:: bash
+
+    sudo nano /etc/sysctl.conf
+
+*Append to configuration file:*
+
+    .. code:: ini
+
+        # IPv6 disabled
+        net.ipv6.conf.all.disable_ipv6 = 1
+        net.ipv6.conf.default.disable_ipv6 = 1
+        net.ipv6.conf.lo.disable_ipv6 = 1
+
+.. code:: bash
+
+    sudo sysctl -p
+
+Install updates and reboot
+--------------------------
+
+Update the apt package database
+
+.. code:: bash
+
+    sudo apt-get update
+
+Install the latest updates
+
+.. code:: bash
+
+    sudo apt-get upgrade
+
+Reboot
+
+.. code:: bash
+
+    sudo reboot
+
+Change the default shell to bash
+--------------------------------
+
+.. code:: bash
+
+    sudo dpkg-reconfigure dash
+
+Select *'No'* from the dialog
+
+Disable AppArmor
+----------------
+
+You don't need it to configure a secure system, and it usually causes more problems than advantages
+
+.. code:: bash
+
+    # stop service
+    sudo service apparmor stop
+
+    # remove from startup
+    sudo update-rc.d -f apparmor remove 
+
+    # uninstall
+    sudo apt-get remove apparmor apparmor-utils
+
+Synchronize the system clock with a NTP (network time protocol) server over the Internet
+
+.. code:: bash
+
+    sudo apt-get install ntp ntpdate
+
+Enable firewall :fire:
+----------------------
+
+.. code:: bash
+
+    sudo apt-get install ufw
+    sudo nano /etc/default/ufw
+
+*Update the configuration file:*
+
+    ::
+
+        IPV6=no
+
+.. code:: bash
+
+    sudo ufw enable
+    sudo ufw allow 1022
+    sudo ufw default deny
+
+.. code:: bash
+
+    // HTTP ports
+    sudo ufw allow 80 && sudo ufw allow 1080 && sudo ufw allow 443
