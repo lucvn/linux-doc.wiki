@@ -232,8 +232,6 @@ Useful shortcuts
         alias byebye='sudo shutdown -h now'
 
 
-Change PUTTY settings :wink:
-
 Disable ipv6
 ------------
 
