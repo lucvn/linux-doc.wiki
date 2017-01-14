@@ -220,6 +220,8 @@ Relogin with PUTTY with the new settings  :wink:
 
 
 Useful shortcuts
+----------------
+
 
 .. code:: bash
 
