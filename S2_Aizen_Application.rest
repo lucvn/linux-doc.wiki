@@ -222,7 +222,7 @@ Shutdown to change network (Host-Only without DHCP)
 
 ****
 
-Relogin with PUTTY with the new settings  :wink:
+Relogin with PUTTY (with the new settings)  :wink:
 ================================================
 
 ****
