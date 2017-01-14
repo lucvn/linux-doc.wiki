@@ -1,33 +1,25 @@
 Application (PHP7 + opcache + apcu) - 192.168.56.111
 
-
 Create virtual machine
 -----------------------
 
-
 Add two network cards (1 NAT + 1 Host-Only -> DHCP)
-
 
 Install ubuntu 16 (LTS)
 -----------------------
 
-
 Follow the wizard :wink:
-
 
 SSH install
 ----------------------
-
 
 .. code:: bash
 
     sudo apt-get update
     sudo apt-get install nano openssh-server
 
-
 Temporary Configure network and hostname
 ------------------------------
-
 
 Update network configuration to use a static IP address
 
@@ -64,7 +56,6 @@ Login with PUTTY (with temporary settings) :wink:
 
 Configure network and hostname
 ------------------------------
-
 
 Update network configuration to use a static IP address
 
@@ -132,7 +123,6 @@ Both should show ``aizen`` now
 SSH config
 ----------------------
 
-
 .. code:: bash
 
     cd
@@ -192,7 +182,6 @@ SSH config
         ClientAliveInterval 300
         ClientAliveCountMax 0
 
-
 Update welcome banner
 
 .. code:: bash
@@ -206,7 +195,6 @@ Update welcome banner
         WARNING: You are accessing a Chinese Government informational system.
 
         Unauthorized or improper use of this system may result in disciplinary action, as well as civil and criminal penalties.
-
 
 Restart service
 
@@ -227,10 +215,8 @@ Relogin with PUTTY (with the new settings)  :wink:
 
 ****
 
-
 Useful shortcuts
 ----------------
-
 
 .. code:: bash
 
@@ -243,10 +229,8 @@ Useful shortcuts
         alias byebye='sudo shutdown -h now'
         alias network_restart='sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a'
 
-
 Disable ipv6
 ------------
-
 
 .. code:: bash
 
@@ -265,10 +249,8 @@ Disable ipv6
 
     sudo sysctl -p
 
-
 Install updates and reboot
 --------------------------
-
 
 Update the apt package database
 
@@ -287,9 +269,6 @@ Reboot
 .. code:: bash
 
     sudo reboot
-
-
-
 
 Change the default shell to bash
 --------------------------------
@@ -316,17 +295,14 @@ You don't need it to configure a secure system, and it usually causes more probl
     # uninstall
     sudo apt-get remove apparmor apparmor-utils
 
-
 Synchronize the system clock with a NTP (network time protocol) server over the Internet
 
 .. code:: bash
 
     sudo apt-get install ntp ntpdate
 
-
 Enable firewall :fire:
----------------
-
+----------------------
 
 .. code:: bash
 
@@ -349,6 +325,10 @@ Enable firewall :fire:
 
     // HTTP ports
     sudo ufw allow 80 && sudo ufw allow 1080 && sudo ufw allow 443
+
+
+
+
 
 
 Install webserver
