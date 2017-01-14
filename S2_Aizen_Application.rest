@@ -58,7 +58,7 @@ Get temporary ip address
 ****
 
 Login with PUTTY (with temporary settings) :wink:
--------------------------------------------------
+=================================================
 
 ****
 
