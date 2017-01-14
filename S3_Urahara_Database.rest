@@ -1,4 +1,4 @@
-Database (MySql) - 192.168.56.112
+Database (MySql + Filebeat) - 192.168.56.112
 
 Create virtual machine
 -----------------------
