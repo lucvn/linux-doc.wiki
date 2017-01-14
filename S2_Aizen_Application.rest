@@ -31,7 +31,6 @@ Update network configuration to use a static IP address
 
     ::
 
-        # The secondary network interface
         auto enp0s8
         iface enp0s8 inet dhcp
 
