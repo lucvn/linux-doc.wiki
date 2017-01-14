@@ -207,7 +207,15 @@ Restart service
 
     sudo service ssh restart
 
-Relogin with PUTTY with the new settings :wink:
+Shutdown to change network (Host-Only without DHCP)
+
+.. code:: bash
+
+    sudo shutdown -h now
+
+
+Relogin with PUTTY with the new settings  :wink:
+
 
 Useful shortcuts
 
@@ -220,12 +228,6 @@ Useful shortcuts
     ::
   
         alias byebye='sudo shutdown -h now'
-
-Reboot to take effect
-
-.. code:: bash
-
-    sudo reboot
 
 
 Change PUTTY settings :wink:
