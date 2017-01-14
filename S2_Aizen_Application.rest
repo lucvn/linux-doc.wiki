@@ -5,7 +5,7 @@ Create virtual machine
 -----------------------
 
 
-Add two network cards (1 NAT + 1 Host-Only)
+Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 
 
 Install ubuntu 16 (LTS)
@@ -23,6 +23,25 @@ SSH install
 
     sudo apt-get update
     sudo apt-get install nano openssh-server
+
+
+Temporary Configure network and hostname
+------------------------------
+
+
+Update network configuration to use a static IP address
+
+.. code:: bash
+
+    sudo nano /etc/network/interfaces
+
+*Append to configuration file:*
+
+    ::
+
+        # The secondary network interface
+        auto enp0s8
+        iface enp0s8 inet dhcp
 
 
 Login with PUTTY :wink:
