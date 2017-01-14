@@ -55,7 +55,7 @@ Get temporary ip address
 
     sudo ifconfig|more
 
-Login with PUTTY :wink:
+Login with PUTTY (with temporary settings) :wink:
 
 Configure network and hostname
 ------------------------------
