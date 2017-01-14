@@ -49,6 +49,10 @@ Restart network
 
     sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a
 
+Get temporary ip address
+
+    sudo ifconfig|more
+
 Login with PUTTY :wink:
 
 Configure network and hostname
