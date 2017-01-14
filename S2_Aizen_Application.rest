@@ -1,4 +1,4 @@
-Application (PHP7 + opcache + apcu) - 192.168.56.111
+Application (PHP7 + opcache + apcu + Filebeat) - 192.168.56.111
 
 Create virtual machine
 -----------------------
