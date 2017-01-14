@@ -298,7 +298,7 @@ Change the default shell to bash
 
     sudo dpkg-reconfigure dash
 
-Select 'No' from the dialog
+Select *'No'* from the dialog
 
 Disable AppArmor
 ----------------
