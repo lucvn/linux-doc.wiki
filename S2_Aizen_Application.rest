@@ -195,12 +195,6 @@ Update welcome banner
 
         Unauthorized or improper use of this system may result in disciplinary action, as well as civil and criminal penalties.
 
-Restart service
-
-.. code:: bash
-
-    sudo service ssh restart
-
 Shutdown to change network (Host-Only without DHCP)
 
 .. code:: bash
