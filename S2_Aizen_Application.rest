@@ -124,72 +124,6 @@ Both should show ``aizen`` now
     sudo hostname
     sudo hostname -f
 
-Useful shortcuts
-
-.. code:: bash
-
-    sudo nano /etc/bash.bashrc
-
-*Append to configuration file:*
-
-    ::
-  
-        alias byebye='sudo shutdown -h now'
-
-Reboot to take effect
-
-.. code:: bash
-
-    sudo reboot
-
-
-Change PUTTY settings :wink:
-
-Disable ipv6
-------------
-
-
-.. code:: bash
-
-    sudo nano /etc/sysctl.conf
-
-*Append to configuration file:*
-
-    .. code:: ini
-
-        # IPv6 disabled
-        net.ipv6.conf.all.disable_ipv6 = 1
-        net.ipv6.conf.default.disable_ipv6 = 1
-        net.ipv6.conf.lo.disable_ipv6 = 1
-
-.. code:: bash
-
-    sudo sysctl -p
-
-
-Install updates and reboot
---------------------------
-
-
-Update the apt package database
-
-.. code:: bash
-
-    sudo apt-get update
-
-Install the latest updates
-
-.. code:: bash
-
-    sudo apt-get upgrade
-
-Reboot
-
-.. code:: bash
-
-    sudo reboot
-
-
 SSH config
 ----------------------
 
@@ -274,6 +208,74 @@ Restart service
     sudo service ssh restart
 
 Relogin with PUTTY with the new settings :wink:
+
+Useful shortcuts
+
+.. code:: bash
+
+    sudo nano /etc/bash.bashrc
+
+*Append to configuration file:*
+
+    ::
+  
+        alias byebye='sudo shutdown -h now'
+
+Reboot to take effect
+
+.. code:: bash
+
+    sudo reboot
+
+
+Change PUTTY settings :wink:
+
+Disable ipv6
+------------
+
+
+.. code:: bash
+
+    sudo nano /etc/sysctl.conf
+
+*Append to configuration file:*
+
+    .. code:: ini
+
+        # IPv6 disabled
+        net.ipv6.conf.all.disable_ipv6 = 1
+        net.ipv6.conf.default.disable_ipv6 = 1
+        net.ipv6.conf.lo.disable_ipv6 = 1
+
+.. code:: bash
+
+    sudo sysctl -p
+
+
+Install updates and reboot
+--------------------------
+
+
+Update the apt package database
+
+.. code:: bash
+
+    sudo apt-get update
+
+Install the latest updates
+
+.. code:: bash
+
+    sudo apt-get upgrade
+
+Reboot
+
+.. code:: bash
+
+    sudo reboot
+
+
+
 
 Change the default shell to bash ``<-- No``
 
