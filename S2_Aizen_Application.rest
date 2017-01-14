@@ -144,6 +144,8 @@ SSH config
     ssh-keygen -t rsa -b 4096 -C "lucian.voinea.2005@gmail.com"
     cat ~/.ssh/id_rsa.pub | ssh -p 22 vexxx@192.168.56.111 'cat >> .ssh/authorized_keys'
 
+💻 Server Side
+
 .. code:: bash
 
     sudo nano /etc/ssh/sshd_config
