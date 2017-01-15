@@ -15,6 +15,8 @@ SSH install
 
 .. code:: bash
 
+    # apt-get install -f
+    # sudo dpkg --configure -a
     sudo apt-get update
     sudo apt-get install nano openssh-server
 
@@ -31,7 +33,6 @@ Update network configuration to use a static IP address
 
     ::
 
-        # The secondary network interface
         auto enp0s8
         iface enp0s8 inet dhcp
 
@@ -195,12 +196,6 @@ Update welcome banner
         WARNING: You are accessing a Chinese Government informational system.
 
         Unauthorized or improper use of this system may result in disciplinary action, as well as civil and criminal penalties.
-
-Restart service
-
-.. code:: bash
-
-    sudo service ssh restart
 
 Shutdown to change network (Host-Only without DHCP)
 
