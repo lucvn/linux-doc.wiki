@@ -477,3 +477,94 @@ Location for main configuration file
 .. code:: bash
 
     sudo nano /etc/apache2/apache2.conf
+
+🍸 Install PHP and modules
+-----------------------
+
+.. code:: bash
+
+    sudo add-apt-repository ppa:ondrej/php
+    sudo apt-get update
+
+    sudo apt-get install libapache2-mod-php7.0 php7.0 php7.0-mysql php7.0-imap php7.0-intl php7.0-mcrypt php7.0-curl php7.0-xml php-apcu
+ 
+    sudo apt-get install libapache2-mod-php5 php5 php5-mysql php5-imap php5-intl php5-mcrypt php5-apcu php5-curl
+
+
+.. code:: bash
+
+    sudo phpenmod mcrypt
+
+    sudo php5enmod mcrypt
+
+.. code:: bash
+
+    # sudo php5dismod xdebug
+
+.. code:: bash
+
+    sudo nano /etc/php/7.0/mods-available/dev.ini
+
+    sudo nano /etc/php5/mods-available/dev.ini
+
+*File content:*
+
+    .. code:: ini
+
+        ; DEV configuration
+        ; priority=40
+
+        session.name = __utnd
+        date.timezone = Europe/Bucharest
+
+        short_open_tag = Off
+        magic_quotes_gpc = Off
+        register_globals = Off
+        session.autostart = Off
+
+        expose_php = Off
+
+        max_execution_time = 30
+        max_input_time = 30
+
+        ; xdebug.max_nesting_level = 250
+
+.. code:: bash
+
+    sudo phpenmod dev
+    # sudo ln -s /etc/php/mods-available/dev.ini /etc/php/7.0/apache2/conf.d/40-dev.ini
+
+    sudo php5enmod dev
+
+.. code:: bash
+
+    sudo nano /etc/php/7.0/mods-available/apcu.ini
+
+    sudo nano /etc/php5/mods-available/apcu.ini
+
+*Append to configuration file:*
+
+    .. code:: ini
+
+        apc.enabled = 1
+        apc.enable_cli = 0
+        apc.shm_size = 32M
+        apc.enable_opcode_cache = 0
+
+.. code:: bash
+
+    sudo nano /etc/php/7.0/mods-available/opcache.ini
+
+    sudo nano /etc/php5/mods-available/opcache.ini
+
+*Append to configuration file:*
+
+    .. code:: ini
+
+        opcache.memory_consumption = 512
+        opcache.max_accelerated_files = 50000
+
+.. code:: bash
+
+    sudo service apache2 restart
+    sudo service apache2 reload
