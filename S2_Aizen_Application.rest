@@ -320,3 +320,160 @@ Enable firewall :fire:
 
     // HTTP ports
     sudo ufw allow 1080 && sudo ufw allow 1081
+
+Install webserver
+-----------------
+
+.. code:: bash
+
+    sudo add-apt-repository ppa:ondrej/apache2
+    sudo apt-get update
+
+    sudo apt-get install apache2
+
+.. code:: bash
+
+    sudo nano /etc/apache2/sites-available/dev.conf
+
+*File content:*
+
+    ::
+
+        ServerName aizen
+        
+        # For HTTPS Support
+        Protocols h2 http/1.1
+
+        # For HTTP Support
+        Protocols h2c http/1.1
+
+        <VirtualHost *:1080>
+        	ServerAdmin webmaster@localhost
+        	DocumentRoot /var/www/vhosts/dev/web
+        	ErrorLog ${APACHE_LOG_DIR}/dev-error.log
+        	CustomLog ${APACHE_LOG_DIR}/dev-access.log combined
+        </VirtualHost>
+
+        <Directory "/var/www/vhosts/dev/web">
+
+        	Options FollowSymlinks
+        	AllowOverride None
+        	Require all granted
+
+                <IfModule mod_dir.c>
+        	    DirectoryIndex app.php
+        	</IfModule>
+
+        	<IfModule mod_negotiation.c>
+	        	Options -MultiViews
+        	</IfModule>
+
+        	<IfModule mod_rewrite.c>
+        		RewriteEngine On
+
+        		RewriteCond %{REQUEST_URI}::$1 ^(/.+)/(.*)::\2$
+        		RewriteRule ^(.*) - [E=BASE:%1]
+
+        		RewriteCond %{HTTP:Authorization} .
+        		RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+        		RewriteCond %{ENV:REDIRECT_STATUS} ^$
+        		RewriteRule ^app\.php(?:/(.*)|$) %{ENV:BASE}/$1 [R=301,L]
+
+        		RewriteCond %{REQUEST_FILENAME} -f
+        		RewriteRule ^ - [L]
+
+        		RewriteRule ^ %{ENV:BASE}/app.php [L]
+        	</IfModule>
+
+        	<IfModule !mod_rewrite.c>
+        		<IfModule mod_alias.c>
+        			RedirectMatch 302 ^/$ /app.php/
+        		</IfModule>
+        	</IfModule>
+   
+        </Directory>
+
+Configuration for dev develop branch
+
+.. code:: bash
+
+    sudo nano /etc/apache2/sites-available/dev-develop.conf
+
+*File content:*
+
+    ::
+
+        <VirtualHost *:1081>
+        	ServerAdmin webmaster@localhost
+        	DocumentRoot /var/www/vhosts/dev-develop/web
+        	ErrorLog ${APACHE_LOG_DIR}/dev-develop-error.log
+        	CustomLog ${APACHE_LOG_DIR}/dev-develop-access.log combined
+        </VirtualHost>
+
+        <Directory "/var/www/vhosts/dev-develop/web">
+
+        	Options FollowSymlinks
+        	AllowOverride None
+        	Require all granted
+
+        	DirectoryIndex app.php
+
+        	<IfModule mod_negotiation.c>
+	        	Options -MultiViews
+        	</IfModule>
+
+        	<IfModule mod_rewrite.c>
+        		RewriteEngine On
+
+        		RewriteCond %{REQUEST_URI}::$1 ^(/.+)/(.*)::\2$
+        		RewriteRule ^(.*) - [E=BASE:%1]
+
+        		RewriteCond %{HTTP:Authorization} .
+        		RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+        		RewriteCond %{ENV:REDIRECT_STATUS} ^$
+        		RewriteRule ^app\.php(?:/(.*)|$) %{ENV:BASE}/$1 [R=301,L]
+
+        		RewriteCond %{REQUEST_FILENAME} -f
+        		RewriteRule ^ - [L]
+
+        		RewriteRule ^ %{ENV:BASE}/app.php [L]
+        	</IfModule>
+
+        	<IfModule !mod_rewrite.c>
+        		<IfModule mod_alias.c>
+        			RedirectMatch 302 ^/$ /app.php/
+        		</IfModule>
+        	</IfModule>
+   
+        </Directory>
+
+.. code:: bash
+
+    sudo a2enmod rewrite
+    sudo a2enmod http2
+
+    sudo a2ensite dev
+    sudo a2ensite dev-develop
+    sudo a2dissite 000-default
+
+    sudo service apache2 restart
+    sudo service apache2 reload
+
+.. code:: bash
+
+    sudo nano /etc/apache2/ports.conf
+
+*Append to configuration file:*
+
+    ::
+
+        Listen 1080
+        Listen 1081
+
+Location for main configuration file
+
+.. code:: bash
+
+    sudo nano /etc/apache2/apache2.conf
