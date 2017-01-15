@@ -347,7 +347,7 @@ Enable firewall :fire:
         # For HTTP Support
         Protocols h2c http/1.1
 
-        <VirtualHost *:1080>
+        <VirtualHost 192.168.56.110:1080>
         	ServerAdmin webmaster@localhost
         	DocumentRoot /var/www/vhosts/dev/web
         	ErrorLog ${APACHE_LOG_DIR}/dev-error.log
@@ -404,7 +404,7 @@ Configuration for dev develop branch
 
     ::
 
-        <VirtualHost *:1081>
+        <VirtualHost 192.168.56.110:1081>
         	ServerAdmin webmaster@localhost
         	DocumentRoot /var/www/vhosts/dev-develop/web
         	ErrorLog ${APACHE_LOG_DIR}/dev-develop-error.log
