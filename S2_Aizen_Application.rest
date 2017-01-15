@@ -487,15 +487,10 @@ Location for main configuration file
     sudo apt-get update
 
     sudo apt-get install libapache2-mod-php7.0 php7.0 php7.0-mysql php7.0-imap php7.0-intl php7.0-mcrypt php7.0-curl php7.0-xml php-apcu
- 
-    sudo apt-get install libapache2-mod-php5 php5 php5-mysql php5-imap php5-intl php5-mcrypt php5-apcu php5-curl
-
 
 .. code:: bash
 
     sudo phpenmod mcrypt
-
-    sudo php5enmod mcrypt
 
 .. code:: bash
 
@@ -504,8 +499,6 @@ Location for main configuration file
 .. code:: bash
 
     sudo nano /etc/php/7.0/mods-available/dev.ini
-
-    sudo nano /etc/php5/mods-available/dev.ini
 
 *File content:*
 
@@ -527,20 +520,13 @@ Location for main configuration file
         max_execution_time = 30
         max_input_time = 30
 
-        ; xdebug.max_nesting_level = 250
-
 .. code:: bash
 
     sudo phpenmod dev
-    # sudo ln -s /etc/php/mods-available/dev.ini /etc/php/7.0/apache2/conf.d/40-dev.ini
-
-    sudo php5enmod dev
 
 .. code:: bash
 
     sudo nano /etc/php/7.0/mods-available/apcu.ini
-
-    sudo nano /etc/php5/mods-available/apcu.ini
 
 *Append to configuration file:*
 
@@ -554,8 +540,6 @@ Location for main configuration file
 .. code:: bash
 
     sudo nano /etc/php/7.0/mods-available/opcache.ini
-
-    sudo nano /etc/php5/mods-available/opcache.ini
 
 *Append to configuration file:*
 
