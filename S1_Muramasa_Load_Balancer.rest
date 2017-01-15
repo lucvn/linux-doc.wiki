@@ -316,6 +316,11 @@ Enable firewall :fire:
     sudo ufw allow 1022
     sudo ufw default deny
 
+.. code:: bash
+
+    // HTTP ports
+    sudo ufw allow 80 && sudo ufw allow 1080 && sudo ufw allow 1081
+
 
 Install Nginx
 ----------------------
