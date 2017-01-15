@@ -361,7 +361,7 @@ Enable firewall :fire:
         	Require all granted
 
                 <IfModule mod_dir.c>
-        	    DirectoryIndex app.php
+        	        DirectoryIndex app.php
         	</IfModule>
 
         	<IfModule mod_negotiation.c>
