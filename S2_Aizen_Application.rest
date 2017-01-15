@@ -321,7 +321,7 @@ Enable firewall :fire:
     // HTTP ports
     sudo ufw allow 1080 && sudo ufw allow 1081
 
-Install webserver
+🅰️ Install webserver
 -----------------
 
 .. code:: bash
