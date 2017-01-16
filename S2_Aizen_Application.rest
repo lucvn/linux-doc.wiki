@@ -321,6 +321,13 @@ Enable firewall :fire:
     // HTTP ports
     sudo ufw allow 1080 && sudo ufw allow 1081
 
+Install ACL system
+------------------
+
+.. code:: bash
+
+    sudo apt-get install acl
+
 Install composer
 ----------------
 
@@ -363,13 +370,6 @@ Install git
     ::
 
         git:x:1001:1001:,,,:/home/git:/usr/bin/git-shell
-
-Install ACL system
-------------------
-
-.. code:: bash
-
-    sudo apt-get install acl
 
 .. code:: bash
 
