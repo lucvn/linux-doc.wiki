@@ -376,11 +376,13 @@ Install git
     sudo mkdir /var/www/vhosts
     sudo mkdir /var/www/vhosts/dev
     sudo mkdir /var/www/vhosts/dev/web
+    echo "<h1 style=\"color: green;\">Live</h1>" | sudo tee /var/www/vhosts/dev/web/app.php
     sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
     sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
 
     sudo mkdir /var/www/vhosts/dev-develop
     sudo mkdir /var/www/vhosts/dev-develop/web
+    echo "<h1 style=\"color: red;\">Develop</h1>" | sudo tee /var/www/vhosts/dev-develop/web/app.php
     sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
     sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
 
