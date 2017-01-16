@@ -381,8 +381,8 @@ Install git
 
     sudo apt-get install apache2
 
-Create document roots
-=====================
+Create DocumentRoots
+====================
 
 .. code:: bash
 
@@ -398,6 +398,9 @@ Create document roots
     echo "<h1 style=\"color: red;\">Develop</h1>" | sudo tee /var/www/vhosts/dev-develop/web/app.php
     sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
     sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
+
+Update configuration
+====================
 
 .. code:: bash
 
