@@ -15,7 +15,7 @@ SSH install
 
 .. code:: bash
 
-    # apt-get install -f
+    # sudo apt-get install -f
     # sudo dpkg --configure -a
     sudo apt-get update
     sudo apt-get install nano openssh-server
