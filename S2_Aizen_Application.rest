@@ -352,8 +352,8 @@ Install git
     su git
     cd
     mkdir .ssh
-    touch .ssh/authorized_keys
-    #cp .... vexxx -> git
+    # touch .ssh/authorized_keys
+    sudo cp /home/vexxx/.ssh/authorized_keys /home/git/.ssh/authorized_keys
     chmod 700 .ssh
     chmod 640 .ssh/authorized_keys
 
@@ -365,7 +365,7 @@ Install git
 
     sudo nano /etc/passwd
 
-*Append to configuration file:*
+*Append to configuration file (and comment the existing entry):*
 
     ::
 
