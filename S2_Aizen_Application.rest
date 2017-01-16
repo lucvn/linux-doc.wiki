@@ -371,6 +371,19 @@ Install git
 
         git:x:1001:1001:,,,:/home/git:/usr/bin/git-shell
 
+🅰️ Install webserver
+-----------------
+
+.. code:: bash
+
+    sudo add-apt-repository ppa:ondrej/apache2
+    sudo apt-get update
+
+    sudo apt-get install apache2
+
+Create document roots
+=====================
+
 .. code:: bash
 
     sudo mkdir /var/www/vhosts
@@ -385,24 +398,6 @@ Install git
     echo "<h1 style=\"color: red;\">Develop</h1>" | sudo tee /var/www/vhosts/dev-develop/web/app.php
     sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
     sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
-
-.. code:: bash
-
-    sudo mkdir /var/git
-    sudo mkdir /var/git/vhosts
-    sudo mkdir /var/git/vhosts/dev
-    sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/git/vhosts/dev
-    sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/git/vhosts/dev
-
-🅰️ Install webserver
------------------
-
-.. code:: bash
-
-    sudo add-apt-repository ppa:ondrej/apache2
-    sudo apt-get update
-
-    sudo apt-get install apache2
 
 .. code:: bash
 
