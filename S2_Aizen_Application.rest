@@ -321,6 +321,75 @@ Enable firewall :fire:
     // HTTP ports
     sudo ufw allow 1080 && sudo ufw allow 1081
 
+Install composer
+----------------
+
+.. code:: bash
+
+    curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
+
+Install git
+-----------
+
+.. code:: bash
+
+    sudo apt-get install git
+
+.. code:: bash
+
+    sudo adduser git
+    sudo passwd -d git
+
+.. code:: bash
+
+    su git
+    cd
+    mkdir .ssh
+    touch .ssh/authorized_keys
+    #cp .... vexxx -> git
+    chmod 700 .ssh
+    chmod 640 .ssh/authorized_keys
+
+.. code:: bash
+
+    exit
+
+.. code:: bash
+
+    sudo nano /etc/passwd
+
+*Append to configuration file:*
+
+    ::
+
+        git:x:1001:1001:,,,:/home/git:/usr/bin/git-shell
+
+Install ACL system
+------------------
+
+.. code:: bash
+
+    sudo apt-get install acl
+
+.. code:: bash
+
+    sudo mkdir /var/www/vhosts
+    sudo mkdir /var/www/vhosts/dev
+    sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
+    sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
+
+    sudo mkdir /var/www/vhosts/dev-develop
+    sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
+    sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
+
+.. code:: bash
+
+    sudo mkdir /var/git
+    sudo mkdir /var/git/vhosts
+    sudo mkdir /var/git/vhosts/dev
+    sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/git/vhosts/dev
+    sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/git/vhosts/dev
+
 🅰️ Install webserver
 -----------------
 
