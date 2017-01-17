@@ -573,10 +573,6 @@ Location for main configuration file
 
 .. code:: bash
 
-    # sudo php5dismod xdebug
-
-.. code:: bash
-
     sudo nano /etc/php/7.0/mods-available/dev.ini
 
 *File content:*
