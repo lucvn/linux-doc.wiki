@@ -102,6 +102,8 @@ Update hosts
 
         127.0.0.1      localhost localhost.localdomain localhost4 localhost4.localdomain4
         192.168.56.111    aizen
+        192.168.56.111    aizen
+        192.168.56.111    aizen
 
 Update hostname
 
