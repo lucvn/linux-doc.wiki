@@ -573,7 +573,7 @@ Location for main configuration file
 
 .. code:: bash
 
-    sudo nano /etc/php/7.0/mods-available/dev.ini
+    sudo nano /etc/php/7.1/mods-available/dev.ini
 
 *File content:*
 
@@ -601,7 +601,7 @@ Location for main configuration file
 
 .. code:: bash
 
-    sudo nano /etc/php/7.0/mods-available/apcu.ini
+    sudo nano /etc/php/7.1/mods-available/apcu.ini
 
 *Append to configuration file:*
 
@@ -614,7 +614,7 @@ Location for main configuration file
 
 .. code:: bash
 
-    sudo nano /etc/php/7.0/mods-available/opcache.ini
+    sudo nano /etc/php/7.1/mods-available/opcache.ini
 
 *Append to configuration file:*
 
