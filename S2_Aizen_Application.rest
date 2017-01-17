@@ -346,7 +346,6 @@ Install composer
 .. code:: bash
 
     sudo adduser git
-    sudo passwd -d git
 
 .. code:: bash
 
@@ -361,6 +360,10 @@ Install composer
     chmod 700 .ssh
     chmod 640 .ssh/authorized_keys
     exit
+
+.. code:: bash
+
+    sudo passwd -d git
 
 .. code:: bash
 
