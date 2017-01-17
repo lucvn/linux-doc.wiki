@@ -185,7 +185,7 @@ SSH config
         # Do you need port forwarding?
         AllowTcpForwarding no
         # Configure Idle Log Out Timeout Interval
-        ClientAliveInterval 300
+        ClientAliveInterval 36000
         ClientAliveCountMax 0
 
 Update welcome banner
