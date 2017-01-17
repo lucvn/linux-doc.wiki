@@ -548,8 +548,6 @@ Configuration for dev develop branch
 
     ::
 
-        NameVirtualHost 192.168.56.110:1080
-        NameVirtualHost 192.168.56.110:1081
         Listen 192.168.56.110:1080
         Listen 192.168.56.110:1081
 
