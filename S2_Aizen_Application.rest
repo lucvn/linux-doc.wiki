@@ -353,13 +353,13 @@ Install composer
     su git
     cd
     mkdir .ssh
-    # touch .ssh/authorized_keys
+    exit
     sudo cp /home/vexxx/.ssh/authorized_keys /home/git/.ssh/authorized_keys
+    sudo chown git:git /home/git/.ssh/authorized_keys
+    su git
+    cd
     chmod 700 .ssh
     chmod 640 .ssh/authorized_keys
-
-.. code:: bash
-
     exit
 
 .. code:: bash
