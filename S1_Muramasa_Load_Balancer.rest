@@ -389,3 +389,7 @@ Install Nginx
 
     sudo service nginx configtest
     sudo service nginx reload
+
+.. code:: bash
+
+    sudo openssl dhparam 4096 -out /etc/nginx/cert/dhparam_4096.pem
