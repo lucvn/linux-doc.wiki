@@ -318,7 +318,7 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 .. code:: bash
 
     sudo ufw enable
-    sudo ufw allow 1022 proto tcp
+    sudo ufw allow 1022/tcp
     sudo ufw default deny
 
 .. code:: bash
