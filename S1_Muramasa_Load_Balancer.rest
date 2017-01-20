@@ -370,6 +370,8 @@ Install Nginx
             ssl_ciphers 'EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH';
             ssl_prefer_server_ciphers on;
 
+            add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+
             location / {
                 proxy_pass http://192.168.56.111:1080;
                 proxy_set_header Host $host;
@@ -401,6 +403,8 @@ Install Nginx
             ssl_protocols TLSv1.2;
             ssl_ciphers 'EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH';
             ssl_prefer_server_ciphers on;
+
+            add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
 
             location / {
                 proxy_pass http://192.168.56.111:1081;
