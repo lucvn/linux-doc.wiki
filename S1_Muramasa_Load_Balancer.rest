@@ -333,3 +333,59 @@ Install Nginx
 .. code:: bash
 
     sudo apt-get install nginx
+
+.. code:: bash
+
+    sudo rm /etc/nginx/sites-enabled/default
+
+.. code:: bash
+
+    sudo nano /etc/nginx/sites-available/dev
+
+*File content:*
+
+    ::
+
+        server {
+            listen 80;
+            server_name muramasa;
+        
+            location / {
+                proxy_pass http://192.168.56.111:1080;
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header X-Forwarded-Proto $scheme;
+            }
+        }
+
+.. code:: bash
+
+    sudo nano /etc/nginx/sites-available/dev-develop
+
+*File content:*
+
+    ::
+
+        server {
+            listen 8080;
+            server_name muramasa;
+        
+            location / {
+                proxy_pass http://192.168.56.111:1081;
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header X-Forwarded-Proto $scheme;
+            }
+        }
+
+.. code:: bash
+
+    sudo ln -s /etc/nginx/sites-available/dev /etc/nginx/sites-enabled/dev
+    sudo ln -s /etc/nginx/sites-available/dev-develop /etc/nginx/sites-enabled/dev-develop
+
+.. code:: bash
+
+    sudo service nginx configtest
+    sudo service nginx reload
