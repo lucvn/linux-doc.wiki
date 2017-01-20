@@ -397,5 +397,5 @@ Install Nginx
 
     cd /etc/nginx
     sudo mkdir cert
-    sudo touch cert/dhparam_4096.pem
+    sudo openssl req -x509 -nodes -sha256 -days 365 -newkey rsa:4096 -keyout /etc/nginx/cert/nginx.key -out /etc/nginx/cert/nginx.crt
     sudo openssl dhparam 4096 -out /etc/nginx/cert/dhparam_4096.pem
