@@ -395,4 +395,7 @@ Install Nginx
 
 .. code:: bash
 
+    cd /etc/nginx
+    mkdir cert
+    touch cert/dhparam_4096.pem
     sudo openssl dhparam 4096 -out /etc/nginx/cert/dhparam_4096.pem
