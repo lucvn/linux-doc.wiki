@@ -17,6 +17,7 @@ SSH install
 
     # sudo apt-get install -f
     # sudo dpkg --configure -a
+    # sudo apt autoremove
     sudo apt-get update
     sudo apt-get install nano openssh-server
 
@@ -33,7 +34,6 @@ Update network configuration to use a static IP address
 
     ::
 
-        # The secondary network interface
         auto enp0s8
         iface enp0s8 inet dhcp
 
@@ -101,7 +101,11 @@ Update hosts
     ::
 
         127.0.0.1      localhost localhost.localdomain localhost4 localhost4.localdomain4
+        192.168.56.110    muramasa
+        192.168.56.111    aizen
         192.168.56.112    urahara
+        192.168.56.113    renji
+        192.168.56.114    pernida
 
 Update hostname
 
@@ -181,7 +185,7 @@ SSH config
         # Do you need port forwarding?
         AllowTcpForwarding no
         # Configure Idle Log Out Timeout Interval
-        ClientAliveInterval 300
+        ClientAliveInterval 36000
         ClientAliveCountMax 0
 
 Update welcome banner
@@ -197,12 +201,6 @@ Update welcome banner
         WARNING: You are accessing a Chinese Government informational system.
 
         Unauthorized or improper use of this system may result in disciplinary action, as well as civil and criminal penalties.
-
-Restart service
-
-.. code:: bash
-
-    sudo service ssh restart
 
 Shutdown to change network (Host-Only without DHCP)
 
@@ -304,7 +302,7 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
     sudo apt-get install ntp ntpdate
 
 🔥 Enable firewall
-------------------
+----------------------
 
 .. code:: bash
 
@@ -320,10 +318,10 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 .. code:: bash
 
     sudo ufw enable
-    sudo ufw allow 1022
+    sudo ufw allow 1022/tcp
     sudo ufw default deny
 
 .. code:: bash
 
-    // MySQL ports
-    sudo ufw allow 1306
+    // HTTP ports
+    sudo ufw allow from 192.168.56.111 to any port 1306 proto tcp
