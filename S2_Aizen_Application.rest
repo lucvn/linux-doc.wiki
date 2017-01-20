@@ -394,6 +394,8 @@ Install composer
 
     sudo apt-get install apache2
 
+    # apache2ctl -M
+
 Create DocumentRoots
 ====================
 
@@ -571,6 +573,8 @@ Location for main configuration file
     sudo apt-get update
 
     sudo apt-get install libapache2-mod-php7.1 php7.1 php7.1-mysql php7.1-imap php7.1-intl php7.1-mcrypt php7.1-curl php7.1-xml php-apcu
+
+    # sudo php -m
 
 .. code:: bash
 
