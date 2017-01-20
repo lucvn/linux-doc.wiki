@@ -327,6 +327,10 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
     sudo ufw allow from 192.168.56.110 to any port 1080 proto tcp
     sudo ufw allow from 192.168.56.110 to any port 1081 proto tcp
 
+.. code:: bash
+
+    sudo ufw status verbose
+
 Install ACL system
 ------------------
 
