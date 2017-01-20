@@ -318,13 +318,16 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 .. code:: bash
 
     sudo ufw enable
-    sudo ufw allow 1022
+    sudo ufw allow 1022/tcp
     sudo ufw default deny
 
 .. code:: bash
 
     // HTTP ports
-    sudo ufw allow 80 && sudo ufw allow 1080 && sudo ufw allow 1081
+    sudo ufw allow 80/tcp
+    sudo ufw allow 8080/tcp
+    sudo ufw allow 1080/tcp
+    sudo ufw allow 1081/tcp
 
 
 Install Nginx
