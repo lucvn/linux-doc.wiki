@@ -487,22 +487,6 @@ Install Varnish
     sudo apt-get update
     sudo apt-get install varnish
 
-.. code:: bash
-
-    sudo nano /etc/systemd/system/varnish.service.d/dev.conf
-
-*File content:*
-
-    ::
-
-        ExecStart=/usr/sbin/varnishd -a 192.168.56.110:1080,192.168.56.110:1081 -T localhost:6082 -f /etc/varnish/main.vcl -S /etc/varnish/secret -s malloc,256M
-
-Make sure systemd picks up the new configuration
-
-.. code:: bash
-
-    sudo systemctl daemon-reload
-
 Define backends
 ===============
 
@@ -551,6 +535,22 @@ Define backends
                 set req.backend_hint = dev_develop;
             }
         }
+
+.. code:: bash
+
+    sudo nano /etc/systemd/system/varnish.service.d/dev.conf
+
+*File content:*
+
+    ::
+
+        ExecStart=/usr/sbin/varnishd -a 192.168.56.110:1080,192.168.56.110:1081 -T localhost:6082 -f /etc/varnish/main.vcl -S /etc/varnish/secret -s malloc,256M
+
+Make sure systemd picks up the new configuration
+
+.. code:: bash
+
+    sudo systemctl daemon-reload
 
 Restart Varnish
 
