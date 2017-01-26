@@ -475,4 +475,33 @@ Install Varnish
 .. code:: bash
 
     sudo nano /etc/systemd/system/varnish.service.d/customexec.conf
+
+.. code:: bash
+
+    sudo nano /etc/varnish/dev.vcl
+
+*File content:*
+
+    ::
+
+        backend dev {
+            .host = "192.168.56.111";
+            .port = "1080";
+        }
+
+.. code:: bash
+
+    sudo nano /etc/varnish/dev-develop.vcl
+
+*File content:*
+
+    ::
+
+        backend dev_develop {
+            .host = "192.168.56.111";
+            .port = "1081";
+        }
+
+.. code:: bash
+
     sudo nano /etc/varnish/default.vcl
