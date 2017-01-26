@@ -484,6 +484,8 @@ Make sure systemd picks up the new configuration
 
     sudo systemctl daemon-reload
 
+Define backends
+
 .. code:: bash
 
     sudo nano /etc/varnish/dev.vcl
