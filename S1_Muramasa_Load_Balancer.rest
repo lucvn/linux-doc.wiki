@@ -476,7 +476,13 @@ Install Varnish
 
 .. code:: bash
 
-    sudo nano /etc/systemd/system/varnish.service.d/customexec.conf
+    sudo nano /etc/systemd/system/varnish.service.d/dev.conf
+
+Make sure systemd picks up the new configuration
+
+.. code:: bash
+
+    sudo systemctl daemon-reload
 
 .. code:: bash
 
@@ -523,12 +529,6 @@ Install Varnish
                 set req.backend_hint = dev_develop;
             }
         }
-
-Make sure systemd picks up the new configuration
-
-.. code:: bash
-
-    sudo systemctl daemon-reload
 
 Restart Varnish
 
