@@ -538,6 +538,16 @@ Configuration for dev develop branch
    
         </Directory>
 
+Managing Log Rotation Using Logrotate
+=====================================
+
+.. code:: bash
+
+    sudo nano /etc/logrotate.d/apache2
+
+Activate modules and configuration
+=====================================
+
 .. code:: bash
 
     sudo a2enmod rewrite
