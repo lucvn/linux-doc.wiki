@@ -562,3 +562,4 @@ Log Varnish Errors
 .. code:: bash
 
     sudo varnishncsa -a -w /var/log/varnish/access.log -D -P /var/run/varnishncsa.pid
+    sudo varnishlog -a -w /var/log/varnish/error.log -D -P /var/run/varnishlog.pid
