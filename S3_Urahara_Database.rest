@@ -325,3 +325,8 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 
     // HTTP ports
     sudo ufw allow from 192.168.56.111 to any port 1306 proto tcp
+
+.. code:: bash
+
+    # sudo netstat -taupen
+    # sudo ufw status verbose
