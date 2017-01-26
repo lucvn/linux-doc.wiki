@@ -326,6 +326,9 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
     // Database ports
     sudo ufw allow from 192.168.56.111 to any port 1306 proto tcp
 
+    // Filebeat
+    sudo ufw allow from 192.168.56.112 to 192.168.56.114 port 6044 proto tcp
+
 .. code:: bash
 
     # sudo netstat -taupen
@@ -340,9 +343,11 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 
 
 
+*Append to configuration file:*
 
-
-log-bin=/var/log/mysql/dev-bin.log
-log=/var/log/mysql/dev.log
-log-error=/var/log/mysql/dev-error.log
-log-slow-queries=/var/log/mysql/dev-slowquery.log
+    ::
+  
+        log-bin=/var/log/mysql/dev-bin.log
+        log=/var/log/mysql/dev.log
+        log-error=/var/log/mysql/dev-error.log
+        log-slow-queries=/var/log/mysql/dev-slowquery.log
