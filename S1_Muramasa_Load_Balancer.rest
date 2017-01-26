@@ -475,3 +475,4 @@ Install Varnish
 .. code:: bash
 
     sudo nano /etc/systemd/system/varnish.service.d/customexec.conf
+    sudo nano /etc/varnish/default.vcl
