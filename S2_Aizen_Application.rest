@@ -420,6 +420,7 @@ Update configuration
 
 .. code:: bash
 
+    # sudo nano /etc/apache2/envvars
     sudo nano /etc/apache2/sites-available/dev.conf
 
 *File content:*
