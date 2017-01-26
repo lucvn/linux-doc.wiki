@@ -478,6 +478,12 @@ Install Varnish
 
     sudo nano /etc/systemd/system/varnish.service.d/dev.conf
 
+*File content:*
+
+    ::
+
+        ExecStart=/usr/sbin/varnishd -a 192.168.56.110:1080,192.168.56.110:1080 -T localhost:6082 -f /etc/varnish/main.vcl -S /etc/varnish/secret -s malloc,256M
+
 Make sure systemd picks up the new configuration
 
 .. code:: bash
