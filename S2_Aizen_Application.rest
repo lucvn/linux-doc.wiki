@@ -634,6 +634,12 @@ Managing Log Rotation Using Logrotate
 .. code:: bash
 
     sudo nano /etc/php/7.1/mods-available/opcache.ini
+    
+Count php scripts
+
+.. code:: bash
+
+    # sudo find /var/www/vhosts/dev/ -iname *.php|wc -l
 
 *Append to configuration file:*
 
@@ -641,6 +647,8 @@ Managing Log Rotation Using Logrotate
 
         opcache.memory_consumption = 512
         opcache.max_accelerated_files = 50000
+        opcache.max_wasted_percentage = 10
+        #opcache.validate_timestamps = 0
 
 .. code:: bash
 
