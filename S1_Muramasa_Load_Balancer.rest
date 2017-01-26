@@ -504,6 +504,7 @@ Make sure systemd picks up the new configuration
     sudo systemctl daemon-reload
 
 Define backends
+===============
 
 .. code:: bash
 
@@ -558,6 +559,7 @@ Restart Varnish
     sudo service varnish restart
 
 Log Varnish Errors
+==================
 
 .. code:: bash
 
