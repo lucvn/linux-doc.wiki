@@ -538,16 +538,6 @@ Configuration for dev develop branch
    
         </Directory>
 
-Managing Log Rotation Using Logrotate
-=====================================
-
-.. code:: bash
-
-    sudo nano /etc/logrotate.d/apache2
-
-Activate modules and configuration
-=====================================
-
 .. code:: bash
 
     sudo a2enmod rewrite
@@ -575,7 +565,14 @@ Location for main configuration file
 
 .. code:: bash
 
-    sudo nano /etc/apache2/apache2.conf
+    # sudo nano /etc/apache2/apache2.conf
+
+Managing Log Rotation Using Logrotate
+=====================================
+
+.. code:: bash
+
+    sudo nano /etc/logrotate.d/apache2
 
 🍸 Install PHP and modules
 -----------------------
