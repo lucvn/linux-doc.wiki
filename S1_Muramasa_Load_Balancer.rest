@@ -512,3 +512,12 @@ Install Varnish
 
         include "dev.vcl";
         include "dev_develop.vcl";
+
+        sub vcl_recv {
+            if (req.http.port == "1080") {
+                set req.backend_hint = dev;
+            }
+            if (req.http.port == "1081") {
+                set req.backend_hint = dev_develop;
+            }
+        }
