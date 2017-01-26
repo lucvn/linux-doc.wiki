@@ -504,7 +504,7 @@ Install Varnish
 
 .. code:: bash
 
-    sudo nano /etc/varnish/default.vcl
+    sudo nano /etc/varnish/main.vcl
 
 *Update existing settings:*
 
