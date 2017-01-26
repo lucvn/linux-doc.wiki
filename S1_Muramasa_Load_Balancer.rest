@@ -523,3 +523,15 @@ Install Varnish
                 set req.backend_hint = dev_develop;
             }
         }
+
+Make sure systemd picks up the new configuration
+
+.. code:: bash
+
+    sudo systemctl daemon-reload
+
+Restart Varnish
+
+.. code:: bash
+
+    sudo service varnish restart
