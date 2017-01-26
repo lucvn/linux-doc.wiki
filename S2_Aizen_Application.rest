@@ -435,8 +435,10 @@ Update configuration
         <VirtualHost *:1080>
         	ServerAdmin webmaster@localhost
         	DocumentRoot /var/www/vhosts/dev/web
-        	ErrorLog ${APACHE_LOG_DIR}/dev-error.log
-        	CustomLog ${APACHE_LOG_DIR}/dev-access.log combined
+
+        	ErrorLog /var/log/apache2/dev-error.log
+        	LogLevel warn
+        	CustomLog /var/log/apache2/dev-access.log combined
         </VirtualHost>
 
         <Directory "/var/www/vhosts/dev/web">
@@ -492,8 +494,10 @@ Configuration for dev develop branch
         <VirtualHost *:1081>
         	ServerAdmin webmaster@localhost
         	DocumentRoot /var/www/vhosts/dev-develop/web
-        	ErrorLog ${APACHE_LOG_DIR}/dev-develop-error.log
-        	CustomLog ${APACHE_LOG_DIR}/dev-develop-access.log combined
+
+        	ErrorLog /var/log/apache2/dev-develop-error.log
+        	LogLevel warn
+        	CustomLog /var/log/apache2/dev-develop-access.log combined
         </VirtualHost>
 
         <Directory "/var/www/vhosts/dev-develop/web">
