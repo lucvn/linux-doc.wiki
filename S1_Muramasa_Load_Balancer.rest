@@ -470,6 +470,13 @@ Install Nginx
     sudo service nginx configtest
     sudo service nginx reload
 
+Managing Log Rotation Using Logrotate
+=====================================
+
+.. code:: bash
+
+    sudo nano /etc/logrotate.d/nginx
+
 Install Varnish
 ----------------------
 
