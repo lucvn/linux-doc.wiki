@@ -510,4 +510,5 @@ Install Varnish
 
     ::
 
-        bau :D
+        include "dev.vcl";
+        include "dev_develop.vcl";
