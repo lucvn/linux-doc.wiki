@@ -556,3 +556,9 @@ Restart Varnish
 .. code:: bash
 
     sudo service varnish restart
+
+Log Varnish Errors
+
+.. code:: bash
+
+    sudo varnishncsa -a -w /var/log/varnish/access.log -D -P /var/run/varnishncsa.pid
