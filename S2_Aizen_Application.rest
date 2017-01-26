@@ -327,6 +327,9 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
     sudo ufw allow from 192.168.56.110 to any port 1080 proto tcp
     sudo ufw allow from 192.168.56.110 to any port 1081 proto tcp
 
+    // Filebeat
+    sudo ufw allow from 192.168.56.111 to 192.168.56.114 port 6044 proto tcp
+
 .. code:: bash
 
     # sudo netstat -taupen
