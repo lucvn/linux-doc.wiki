@@ -563,3 +563,11 @@ Log Varnish Errors
 
     sudo varnishncsa -a -w /var/log/varnish/access.log -D -P /var/run/varnishncsa.pid
     sudo varnishlog -a -w /var/log/varnish/error.log -D -P /var/run/varnishlog.pid
+
+Managing Log Rotation Using Logrotate
+=====================================
+
+.. code:: bash
+
+    sudo nano /etc/logrotate.d/varnish
+
