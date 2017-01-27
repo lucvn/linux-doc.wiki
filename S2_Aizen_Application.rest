@@ -733,3 +733,6 @@ Make git project
 .. code:: bash
 
     sudo chmod +x hooks/post-receive
+
+🏷 Client Side
+
