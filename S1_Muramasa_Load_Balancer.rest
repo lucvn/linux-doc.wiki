@@ -549,7 +549,7 @@ Define backends
 
     sudo nano /etc/varnish/main.vcl
 
-*Update existing settings:*
+*File content:*
 
     ::
 
