@@ -598,7 +598,7 @@ Log Varnish Errors
 .. code:: bash
 
     sudo setfacl -R -m u:varnishlog:rwX -m u:root:rwX -m u:vexxx:rwX /var/log/varnish
-    sudo varnishncsa -a -w /var/log/varnish/access.log -D -P /var/run/varnishncsa.pid
+    sudo varnishncsa -a -w /var/log/varnish/varnishncsa.log -D -P /run/varnishncsa/varnishncsa.pid
 
 
 .. code:: bash
@@ -609,7 +609,7 @@ Log Varnish Errors
 
     ::
 
-        ExecStart=/usr/bin/varnishncsa -a -w /var/log/varnish/access.log -D -P /var/run/varnishncsa.pid
+        ExecStart=/usr/bin/varnishncsa -a -w /var/log/varnish/varnishncsa.log -D -P /run/varnishncsa/varnishncsa.pid
 
 Make sure systemd picks up the new configuration
 
