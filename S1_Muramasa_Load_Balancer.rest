@@ -603,7 +603,7 @@ Log Varnish Errors
 
     ::
 
-        ExecStart=/usr/sbin/varnishd -a 192.168.56.110:1080 -a 192.168.56.110:1081 -T localhost:6082 -f /etc/varnish/main.vcl -S /etc/varnish/secret -s malloc,256M
+        ExecStart=/usr/bin/varnishncsa -a -w /var/log/varnish/access.log -D -P /var/run/varnishncsa.pid
 
 Make sure systemd picks up the new configuration
 
