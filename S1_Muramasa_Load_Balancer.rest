@@ -567,9 +567,10 @@ Define backends
 
 .. code:: bash
 
-    sudo nano /etc/systemd/system/varnish.service.d/dev.conf
+    sudo ln -s /lib/systemd/system/varnish.service /etc/systemd/system/varnish.service
+    sudo nano /lib/systemd/system/varnish.service
 
-*File content:*
+*Update existing settings:*
 
     ::
 
