@@ -736,3 +736,13 @@ Make git project
 
 🏷 Client Side
 
+.. code:: bash
+
+    vim ~/.ssh/config
+
+*File content:*
+
+    ::
+
+        Host 192.168.56.111
+            Port 1022
