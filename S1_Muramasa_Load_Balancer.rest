@@ -586,6 +586,7 @@ Restart Varnish
 
 .. code:: bash
 
+    sudo systemctl enable varnish.service
     sudo service varnish restart
 
 Log Varnish Errors
