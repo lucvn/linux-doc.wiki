@@ -554,7 +554,7 @@ Define backends
     ::
 
         include "dev.vcl";
-        include "dev_develop.vcl";
+        include "dev-develop.vcl";
 
         sub vcl_recv {
             if (req.http.port == "1080") {
