@@ -739,6 +739,8 @@ Make git project
 .. code:: bash
 
     vim ~/.ssh/config
+    # i
+    # :wq
 
 *File content:*
 
