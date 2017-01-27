@@ -576,7 +576,6 @@ Define backends
 
 .. code:: bash
 
-    sudo ln -s /lib/systemd/system/varnish.service /etc/systemd/system/varnish.service
     sudo nano /lib/systemd/system/varnish.service
 
 *Update existing settings:*
@@ -596,7 +595,6 @@ Log Varnish Errors
 
 .. code:: bash
 
-    sudo ln -s /lib/systemd/system/varnishncsa.service /etc/systemd/system/varnishncsa.service
     sudo nano /lib/systemd/system/varnishncsa.service
 
 *Update existing settings:*
