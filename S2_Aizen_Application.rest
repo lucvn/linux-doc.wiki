@@ -760,4 +760,26 @@ Make git project
 
 .. code:: bash
 
-    # add, commit, push
+    # add, commit, push (create branch develop)
+
+💻 Server Side
+
+.. code:: bash
+
+    cd /var/www/vhosts/dev
+    sudo setfacl -R -m u:"www-data":rwX var
+    sudo setfacl -dR -m u:"www-data":rwX var
+
+.. code:: bash
+
+    sudo composer update --prefer-source
+
+.. code:: bash
+
+    cd /var/www/vhosts/dev-develop
+    sudo setfacl -R -m u:"www-data":rwX var
+    sudo setfacl -dR -m u:"www-data":rwX var
+
+.. code:: bash
+
+    sudo composer update --prefer-source
