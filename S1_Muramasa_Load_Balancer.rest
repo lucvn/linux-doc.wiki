@@ -513,6 +513,7 @@ Install Varnish
 
     sudo curl -o varnish.deb https://repo.varnish-cache.org/pkg/5.0.0/varnish_5.0.0-1_amd64.deb
     sudo dpkg -i varnish.deb
+    sudo apt install -f
     sudo apt-get update
     sudo apt-get install varnish
 
