@@ -746,3 +746,16 @@ Make git project
 
         Host 192.168.56.111
             Port 1022
+
+.. code:: bash
+
+    cd /c/www/dev
+    git config core.autocrlf false
+
+.. code:: bash
+
+    git remote add dev git@192.168.56.111:/var/git/vhosts/dev
+
+.. code:: bash
+
+    # add, commit, push
