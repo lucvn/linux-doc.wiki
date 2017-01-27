@@ -597,7 +597,7 @@ Log Varnish Errors
 
 .. code:: bash
 
-    sudo chown -R root:adm /var/log/varnish/
+    sudo setfacl -R -m u:varnishlog:rwX -m u:root:rwX -m u:vexxx:rwX /var/log/varnish
     sudo varnishncsa -a -w /var/log/varnish/access.log -D -P /var/run/varnishncsa.pid
 
 
