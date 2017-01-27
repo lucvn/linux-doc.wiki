@@ -575,6 +575,13 @@ Define backends
             return (lookup);
         }
 
+Enable varnish services
+
+.. code:: bash
+
+    sudo systemctl enable varnish.service
+    sudo systemctl enable varnishncsa.service
+
 .. code:: bash
 
     sudo nano /lib/systemd/system/varnish.service
@@ -613,9 +620,6 @@ Make sure systemd picks up the new configuration
 Restart Varnish
 
 .. code:: bash
-
-    sudo systemctl enable varnish.service
-    sudo systemctl enable varnishncsa.service
 
     sudo service varnish restart
     sudo service varnishncsa restart
