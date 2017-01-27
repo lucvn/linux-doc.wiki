@@ -559,12 +559,19 @@ Define backends
         include "dev-develop.vcl";
 
         sub vcl_recv {
-            if (req.http.port == "1080") {
+            if (req.http.X-Forwarded-Port == "443") {
                 set req.backend_hint = dev;
             }
-            else if (req.http.port == "1081") {
+            else if (req.http.X-Forwarded-Port == "1443") {
                 set req.backend_hint = dev_develop;
             }
+        }
+        
+        sub vcl_hash {
+            hash_data(req.url);
+            hash_data(req.http.X-Forwarded-Port);
+        
+            return (lookup);
         }
 
 .. code:: bash
