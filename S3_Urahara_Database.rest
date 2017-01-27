@@ -367,7 +367,7 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
         bind-address = 0.0.0.0
 
         # Mandatory server id
-        server-id=urahara
+        server-id=master-01
 
         # Path to log files
         log-bin = /var/log/mysql/dev-bin.log
