@@ -585,6 +585,26 @@ Define backends
 
         ExecStart=/usr/sbin/varnishd -a 192.168.56.110:1080 -a 192.168.56.110:1081 -T localhost:6082 -f /etc/varnish/main.vcl -S /etc/varnish/secret -s malloc,256M
 
+Log Varnish Errors
+==================
+
+.. code:: bash
+
+    sudo chwon -R root:adm /var/log/varnish/
+    sudo varnishncsa -a -w /var/log/varnish/access.log -D -P /var/run/varnishncsa.pid
+
+
+.. code:: bash
+
+    sudo ln -s /lib/systemd/system/varnishncsa.service /etc/systemd/system/varnishncsa.service
+    sudo nano /lib/systemd/system/varnishncsa.service
+
+*Update existing settings:*
+
+    ::
+
+        ExecStart=/usr/sbin/varnishd -a 192.168.56.110:1080 -a 192.168.56.110:1081 -T localhost:6082 -f /etc/varnish/main.vcl -S /etc/varnish/secret -s malloc,256M
+
 Make sure systemd picks up the new configuration
 
 .. code:: bash
@@ -596,14 +616,10 @@ Restart Varnish
 .. code:: bash
 
     sudo systemctl enable varnish.service
+    sudo systemctl enable varnishncsa.service
+
     sudo service varnish restart
-
-Log Varnish Errors
-==================
-
-.. code:: bash
-
-    sudo varnishncsa -a -w /var/log/varnish/access.log -D -P /var/run/varnishncsa.pid
+    sudo service varnishncsa restart
 
 Managing Log Rotation Using Logrotate
 =====================================
