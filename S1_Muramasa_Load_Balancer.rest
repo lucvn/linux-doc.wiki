@@ -376,7 +376,7 @@ Install Nginx
             listen 443 ssl http2;
 
             error_log  /var/log/nginx/dev-error.log;
-            access_log /var/log/nginx/dev-access.log main;
+            access_log /var/log/nginx/dev-access.log combined;
 
             ssl                 on;
             ssl_certificate     /etc/nginx/cert/nginx.crt;
@@ -429,7 +429,7 @@ Install Nginx
             listen 1443 ssl http2;
 
             error_log  /var/log/nginx/dev-develop-error.log;
-            access_log /var/log/nginx/dev-develop-access.log main;
+            access_log /var/log/nginx/dev-develop-access.log combined;
 
             ssl                 on;
             ssl_certificate     /etc/nginx/cert/nginx.crt;
