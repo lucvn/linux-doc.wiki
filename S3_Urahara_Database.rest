@@ -366,8 +366,25 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 
         bind-address = 0.0.0.0
 
+        # Mandatory server id
+        server-id=urahara
+
         # Path to log files
         log-bin = /var/log/mysql/dev-bin.log
         log = /var/log/mysql/dev.log
         log-error = /var/log/mysql/dev-error.log
         log-slow-queries = /var/log/mysql/dev-slowquery.log
+
+.. code:: bash
+
+    sudo nano /etc/mysql/my.cnf
+
+*Append to configuration file:*
+
+    .. code:: ini
+
+        !include /etc/mysql/conf.d/dev.cnf
+
+.. code:: bash
+
+    sudo service mysql restart
