@@ -684,8 +684,7 @@ Count php scripts
     sudo service apache2 restart
     sudo service apache2 reload
 
-Make git project
-================
+Make git project folder
 
 .. code:: bash
 
