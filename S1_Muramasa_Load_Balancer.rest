@@ -553,6 +553,8 @@ Define backends
 
     ::
 
+        vcl 4.0;
+
         include "dev.vcl";
         include "dev-develop.vcl";
 
