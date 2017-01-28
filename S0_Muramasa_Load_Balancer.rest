@@ -566,6 +566,9 @@ Define backends
             else if (req.http.X-Forwarded-Port == "1443") {
                 set req.backend_hint = dev_develop;
             }
+
+            // Temporary disable cache
+            return(pass);
         }
         
         sub vcl_hash {
