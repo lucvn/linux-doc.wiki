@@ -380,10 +380,10 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
         log_error = /var/log/mysql/dev-error.log
 
 
-[mysqld_safe]
+        [mysqld_safe]
 
-# Error logs
-log_error = /var/log/mysql/dev-error.log
+        # Error logs
+        log_error = /var/log/mysql/dev-error.log
 
 
 .. code:: bash
