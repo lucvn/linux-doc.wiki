@@ -604,4 +604,4 @@ Restart Varnish
 
 .. code:: bash
 
-    sudo service varnish restart
+    sudo systemctl restart varnish.service
