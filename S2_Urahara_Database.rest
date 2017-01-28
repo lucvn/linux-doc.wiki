@@ -353,27 +353,38 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
         [mysqld]
 
         #The server's default character set.
-        character-set-server=utf8
+        character-set-server = utf8
 
         #The server's default collation.
-        collation-server=utf8_general_ci
+        collation-server = utf8_general_ci
 
         # Change default port
-        port=1306
+        port = 1306
 
         # Disable DNS lookup
         skip-name-resolve
 
+        # Listen to all ips
         bind-address = 0.0.0.0
 
-        # Mandatory server id
-        server-id=master-01
+        # Slow query logs
+        #log_slow_queries = /var/log/mysql/dev-slowquery.log
+        long_query_time = 1
+        log-queries-not-using-indexes
 
-        # Path to log files
-        log-bin = /var/log/mysql/dev-bin.log
-        log = /var/log/mysql/dev.log
-        log-error = /var/log/mysql/dev-error.log
-        log-slow-queries = /var/log/mysql/dev-slowquery.log
+        # General logs
+        general_log_file = /var/log/mysql/dev.log
+        general_log = 1
+
+        # Error logs
+        log_error = /var/log/mysql/dev-error.log
+
+
+[mysqld_safe]
+
+# Error logs
+log_error = /var/log/mysql/dev-error.log
+
 
 .. code:: bash
 
