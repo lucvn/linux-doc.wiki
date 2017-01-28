@@ -419,8 +419,8 @@ Generate databases and users
 
 .. code:: bash
 
-    # CREATE USER 'dev_generator'@'192.168.56.111' IDENTIFIED BY '';
-    # GRANT ALL PRIVILEGES ON *.* TO 'dev_generator'@'192.168.56.111' WITH GRANT OPTION;
+    CREATE USER 'dev_generator'@'192.168.56.111' IDENTIFIED BY '';
+    GRANT ALL PRIVILEGES ON *.* TO 'dev_generator'@'192.168.56.111' WITH GRANT OPTION;
 
 .. code:: bash
 
