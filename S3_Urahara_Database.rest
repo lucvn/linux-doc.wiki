@@ -324,7 +324,7 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 .. code:: bash
 
     // Database ports
-    sudo ufw allow from 192.168.56.111 to any port 1306 proto tcp
+    sudo ufw allow 1306/tcp
 
     // Filebeat
     sudo ufw allow from 192.168.56.112 to 192.168.56.114 port 6044 proto tcp
