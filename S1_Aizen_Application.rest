@@ -808,3 +808,80 @@ Update ssh config
 .. code:: bash
 
     sudo composer update --prefer-source
+
+🎃 Useful commands
+==================
+
+Database commands
+
+.. code:: bash
+
+    cd /var/www/vhosts/dev
+    sudo php bin/console doctrine:database:drop --force
+    sudo php bin/console doctrine:database:create
+    sudo php bin/console doctrine:schema:update --force
+    sudo php bin/console generate:doctrine:crud
+    sudo php bin/console generate:doctrine:entity
+
+Assets commands
+
+.. code:: bash
+
+    sudo php bin/console assets:install
+
+Cache commands
+
+.. code:: bash
+
+    sudo php bin/console cache:clear --env=dev --no-debug
+    sudo php bin/console cache:clear --env=test --no-debug --no-warmup
+    sudo php bin/console cache:warmup --env=test --no-debug
+
+Phpunit commands
+
+.. code:: bash
+
+    cd /usr/local/bin
+    sudo bash -c "curl -o phpunit  https://phar.phpunit.de/phpunit.phar"
+    sudo chmod +x phpunit
+
+    sudo phpunit --self-update
+
+    cd /var/www/vhosts/dev
+    sudo /usr/local/bin/phpunit -c app
+
+    sudo php ./phpunit symfony
+
+Git commands
+
+.. code:: bash
+
+    git branch -a
+    git checkout master
+    git push origin master -f
+
+    git reset --soft HEAD~1
+
+    sudo git log --pretty=format:"%h: %an - %s" --graph
+
+    git remote -v
+    git remote add origin_work git@10.197.69.147:/var/git/vhosts/dev
+    git remote rm origin_work
+
+    git checkout master
+    git pull origin master
+    git merge tmp
+    git push origin master
+
+Admin commands    
+
+.. code:: bash
+
+    sudo php bin/console adm:user:create
+
+Fixtures commands
+
+.. code:: bash
+
+    sudo php bin/console doctrine:fixtures:load
+    sudo php bin/console hautelook_alice:doctrine:fixtures:load
