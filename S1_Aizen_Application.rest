@@ -738,6 +738,27 @@ Make git project folder
 
 🏷 Client Side
 
+Install php 7
+=============
+Download the latest PHP7 (non-thread safe version)
+Extract the contents of the zip file into C:\Program Files\php
+Copy C:\Program Files\php\php.ini-development to C:\Program Files\php\php.ini
+
+*Update the configuration file:*
+
+    ::
+
+        extension_dir = "ext"
+        extension=php_pdo_sqlite.dll
+        extension=php_curl.dll
+        extension=php_openssl.dll
+        extension=php_gd2.dll
+        date.timezone = Europe/Bucharest
+
+# Install VC11 http://www.microsoft.com/en-us/download/details.aspx?id=30679
+
+Update ssh config
+
 .. code:: bash
 
     vim ~/.ssh/config
