@@ -738,8 +738,8 @@ Make git project folder
 
 🏷 Client Side
 
-Install php 7
-=============
+Install PHP7
+
 Download the latest PHP7 (non-thread safe version)
 Extract the contents of the zip file into C:\Program Files\php
 Copy C:\Program Files\php\php.ini-development to C:\Program Files\php\php.ini
