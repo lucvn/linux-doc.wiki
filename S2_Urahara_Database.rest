@@ -399,3 +399,39 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 .. code:: bash
 
     sudo systemctl restart mysql.service
+
+Generate databases and users
+----------------------------
+
+.. code:: bash
+
+    sudo mysql --user=root --password
+
+.. code:: bash
+
+    CREATE USER 'dev'@'192.168.56.111' IDENTIFIED BY '';
+    GRANT ALL PRIVILEGES ON dev.* TO 'dev'@'192.168.56.111' WITH GRANT OPTION;
+
+.. code:: bash
+
+    CREATE USER 'dev_remote'@'%' IDENTIFIED BY '';
+    GRANT ALL PRIVILEGES ON dev.* TO 'dev_remote'@'%' WITH GRANT OPTION;
+
+.. code:: bash
+
+    # CREATE USER 'dev_generator'@'192.168.56.111' IDENTIFIED BY '';
+    # GRANT ALL PRIVILEGES ON *.* TO 'dev_generator'@'192.168.56.111' WITH GRANT OPTION;
+
+.. code:: bash
+
+    CREATE USER 'god_remote'@'%' IDENTIFIED BY '';
+    GRANT ALL PRIVILEGES ON *.* TO 'god_remote'@'%' WITH GRANT OPTION;
+
+.. code:: bash
+
+    # SELECT Host, User FROM mysql.user;
+    # DROP USER 'dev'@'192.168.56.111';
+
+.. code:: bash
+
+    exit
