@@ -749,13 +749,13 @@ Copy C:\Program Files\php\php.ini-development to C:\Program Files\php\php.ini
     ::
 
         extension_dir = "ext"
-        extension=php_pdo_sqlite.dll
-        extension=php_curl.dll
-        extension=php_openssl.dll
-        extension=php_gd2.dll
+        extension = php_pdo_sqlite.dll
+        extension = php_curl.dll
+        extension = php_openssl.dll
+        extension = php_gd2.dll
         date.timezone = Europe/Bucharest
 
-# Install VC11 http://www.microsoft.com/en-us/download/details.aspx?id=30679
+Install VC14
 
 Update ssh config
 
