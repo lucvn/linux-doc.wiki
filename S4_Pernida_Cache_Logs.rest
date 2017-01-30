@@ -434,3 +434,25 @@ Install java package
 .. code:: bash
 
     sudo apt-get install oracle-java9-installer
+
+💎 Install Elasticsearch
+-------------------------
+
+Download and install the Public Signing Key
+
+.. code:: bash
+
+    wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+
+Save the repository definition
+
+.. code:: bash
+
+    echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
+
+Install the Elasticsearch package
+
+.. code:: bash
+
+    sudo apt-get update
+    sudo apt-get install elasticsearch
