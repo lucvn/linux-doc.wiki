@@ -489,3 +489,16 @@ Start elasticsearch
 .. code:: bash
 
     sudo apt-get install kibana
+
+Edit the configuration
+
+.. code:: bash
+
+    sudo nano /etc/elasticsearch/elasticsearch.yml
+
+*Update existing settings:*
+
+    ::
+
+        server.port: 1601
+        server.host: "localhost"
