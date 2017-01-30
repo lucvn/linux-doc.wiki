@@ -630,7 +630,7 @@ Install the Filebeat package
     sudo apt-get update
     sudo apt-get install filebeat
 
-Configure the beat to start automatically during boot
+Configure filebeat to start automatically during boot
 
 .. code:: bash
 
