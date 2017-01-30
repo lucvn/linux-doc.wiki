@@ -494,7 +494,7 @@ Edit the configuration
 
 .. code:: bash
 
-    sudo nano /etc/elasticsearch/elasticsearch.yml
+    sudo nano /etc/kibana/kibana.yml
 
 *Update existing settings:*
 
@@ -508,5 +508,5 @@ Enable and start the service
 .. code:: bash
 
     sudo systemctl daemon-reload
-    sudo systemctl enable kibana
-    sudo systemctl restart kibana
+    sudo systemctl enable kibana.service
+    sudo systemctl restart kibana.service
