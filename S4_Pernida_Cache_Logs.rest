@@ -407,3 +407,30 @@ Install Nginx
 
     sudo service nginx configtest
     sudo service nginx reload
+
+Install Java 9
+--------------
+
+Save the repository definition
+
+.. code:: bash
+
+    echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu xenial main" | sudo tee /etc/apt/sources.list.d/webupd8team-java.list
+
+Get the id for the missing public key
+
+.. code:: bash
+
+    sudo apt-get update
+
+Import the missing GPG key
+
+.. code:: bash
+
+    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys __GPG_KEY_FROM_ABOVE__
+
+Install java package
+
+.. code:: bash
+
+    sudo apt-get install oracle-java9-installer
