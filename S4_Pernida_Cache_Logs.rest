@@ -502,3 +502,11 @@ Edit the configuration
 
         server.port: 1601
         server.host: "localhost"
+
+Enable and start the service
+
+.. code:: bash
+
+    sudo systemctl daemon-reload
+    sudo systemctl enable kibana
+    sudo systemctl start kibana
