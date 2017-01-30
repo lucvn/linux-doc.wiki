@@ -456,3 +456,9 @@ Install the Elasticsearch package
 
     sudo apt-get update
     sudo apt-get install elasticsearch
+
+Configure elasticsearchto start automatically during boot
+
+.. code:: bash
+
+    sudo systemctl enable elasticsearch.service
