@@ -627,5 +627,11 @@ Install the Filebeat package
 
 .. code:: bash
 
-        sudo apt-get update
-        sudo apt-get install filebeat
+    sudo apt-get update
+    sudo apt-get install filebeat
+
+Configure the beat to start automatically during boot
+
+.. code:: bash
+
+    sudo systemctl enable filebeat.service
