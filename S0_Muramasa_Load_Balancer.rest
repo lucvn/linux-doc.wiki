@@ -262,7 +262,9 @@ Install the latest updates
 
 .. code:: bash
 
+    sudo apt-get install apt-transport-https
     sudo apt-get upgrade
+    sudo apt-get dist-upgrade
 
 Reboot
 
@@ -605,3 +607,6 @@ Restart Varnish
 .. code:: bash
 
     sudo systemctl restart varnish.service
+
+🦇 Install Filebeat
+--------------------
