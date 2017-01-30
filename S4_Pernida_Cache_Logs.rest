@@ -482,3 +482,10 @@ Start elasticsearch
 .. code:: bash
 
     sudo systemctl restart elasticsearch
+
+😸 Install Kibana
+------------------
+
+.. code:: bash
+
+    sudo apt-get install kibana
