@@ -509,4 +509,4 @@ Enable and start the service
 
     sudo systemctl daemon-reload
     sudo systemctl enable kibana
-    sudo systemctl start kibana
+    sudo systemctl restart kibana
