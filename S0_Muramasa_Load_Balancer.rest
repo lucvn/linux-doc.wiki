@@ -1,4 +1,4 @@
-Load balancer (Nginx + SSL + Varnish + Filebeat) - 192.168.56.110
+Load balancer (Nginx + SSL + Varnish + Filebeat + Metricbeat) - 192.168.56.110
 
 Create virtual machine
 -----------------------
