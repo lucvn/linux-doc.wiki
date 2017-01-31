@@ -630,6 +630,19 @@ Install the Filebeat package
     sudo apt-get update
     sudo apt-get install filebeat
 
+Copy SSL Certificate
+
+.. code:: bash
+
+    sudo mkdir -p /etc/pki/tls/cert
+    sudo nano /etc/pki/tls/cert/logstash-forwarder.crt
+
+*Paste key from pernida:*
+
+    ::
+
+        >>>>>>>>>
+
 Enable and start the service
 
 .. code:: bash
