@@ -378,7 +378,8 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
             ssl_ciphers 'ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256';
             ssl_prefer_server_ciphers on;
 
-            add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+            auth_basic           "Restricted Access";
+            auth_basic_user_file /etc/nginx/htpasswd.users;
 
             location / {
                 proxy_pass               http://192.168.56.114:1601;
@@ -396,6 +397,10 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
                 proxy_set_header         X-Forwarded-For   $proxy_add_x_forwarded_for;
                 proxy_set_header         X-Forwarded-Proto https;
                 proxy_set_header         X-Forwarded-Port  1443;
+
+                proxy_set_header         Upgrade           $http_upgrade;
+                proxy_set_header         Connection        'upgrade';
+                proxy_cache_bypass       $http_upgrade;
             }
         }
 
@@ -505,3 +510,10 @@ Enable and start the service
     sudo systemctl daemon-reload
     sudo systemctl enable kibana.service
     sudo systemctl restart kibana.service
+
+📊 Install Logstash
+--------------------
+.. code:: bash
+
+    sudo apt-get install logstash
+
