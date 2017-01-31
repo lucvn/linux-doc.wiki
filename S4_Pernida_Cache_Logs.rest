@@ -535,7 +535,6 @@ Generate SSL Certificates
     sudo openssl req -config /etc/pki/tls/cert/openssl.cnf -x509 -nodes -sha256 -days 3650 -newkey rsa:4096 -keyout /etc/pki/tls/cert/logstash-forwarder.key -out /etc/pki/tls/cert/logstash-forwarder.crt
 
 Configure Logstash
-==================
 
 .. code:: bash
 
@@ -595,7 +594,6 @@ Configure Logstash
         }
 
 Test Logstash configuration
-===========================
 
 .. code:: bash
 
