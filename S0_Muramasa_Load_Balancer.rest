@@ -580,12 +580,6 @@ Define backends
             return (lookup);
         }
 
-Enable varnish services
-
-.. code:: bash
-
-    sudo systemctl enable varnish.service
-
 .. code:: bash
 
     sudo nano /lib/systemd/system/varnish.service
@@ -596,16 +590,11 @@ Enable varnish services
 
         ExecStart=/usr/sbin/varnishd -a 192.168.56.110:1080 -a 192.168.56.110:1081 -T localhost:6082 -f /etc/varnish/main.vcl -S /etc/varnish/secret -s malloc,256M
 
-Make sure systemd picks up the new configuration
-
 .. code:: bash
 
+    # Make sure systemd picks up the new configuration
     sudo systemctl daemon-reload
-
-Restart Varnish
-
-.. code:: bash
-
+    sudo systemctl enable varnish.service
     sudo systemctl restart varnish.service
 
 🦇 Install Filebeat
@@ -673,6 +662,7 @@ Enable and start the service
 
 .. code:: bash
 
+    # Make sure systemd picks up the new configuration
     sudo systemctl daemon-reload
     sudo systemctl enable filebeat.service
     sudo systemctl restart filebeat.service
@@ -707,6 +697,7 @@ Enable and start the service
 
 .. code:: bash
 
+    # Make sure systemd picks up the new configuration
     sudo systemctl daemon-reload
     sudo systemctl enable metricbeat.service
     sudo systemctl restart metricbeat.service
