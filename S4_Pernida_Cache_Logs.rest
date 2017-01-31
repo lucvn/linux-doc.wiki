@@ -415,7 +415,7 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 
 .. code:: bash
 
-    sudo ln -s /etc/nginx/sites-available/dev /etc/nginx/sites-enabled/kibana
+    sudo ln -s /etc/nginx/sites-available/kibana /etc/nginx/sites-enabled/kibana
 
 .. code:: bash
 
