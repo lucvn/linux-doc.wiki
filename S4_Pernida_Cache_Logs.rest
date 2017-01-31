@@ -613,3 +613,9 @@ Test filebeat connection
 .. code:: bash
 
     sudo curl -XGET 'http://localhost:1200/filebeat-*/_search?pretty'
+
+Test metricbeat connection
+
+.. code:: bash
+
+    sudo curl -XGET 'http://localhost:1200/metricbeat-*/_search?pretty'
