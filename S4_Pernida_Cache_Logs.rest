@@ -328,6 +328,12 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
     // HTTP ports
     sudo ufw allow 1443/tcp
 
+    // Elasticsearch
+    sudo ufw allow from 192.168.56.114 to 192.168.56.114 port 1200 proto tcp
+
+    // Logstash
+    sudo ufw allow from any to 192.168.56.114 port 1044 proto tcp
+
 .. code:: bash
 
     # sudo netstat -taupen
@@ -602,3 +608,8 @@ Enable and start the service
     sudo systemctl enable logstash.service
     sudo systemctl restart logstash.service
 
+Test filebeat connection
+
+.. code:: bash
+
+    sudo curl -XGET 'http://localhost:1200/filebeat-*/_search?pretty'
