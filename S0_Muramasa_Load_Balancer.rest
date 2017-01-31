@@ -630,8 +630,10 @@ Install the Filebeat package
     sudo apt-get update
     sudo apt-get install filebeat
 
-Configure filebeat to start automatically during boot
+Enable and start the service
 
 .. code:: bash
 
+    sudo systemctl daemon-reload
     sudo systemctl enable filebeat.service
+    sudo systemctl restart filebeat.service
