@@ -524,3 +524,20 @@ Enable and start the service
     sudo systemctl daemon-reload
     sudo systemctl enable logstash.service
     sudo systemctl restart logstash.service
+
+Generate SSL Certificates
+
+.. code:: bash
+
+    sudo mkdir -p /etc/pki/tls/cert
+    sudo nano /etc/pki/tls/cert/openssl.cnf
+
+*Update existing settings:*
+
+    ::
+
+        subjectAltName = IP: 192.168.56.114
+
+.. code:: bash
+
+    sudo openssl req -config /etc/pki/tls/cert/openssl.cnf -x509 -nodes -sha256 -days 3650 -newkey rsa:4096 -keyout /etc/pki/tls/cert/logstash-forwarder.key -out /etc/pki/tls/cert/logstash-forwarder.crt
