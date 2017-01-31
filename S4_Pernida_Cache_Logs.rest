@@ -517,14 +517,6 @@ Enable and start the service
 
     sudo apt-get install logstash
 
-Enable and start the service
-
-.. code:: bash
-
-    sudo systemctl daemon-reload
-    sudo systemctl enable logstash.service
-    sudo systemctl restart logstash.service
-
 Generate SSL Certificates
 
 .. code:: bash
@@ -541,3 +533,81 @@ Generate SSL Certificates
 .. code:: bash
 
     sudo openssl req -config /etc/pki/tls/cert/openssl.cnf -x509 -nodes -sha256 -days 3650 -newkey rsa:4096 -keyout /etc/pki/tls/cert/logstash-forwarder.key -out /etc/pki/tls/cert/logstash-forwarder.crt
+
+Configure Logstash
+==================
+
+.. code:: bash
+
+    sudo nano /etc/logstash/conf.d/02-beats-input.conf
+
+*File content:*
+
+    ::
+
+        input {
+          beats {
+            port => 1044
+            ssl => true
+            ssl_certificate => "/etc/pki/tls/cert/logstash-forwarder.crt"
+            ssl_key => "/etc/pki/tls/cert/logstash-forwarder.key"
+          }
+        }
+
+.. code:: bash
+
+    sudo nano /etc/logstash/conf.d/10-syslog-filter.conf
+
+*File content:*
+
+    ::
+
+        filter {
+          if [type] == "syslog" {
+            grok {
+              match => { "message" => "%{SYSLOGTIMESTAMP:syslog_timestamp} %{SYSLOGHOST:syslog_hostname} %{DATA:syslog_program}(?:\[%{POSINT:syslog_pid}\])?: %{GREEDYDATA:syslog_message}" }
+              add_field => [ "received_at", "%{@timestamp}" ]
+              add_field => [ "received_from", "%{host}" ]
+            }
+            syslog_pri { }
+            date {
+              match => [ "syslog_timestamp", "MMM  d HH:mm:ss", "MMM dd HH:mm:ss" ]
+            }
+          }
+        }
+
+.. code:: bash
+
+    sudo nano /etc/logstash/conf.d/30-elasticsearch-output.conf
+
+*File content:*
+
+    ::
+
+        output {
+          elasticsearch {
+            hosts => ["localhost:1200"]
+            sniffing => true
+            manage_template => false
+            index => "%{[@metadata][beat]}-%{+YYYY.MM.dd}"
+            document_type => "%{[@metadata][type]}"
+          }
+        }
+
+Test Logstash configuration
+===========================
+
+.. code:: bash
+
+    sudo /opt/logstash/bin/logstash --configtest -f /etc/logstash/conf.d/
+
+It should display *Configuration OK* if there are no syntax errors
+
+Enable and start the service
+
+.. code:: bash
+
+    sudo systemctl daemon-reload
+    sudo systemctl enable logstash.service
+    sudo systemctl restart logstash.service
+
