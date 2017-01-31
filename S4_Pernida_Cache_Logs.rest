@@ -517,3 +517,10 @@ Enable and start the service
 
     sudo apt-get install logstash
 
+Enable and start the service
+
+.. code:: bash
+
+    sudo systemctl daemon-reload
+    sudo systemctl enable logstash.service
+    sudo systemctl restart logstash.service
