@@ -420,7 +420,7 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 .. code:: bash
 
     sudo service nginx configtest
-    sudo service nginx reload
+    sudo systemctl restart nginx.service
 
 ☕️ Install Java 8 (Java 9 is buggy)
 -----------------
@@ -511,6 +511,8 @@ Edit the configuration
 
         server.port: 1601
         server.host: "localhost"
+
+        elasticsearch.url: "http://localhost:1200"
 
 Enable and start the service
 
