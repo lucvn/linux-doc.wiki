@@ -657,7 +657,7 @@ Configure Filebeat
           hosts: ["192.168.56.114:1044"]
           bulk_max_size: 1024
 
-          certificate_authorities: ["/etc/pki/tls/cert/logstash-forwarder.crt"]
+          ssl.certificate_authorities: ["/etc/pki/tls/cert/logstash-forwarder.crt"]
 
 
 Enable and start the service
@@ -687,13 +687,11 @@ Configure Metricbeat
 
     ::
 
-          logstash:
-            # The Logstash hosts
-            hosts: ["192.168.56.114:1044"]
+        output.logstash:
+          # The Logstash hosts
+          hosts: ["192.168.56.114:1044"]
 
-          tls:
-            # List of root certificates for HTTPS server verifications
-            certificate_authorities: ["/etc/pki/tls/cert/logstash-forwarder.crt"]
+          ssl.certificate_authorities: ["/etc/pki/tls/cert/logstash-forwarder.crt"]
 
 Enable and start the service
 
