@@ -481,7 +481,7 @@ Edit the configuration
 
     ::
 
-        network.host: localhost
+        network.host: 192.168.56.114
         http.port: 1200
 
 Enable and start the service
@@ -510,9 +510,9 @@ Edit the configuration
     ::
 
         server.port: 1601
-        server.host: "localhost"
+        server.host: "192.168.56.114"
 
-        elasticsearch.url: "http://localhost:1200"
+        elasticsearch.url: "http://192.168.56.114:1200"
 
 Enable and start the service
 
@@ -597,7 +597,7 @@ Configure Logstash
 
         output {
           elasticsearch {
-            hosts => ["localhost:1200"]
+            hosts => ["192.168.56.114:1200"]
             sniffing => true
             manage_template => false
             index => "%{[@metadata][beat]}-%{+YYYY.MM.dd}"
@@ -617,10 +617,10 @@ Test filebeat connection
 
 .. code:: bash
 
-    sudo curl -XGET 'http://localhost:1200/filebeat-*/_search?pretty'
+    sudo curl -XGET 'http://192.168.56.114:1200/filebeat-*/_search?pretty'
 
 Test metricbeat connection
 
 .. code:: bash
 
-    sudo curl -XGET 'http://localhost:1200/metricbeat-*/_search?pretty'
+    sudo curl -XGET 'http://192.168.56.114:1200/metricbeat-*/_search?pretty'
