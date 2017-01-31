@@ -522,6 +522,7 @@ Generate SSL Certificates
 .. code:: bash
 
     sudo mkdir -p /etc/pki/tls/cert
+    sudo cp /etc/ssl/openssl.cnf /etc/pki/tls/cert/openssl.cnf
     sudo nano /etc/pki/tls/cert/openssl.cnf
 
 *Update existing settings:*
