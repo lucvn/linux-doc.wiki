@@ -422,7 +422,7 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
     sudo service nginx configtest
     sudo service nginx reload
 
-☕️ Install Java 9
+☕️ Install Java 8 (Java 9 is buggy)
 -----------------
 
 Save the repository definition
@@ -447,7 +447,7 @@ Install java package
 
 .. code:: bash
 
-    sudo apt-get install oracle-java9-installer
+    sudo apt-get install oracle-java8-installer
 
 💎 Install Elasticsearch
 -------------------------
