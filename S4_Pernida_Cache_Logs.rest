@@ -594,14 +594,6 @@ Configure Logstash
           }
         }
 
-Test Logstash configuration
-
-.. code:: bash
-
-    sudo /opt/logstash/bin/logstash --configtest -f /etc/logstash/conf.d/
-
-It should display *Configuration OK* if there are no syntax errors
-
 Enable and start the service
 
 .. code:: bash
