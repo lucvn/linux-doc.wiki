@@ -1,4 +1,4 @@
-Application (Apache + PHP7 + OPcache + APCu + Filebeat + Metricbeat) - 192.168.56.111
+Application (Apache + PHP7 + OPcache + APCu + Git + Filebeat + Metricbeat) - 192.168.56.111
 
 Create virtual machine
 -----------------------
