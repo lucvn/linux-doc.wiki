@@ -1,4 +1,4 @@
-Cache and Logs (Nginx + Elasticsearch + Redis + Logstash + Filebeat + Kibana) - 192.168.56.114
+Cache and Logs (Nginx(1443) + Elasticsearch(1200) + Redis + Logstash + Filebeat + Kibana(1601)) - 192.168.56.114
 
 Create virtual machine
 -----------------------
