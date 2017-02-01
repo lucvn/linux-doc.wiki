@@ -647,19 +647,6 @@ Install the Filebeat package
     sudo apt-get update
     sudo apt-get install filebeat
 
-Copy SSL Certificate
-
-.. code:: bash
-
-    sudo mkdir -p /etc/pki/tls/cert
-    sudo nano /etc/pki/tls/cert/logstash-forwarder.crt
-
-*Paste key from pernida:*
-
-    ::
-
-        >>>>>>>>>
-
 Configure Filebeat
 
 .. code:: bash
@@ -679,11 +666,11 @@ Configure Filebeat
 
         ...
         #output.elasticsearch:
+          #hosts: ["localhost:9200"]
         output.logstash:
           # The Logstash hosts
           hosts: ["192.168.56.114:1044"]
           bulk_max_size: 1024
-
 
 Enable and start the service
 
@@ -693,6 +680,7 @@ Enable and start the service
     sudo systemctl daemon-reload
     sudo systemctl enable filebeat.service
     sudo systemctl restart filebeat.service
+    sudo systemctl status filebeat.service
 
 Import filebeat dashboards
 
@@ -705,7 +693,6 @@ Import filebeat dashboards
 
 .. code:: bash
 
-    sudo apt-get update 
     sudo apt-get install metricbeat
 
 Configure Metricbeat
@@ -719,6 +706,7 @@ Configure Metricbeat
     ::
 
         #output.elasticsearch:
+          #hosts: ["localhost:9200"]
         output.logstash:
           # The Logstash hosts
           hosts: ["192.168.56.114:1044"]
@@ -731,6 +719,7 @@ Enable and start the service
     sudo systemctl daemon-reload
     sudo systemctl enable metricbeat.service
     sudo systemctl restart metricbeat.service
+    sudo systemctl status metricbeat.service
 
 Import metricbeat dashboards
 
