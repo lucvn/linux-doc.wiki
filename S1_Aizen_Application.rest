@@ -981,6 +981,14 @@ Configure Metricbeat
 
     ::
 
+        - module: apache
+          metricsets: ["status"]
+          enabled: true
+          period: 10s
+
+          # Apache hosts
+          hosts: ["http://192.168.56.111:1080","http://192.168.56.111:1081"]
+
         #output.elasticsearch:
           #hosts: ["localhost:9200"]
         output.logstash:
