@@ -624,3 +624,116 @@ Test metricbeat connection
 .. code:: bash
 
     sudo curl -XGET 'http://192.168.56.114:1200/metricbeat-*/_search?pretty'
+
+🦇 Install Filebeat
+--------------------
+
+Download and install the Public Signing Key
+
+.. code:: bash
+
+    wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+
+Save the repository definition
+
+.. code:: bash
+
+    echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
+
+Install the Filebeat package
+
+.. code:: bash
+
+    sudo apt-get update
+    sudo apt-get install filebeat
+
+Copy SSL Certificate
+
+.. code:: bash
+
+    sudo mkdir -p /etc/pki/tls/cert
+    sudo nano /etc/pki/tls/cert/logstash-forwarder.crt
+
+*Paste key from pernida:*
+
+    ::
+
+        >>>>>>>>>
+
+Configure Filebeat
+
+.. code:: bash
+
+    sudo nano /etc/filebeat/filebeat.yml
+
+*Update existing settings:*
+
+    ::
+
+        ...
+          paths:
+            - /var/log/auth.log
+            - /var/log/syslog
+            # - /var/log/*.log
+          document_type: syslog
+
+        ...
+        #output.elasticsearch:
+        output.logstash:
+          # The Logstash hosts
+          hosts: ["192.168.56.114:1044"]
+          bulk_max_size: 1024
+
+
+Enable and start the service
+
+.. code:: bash
+
+    # Make sure systemd picks up the new configuration
+    sudo systemctl daemon-reload
+    sudo systemctl enable filebeat.service
+    sudo systemctl restart filebeat.service
+
+Import filebeat dashboards
+
+.. code:: bash
+
+    sudo /usr/share/metricbeat/scripts/import_dashboards -es http://192.168.56.114:1200
+
+📐 Install Metricbeat
+----------------------
+
+.. code:: bash
+
+    sudo apt-get update 
+    sudo apt-get install metricbeat
+
+Configure Metricbeat
+
+.. code:: bash
+
+    sudo nano /etc/metricbeat/metricbeat.yml
+
+*Update existing settings:*
+
+    ::
+
+        #output.elasticsearch:
+        output.logstash:
+          # The Logstash hosts
+          hosts: ["192.168.56.114:1044"]
+
+Enable and start the service
+
+.. code:: bash
+
+    # Make sure systemd picks up the new configuration
+    sudo systemctl daemon-reload
+    sudo systemctl enable metricbeat.service
+    sudo systemctl restart metricbeat.service
+
+Import metricbeat dashboards
+
+.. code:: bash
+
+    sudo /usr/share/metricbeat/scripts/import_dashboards -es http://192.168.56.114:1200
