@@ -698,7 +698,7 @@ Import filebeat dashboards
 
 .. code:: bash
 
-    sudo /usr/share/metricbeat/scripts/import_dashboards -es http://192.168.56.114:1200
+    sudo /usr/share/filebeat/scripts/import_dashboards -es http://192.168.56.114:1200
 
 📐 Install Metricbeat
 ----------------------
