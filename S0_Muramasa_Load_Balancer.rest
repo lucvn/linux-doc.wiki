@@ -687,6 +687,7 @@ Configure Metricbeat
 
     ::
 
+        #output.elasticsearch:
         output.logstash:
           # The Logstash hosts
           hosts: ["192.168.56.114:1044"]
