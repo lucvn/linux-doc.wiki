@@ -656,7 +656,7 @@ Enable modules
     sudo a2enmod http2
     sudo a2enmod status
 
-Enable configs
+Enable configuration
 
 .. code:: bash
 
@@ -774,6 +774,8 @@ Update the source list
     # List modules
     # sudo php -m
 
+Enable modules
+
 .. code:: bash
 
     sudo phpenmod mcrypt
@@ -801,6 +803,8 @@ Update the source list
 
         max_execution_time = 30
         max_input_time = 30
+
+Enable configuration
 
 .. code:: bash
 
