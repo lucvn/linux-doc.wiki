@@ -10,7 +10,7 @@ Install ubuntu 16 (LTS)
 
 Follow the wizard :wink:
 
-SSH install
+Install SSH 
 ----------------------
 
 .. code:: bash
@@ -22,7 +22,7 @@ SSH install
     sudo apt-get install nano openssh-server
 
 Temporary Configure network and hostname
-------------------------------
+========================================
 
 Update network configuration to use a static IP address
 
@@ -57,7 +57,7 @@ Get temporary ip address
 ****
 
 Configure network and hostname
-------------------------------
+==============================
 
 Update network configuration to use a static IP address
 
@@ -524,8 +524,8 @@ Managing Log Rotation Using Logrotate
                 endscript
         }
 
-⚡️  Setup varnish repo
------------------------
+📦 Setup varnish repo
+----------------------
 
 Download and install the Public Signing Key
 
@@ -637,7 +637,7 @@ Enable and start the service
     sudo systemctl restart varnish.service
     sudo systemctl status varnish.service
 
-⚡️  Setup elastic repo
+📦 Setup elastic repo
 ----------------------
 
 Download and install the Public Signing Key
