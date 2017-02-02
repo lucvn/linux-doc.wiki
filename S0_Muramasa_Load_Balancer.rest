@@ -687,13 +687,13 @@ Enable and start the service
     sudo systemctl daemon-reload
     sudo systemctl enable filebeat.service
     sudo systemctl restart filebeat.service
+    sudo systemctl status filebeat.service
 
 📐 Install Metricbeat
 ----------------------
 
 .. code:: bash
 
-    sudo apt-get update 
     sudo apt-get install metricbeat
 
 Configure Metricbeat
@@ -708,6 +708,7 @@ Configure Metricbeat
 
         #output.elasticsearch:
           #hosts: ["localhost:9200"]
+
         output.logstash:
           # The Logstash hosts
           hosts: ["192.168.56.114:1044"]
@@ -722,3 +723,4 @@ Enable and start the service
     sudo systemctl daemon-reload
     sudo systemctl enable metricbeat.service
     sudo systemctl restart metricbeat.service
+    sudo systemctl status metricbeat.service
