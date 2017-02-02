@@ -898,6 +898,7 @@ Create git project folder
     sudo chmod +x hooks/post-receive
 
 🏷 Client Side
+====================
 
 Install PHP7
 
@@ -949,6 +950,7 @@ Update ssh config
      php -d memory_limit=-1 /c/ProgramData/ComposerSetup/bin/composer.phar update --prefer-source
 
 💻 Server Side
+====================
 
 .. code:: bash
 
