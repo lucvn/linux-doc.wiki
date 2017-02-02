@@ -420,7 +420,7 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 
         git:x:1001:1001:,,,:/home/git:/usr/bin/git-shell
 
-🅰️ Install webserver
+🅰️ Install apache2
 -----------------
 
 .. code:: bash
