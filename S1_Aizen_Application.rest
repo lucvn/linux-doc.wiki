@@ -387,21 +387,21 @@ Ufw rules
     # sudo ufw status verbose
 
 🔒 Install ACL
-------------------
+--------------------
 
 .. code:: bash
 
     sudo apt-get install acl
 
 🎩 Install composer
-----------------
+--------------------
 
 .. code:: bash
 
     curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 
 🐙 Install git
------------
+--------------------
 
 .. code:: bash
 
@@ -473,7 +473,7 @@ Update the source list
     sudo apt-get update
 
 🅰️ Install apache2
------------------
+--------------------
 
 .. code:: bash
 
@@ -706,7 +706,7 @@ Enable and start the service
     sudo systemctl status apache2.service
 
 Managing Log Rotation Using Logrotate
-=====================================
+====================
 
 .. code:: bash
 
@@ -765,7 +765,7 @@ Update the source list
     sudo apt-get update
 
 🅿️ Install PHP and modules
------------------------
+--------------------
 
 .. code:: bash
 
@@ -971,7 +971,7 @@ Update ssh config
     sudo composer update --prefer-source
 
 🎃 Useful commands
-==================
+--------------------
 
 Database commands
 
