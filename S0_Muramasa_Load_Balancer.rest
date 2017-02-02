@@ -478,10 +478,21 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
     sudo ln -s /etc/nginx/sites-available/dev /etc/nginx/sites-enabled/dev
     sudo ln -s /etc/nginx/sites-available/dev-develop /etc/nginx/sites-enabled/dev-develop
 
+Test configuration
+
 .. code:: bash
 
     sudo service nginx configtest
-    sudo service nginx reload
+
+Enable and start the service
+
+.. code:: bash
+
+    # Make sure systemd picks up the new configuration
+    sudo systemctl daemon-reload
+    sudo systemctl enable nginx.service
+    sudo systemctl restart nginx.service
+    sudo systemctl status nginx.service
 
 Managing Log Rotation Using Logrotate
 =====================================
