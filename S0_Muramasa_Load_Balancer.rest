@@ -127,7 +127,7 @@ Both should show ``muramasa`` now
     sudo hostname -f
 
 SSH config
-----------------------
+==========
 
 .. code:: bash
 
@@ -139,6 +139,7 @@ SSH config
 
 
 🏷 Client Side
+==============
 
 .. code:: bash
 
@@ -146,6 +147,7 @@ SSH config
     cat ~/.ssh/id_rsa.pub | ssh -p 22 vexxx@192.168.56.110 'cat >> .ssh/authorized_keys'
 
 💻 Server Side
+==============
 
 .. code:: bash
 
