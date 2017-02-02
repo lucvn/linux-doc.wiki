@@ -7,7 +7,8 @@ Role             Load Balancer
 ---------------- ---------------------
 Apps             * Nginx (with SSL)
                  * Varnish
-                 * Filebeat + Metricbeat
+                 * Filebeat
+                 * Metricbeat
 ================ =====================
 
 🎰 Create virtual machine
@@ -687,7 +688,7 @@ Update the source list
 
     sudo apt-get update
 
-🦇 Install Filebeat
+📢  Install Filebeat
 --------------------
 
 .. code:: bash
