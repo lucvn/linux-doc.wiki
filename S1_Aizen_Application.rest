@@ -445,7 +445,7 @@ Use a restricted shell for git
 
         git:x:1001:1001:,,,:/home/git:/usr/bin/git-shell
 
-📦 Setup varnish repo
+📦 Setup apache2 repo
 --------------------
 
 Save the repository definition
