@@ -349,7 +349,7 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
     # sudo netstat -taupen
     # sudo ufw status verbose
 
-🤓 Install Nginx
+⚙️  Install Nginx
 -----------------
 
 .. code:: bash
