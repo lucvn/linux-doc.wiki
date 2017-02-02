@@ -503,6 +503,8 @@ Create DocumentRoots
 Update configuration
 ====================
 
+Configuration for status module
+
 .. code:: bash
 
     sudo nano /etc/apache2/sites-available/status.conf
@@ -528,6 +530,8 @@ Update configuration
                 	</Location>
                 </VirtualHost>
         </IfModule>
+
+Configuration for the dev branch
 
 .. code:: bash
 
@@ -591,7 +595,7 @@ Update configuration
    
         </Directory>
 
-Configuration for dev develop branch
+Configuration for the dev-develop branch
 
 .. code:: bash
 
