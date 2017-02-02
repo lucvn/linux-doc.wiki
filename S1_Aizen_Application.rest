@@ -336,7 +336,7 @@ You don't need it to configure a secure system, and it usually causes more probl
     sudo systemctl stop apparmor.service
 
     # remove from startup
-    sudo update-rc.d -f apparmor remove 
+    sudo systemctl disable apparmor.service
 
     # uninstall
     sudo apt-get remove apparmor apparmor-utils
