@@ -609,8 +609,8 @@ Enable and start the service
     sudo systemctl restart varnish.service
     sudo systemctl status varnish.service
 
-🦇 Install Filebeat
---------------------
+⚡️  Setup elastic repo
+----------------------
 
 Download and install the Public Signing Key
 
@@ -630,7 +630,8 @@ Update the source list
 
     sudo apt-get update
 
-Install the Filebeat package
+🦇 Install Filebeat
+--------------------
 
 .. code:: bash
 
