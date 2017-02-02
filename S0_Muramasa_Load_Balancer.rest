@@ -524,19 +524,36 @@ Managing Log Rotation Using Logrotate
                 endscript
         }
 
+⚡️  Setup varnish repo
+-----------------------
+
+Download and install the Public Signing Key
+
+.. code:: bash
+
+    wget -qO - https://repo.varnish-cache.org/GPG-key.txt | sudo apt-key add -
+
+Save the repository definition
+
+.. code:: bash
+
+    echo "deb https://repo.varnish-cache.org/pkg/5.0.0/varnish_5.0.0-1_amd64.deb" | sudo tee -a /etc/apt/sources.list.d/varnish.list
+
+Update the source list
+
+.. code:: bash
+
+    sudo apt-get update
 
 🐇 Install Varnish
 -------------------
 
 .. code:: bash
 
-    wget -qO - https://repo.varnish-cache.org/GPG-key.txt | sudo apt-key add -
-    echo "deb https://repo.varnish-cache.org/pkg/5.0.0/varnish_5.0.0-1_amd64.deb" | sudo tee -a /etc/apt/sources.list.d/varnish.list
-
     #sudo curl -o varnish.deb https://repo.varnish-cache.org/pkg/5.0.0/varnish_5.0.0-1_amd64.deb
     #sudo dpkg -i varnish.deb
     #sudo apt install -f
-    sudo apt-get update
+    #sudo apt-get update
     sudo apt-get install varnish
 
 Define backends
@@ -683,7 +700,6 @@ Configure Filebeat
           #hosts: ["localhost:9200"]
 
         output.logstash:
-          # The Logstash hosts
           hosts: ["192.168.56.114:1044"]
           bulk_max_size: 1024
 
@@ -721,7 +737,6 @@ Configure Metricbeat
           #hosts: ["localhost:9200"]
 
         output.logstash:
-          # The Logstash hosts
           hosts: ["192.168.56.114:1044"]
 
           ssl.certificate_authorities: ["/etc/pki/tls/cert/logstash-forwarder.crt"]
