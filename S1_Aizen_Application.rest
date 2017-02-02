@@ -8,19 +8,21 @@ Role             Application
 Apps             ============ =============================
                  Name         Ports
                  ============ =============================
-                 Apache       | 
+                 Apache       | 1079
+                              | 1080 -> 1080
+                              | 1081 -> 1081
                  ------------ -----------------------------
-                 PHP7         | 
+                 PHP7         
                  ------------ -----------------------------
-                 OPcache      | 
+                 OPcache      
                  ------------ -----------------------------
-                 APCu         | 
+                 APCu         
                  ------------ -----------------------------
                  Git          | 
                  ------------ -----------------------------
-                 Filebeat     | 
+                 Filebeat     | -> 1044
                  ------------ -----------------------------
-                 Metricbeat   | 
+                 Metricbeat   | -> 1044
                  ============ =============================
 ================ ==========================================
 
@@ -371,10 +373,10 @@ Ufw rules
     # HTTP read apache2 stats from metricbeat
     sudo ufw allow from 192.168.56.111 to 192.168.56.111 port 1079 proto tcp
 
-    # Mysql
+    # From apache to mysql
     sudo ufw allow from 192.168.56.111 to 192.168.56.112 port 1306 proto tcp
 
-    # Filebeat and metricbeat
+    # From filebeat and metricbeat to logstash
     sudo ufw allow from 192.168.56.111 to 192.168.56.114 port 1044 proto tcp
 
 .. code:: bash
