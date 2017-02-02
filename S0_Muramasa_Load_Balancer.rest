@@ -1,3 +1,14 @@
+===== ========= =====
+Table Headings  Here
+--------------- -----
+Sub   Headings  Too
+===== ========= =====
+column spanning no
+--------------- -----
+cell  cell      row
+column spanning spans
+=============== =====
+
 Load balancer (Nginx + SSL + Varnish + Filebeat + Metricbeat) - 192.168.56.110
 
 🎰 Create virtual machine
