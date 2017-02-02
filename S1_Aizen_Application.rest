@@ -425,6 +425,8 @@ Ufw rules
     chmod 640 .ssh/authorized_keys
     exit
 
+Remove user password
+
 .. code:: bash
 
     sudo passwd -d git
