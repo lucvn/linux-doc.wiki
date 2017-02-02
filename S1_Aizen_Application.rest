@@ -451,6 +451,7 @@ Use a restricted shell for git
 
     sudo apt-get install apache2
 
+    # List modules
     # apache2ctl -M
 
 Create DocumentRoots
