@@ -1,12 +1,7 @@
-===== ========= =====
-Table Headings  Here
---------------- -----
-Sub   Headings  Too
-===== ========= =====
-column spanning no
---------------- -----
-cell  cell      row
-column spanning spans
+========= =====
+Name      Muramasa
+--------- -----
+IP        192.168.56.110
 =============== =====
 
 Load balancer (Nginx + SSL + Varnish + Filebeat + Metricbeat) - 192.168.56.110
