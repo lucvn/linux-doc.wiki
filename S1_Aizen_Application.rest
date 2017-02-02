@@ -842,12 +842,13 @@ Count php scripts
         opcache.max_wasted_percentage = 10
         #opcache.validate_timestamps = 0
 
+Restart the service
+
 .. code:: bash
 
-    sudo service apache2 restart
-    sudo service apache2 reload
+    sudo systemctl restart apache2.service
 
-Make git project folder
+Create git project folder
 
 .. code:: bash
 
