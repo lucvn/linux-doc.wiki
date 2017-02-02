@@ -624,11 +624,16 @@ Save the repository definition
 
     echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
 
-Install the Filebeat package
+Update the source list
 
 .. code:: bash
 
     sudo apt-get update
+
+Install the Filebeat package
+
+.. code:: bash
+
     sudo apt-get install filebeat
 
 Copy SSL Certificate
