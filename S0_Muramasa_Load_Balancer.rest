@@ -1,7 +1,7 @@
 Load balancer (Nginx + SSL + Varnish + Filebeat + Metricbeat) - 192.168.56.110
 
-Create virtual machine
------------------------
+🎰 Create virtual machine
+-------------------------
 
 Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 
