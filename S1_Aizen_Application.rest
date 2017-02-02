@@ -655,6 +655,12 @@ Configuration for dev develop branch
         Listen *:1080
         Listen *:1081
 
+Test configuration
+
+.. code:: bash
+
+    # sudo apachectl -t
+
 Graceful restart
 
 .. code:: bash
