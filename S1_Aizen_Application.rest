@@ -427,6 +427,8 @@ Ufw rules
 
     sudo passwd -d git
 
+Use a restricted shell for git
+
 .. code:: bash
 
     sudo nano /etc/passwd
