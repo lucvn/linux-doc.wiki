@@ -520,9 +520,11 @@ Managing Log Rotation Using Logrotate
 .. code:: bash
 
     wget -qO - https://repo.varnish-cache.org/GPG-key.txt | sudo apt-key add -
-    sudo curl -o varnish.deb https://repo.varnish-cache.org/pkg/5.0.0/varnish_5.0.0-1_amd64.deb
-    sudo dpkg -i varnish.deb
-    sudo apt install -f
+    echo "deb https://repo.varnish-cache.org/pkg/5.0.0/varnish_5.0.0-1_amd64.deb" | sudo tee -a /etc/apt/sources.list.d/varnish.list
+
+    #sudo curl -o varnish.deb https://repo.varnish-cache.org/pkg/5.0.0/varnish_5.0.0-1_amd64.deb
+    #sudo dpkg -i varnish.deb
+    #sudo apt install -f
     sudo apt-get update
     sudo apt-get install varnish
 
