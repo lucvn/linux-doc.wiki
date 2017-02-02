@@ -155,7 +155,7 @@ SSH config
 .. code:: bash
 
     ssh-keygen -t rsa -b 4096 -C "lucian.voinea.2005@gmail.com"
-    cat ~/.ssh/id_rsa.pub | ssh -p 22 vexxx@192.168.56.110 'cat >> .ssh/authorized_keys'
+    cat ~/.ssh/id_rsa.pub | ssh -p 22 vexxx@192.168.48.100 'cat >> .ssh/authorized_keys'
 
 💻 Server Side
 ====================
