@@ -288,8 +288,12 @@ Synchronize the system clock with a NTP
 
     sudo apt-get install ntp ntpdate
 
-🔥 Enable firewall
+🔥 Install firewall
 ------------------
+
+.. code:: bash
+
+    sudo apt-get install ufw
 
 Disable AppArmor
 ================
@@ -307,10 +311,6 @@ You don't need it to configure a secure system, and it usually causes more probl
     # uninstall
     sudo apt-get remove apparmor apparmor-utils
 
-.. code:: bash
-
-    sudo apt-get install ufw
-
 Disable IPv6
 ============
 
@@ -324,11 +324,17 @@ Disable IPv6
 
         IPV6=no
 
+Activate ufw
+============
+
 .. code:: bash
 
     sudo ufw enable
     sudo ufw allow 1022/tcp
     sudo ufw default deny
+
+Ufw rules
+=========
 
 .. code:: bash
 
