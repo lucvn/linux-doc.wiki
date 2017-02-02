@@ -374,7 +374,7 @@ Install ACL system
 
     sudo apt-get install acl
 
-Install composer
+🎩 Install composer
 ----------------
 
 .. code:: bash
