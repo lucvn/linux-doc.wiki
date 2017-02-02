@@ -445,13 +445,37 @@ Use a restricted shell for git
 
         git:x:1001:1001:,,,:/home/git:/usr/bin/git-shell
 
+📦 Setup varnish repo
+--------------------
+
+Save the repository definition
+
+.. code:: bash
+
+    echo "deb http://ppa.launchpad.net/ondrej/apache2/ubuntu xenial main" | sudo tee -a /etc/apt/sources.list.d/apache2.list
+
+Get the id for the missing public key
+
+.. code:: bash
+
+    sudo apt-get update
+
+Import the missing GPG key
+
+.. code:: bash
+
+    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys __GPG_KEY_FROM_ABOVE__
+
+Update the source list
+
+.. code:: bash
+
+    sudo apt-get update
+
 🅰️ Install apache2
 -----------------
 
 .. code:: bash
-
-    sudo add-apt-repository ppa:ondrej/apache2
-    sudo apt-get update
 
     sudo apt-get install apache2
 
