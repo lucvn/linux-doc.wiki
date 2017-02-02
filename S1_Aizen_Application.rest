@@ -732,7 +732,7 @@ Managing Log Rotation Using Logrotate
         }
 
 
-🍸 Install PHP and modules
+🅿️ Install PHP and modules
 -----------------------
 
 .. code:: bash
