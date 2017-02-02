@@ -411,6 +411,8 @@ Ufw rules
 
     sudo adduser git
 
+Copy key from existing user
+
 .. code:: bash
 
     su git
