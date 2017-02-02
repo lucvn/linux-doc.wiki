@@ -8,7 +8,7 @@ Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 🔰  Install ubuntu 16 (LTS)
 --------------------------
 
-Follow the wizard :wink:
+Follow the wizard
 
 🔢 Install SSH
 ---------------
