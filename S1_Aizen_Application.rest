@@ -648,11 +648,17 @@ Configuration for dev develop branch
    
         </Directory>
 
+Enable modules
+
 .. code:: bash
 
     sudo a2enmod rewrite
     sudo a2enmod http2
     sudo a2enmod status
+
+Enable configs
+
+.. code:: bash
 
     sudo a2ensite status
     sudo a2ensite dev
