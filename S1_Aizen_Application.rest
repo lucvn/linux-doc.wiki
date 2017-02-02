@@ -503,7 +503,7 @@ Create DocumentRoots
 Update configuration
 ====================
 
-Configuration for status module
+Configuration for the status module
 
 .. code:: bash
 
