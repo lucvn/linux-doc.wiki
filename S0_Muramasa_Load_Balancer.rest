@@ -325,13 +325,19 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 
 .. code:: bash
 
-    // HTTP ports
+    // HTTP ports (redirect to https)
     sudo ufw allow 80/tcp
     sudo ufw allow 8080/tcp
+    
+    // HTTPS ports
     sudo ufw allow 443/tcp
     sudo ufw allow 1443/tcp
+    
+    // From nginx to varnish
     sudo ufw allow from 192.168.56.110 to 192.168.56.110 port 1080 proto tcp
     sudo ufw allow from 192.168.56.110 to 192.168.56.110 port 1081 proto tcp
+
+    // From varnish to apache
     sudo ufw allow from 192.168.56.110 to 192.168.56.111 port 1080 proto tcp
     sudo ufw allow from 192.168.56.110 to 192.168.56.111 port 1081 proto tcp
 
