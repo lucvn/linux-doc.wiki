@@ -51,7 +51,7 @@ Get temporary ip address
 
 ****
 
-Login with PUTTY (with temporary settings) :wink:
+:pager: Login with PUTTY (with temporary settings) :wink:
 =================================================
 
 ****
