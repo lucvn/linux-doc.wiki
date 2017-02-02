@@ -24,18 +24,18 @@ Apps             ============ =============================
                  ============ =============================
 ================ ==========================================
 
-Create virtual machine
------------------------
+🎰 Create virtual machine
+--------------------
 
 Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 
-Install ubuntu 16 (LTS)
------------------------
+🔰  Install ubuntu 16 (LTS)
+--------------------
 
-Follow the wizard :wink:
+Follow the wizard
 
-SSH install
-----------------------
+🔢 Install SSH
+--------------------
 
 .. code:: bash
 
@@ -46,7 +46,7 @@ SSH install
     sudo apt-get install nano openssh-server
 
 Temporary Configure network and hostname
-------------------------------
+====================
 
 Update network configuration to use a static IP address
 
@@ -73,15 +73,15 @@ Get temporary ip address
 
     sudo ifconfig|more
 
-****
+********************
 
-Login with PUTTY (with temporary settings) :wink:
-=================================================
+📟 Login with PUTTY (with temporary settings)
+====================
 
-****
+********************
 
 Configure network and hostname
-------------------------------
+====================
 
 Update network configuration to use a static IP address
 
@@ -151,7 +151,7 @@ Both should show ``aizen`` now
     sudo hostname -f
 
 SSH config
-----------------------
+====================
 
 .. code:: bash
 
@@ -163,13 +163,15 @@ SSH config
 
 
 🏷 Client Side
+====================
 
 .. code:: bash
 
     ssh-keygen -t rsa -b 4096 -C "lucian.voinea.2005@gmail.com"
-    cat ~/.ssh/id_rsa.pub | ssh -p 22 vexxx@192.168.56.111 'cat >> .ssh/authorized_keys'
+    cat ~/.ssh/id_rsa.pub | ssh -p 22 vexxx@192.168.48.100 'cat >> .ssh/authorized_keys'
 
 💻 Server Side
+====================
 
 .. code:: bash
 
@@ -232,15 +234,15 @@ Shutdown to change network (Host-Only without DHCP)
 
     sudo shutdown -h now
 
-****
+********************
 
-Relogin with PUTTY (with the new settings)  :wink:
-================================================
+📟  Relogin with PUTTY (with the new settings)
+====================
 
-****
+********************
 
 Useful shortcuts
-----------------
+====================
 
 .. code:: bash
 
@@ -254,7 +256,7 @@ Useful shortcuts
         alias network_restart='sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a'
 
 Disable ipv6
-------------
+====================
 
 .. code:: bash
 
@@ -274,7 +276,7 @@ Disable ipv6
     sudo sysctl -p
 
 Install updates and reboot
---------------------------
+====================
 
 Update the apt package database
 
@@ -290,7 +292,6 @@ Install the latest updates
     sudo apt-get upgrade
     sudo apt-get dist-upgrade
 
-
 Reboot
 
 .. code:: bash
@@ -298,7 +299,7 @@ Reboot
     sudo reboot
 
 Change the default shell to bash
---------------------------------
+====================
 
 .. code:: bash
 
@@ -306,8 +307,22 @@ Change the default shell to bash
 
 Select *'No'* from the dialog
 
+Synchronize the system clock with a NTP
+====================
+
+.. code:: bash
+
+    sudo apt-get install ntp ntpdate
+
+🔥 Install firewall
+--------------------
+
+.. code:: bash
+
+    sudo apt-get install ufw
+
 Disable AppArmor
-----------------
+====================
 
 You don't need it to configure a secure system, and it usually causes more problems than advantages
 
@@ -322,18 +337,11 @@ You don't need it to configure a secure system, and it usually causes more probl
     # uninstall
     sudo apt-get remove apparmor apparmor-utils
 
-Synchronize the system clock with a NTP (network time protocol) server over the Internet
+Disable IPv6
+====================
 
 .. code:: bash
 
-    sudo apt-get install ntp ntpdate
-
-🔥 Enable firewall
-----------------------
-
-.. code:: bash
-
-    sudo apt-get install ufw
     sudo nano /etc/default/ufw
 
 *Update the configuration file:*
@@ -342,11 +350,17 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
 
         IPV6=no
 
+Activate ufw
+====================
+
 .. code:: bash
 
     sudo ufw enable
     sudo ufw allow 1022/tcp
     sudo ufw default deny
+
+Ufw rules
+====================
 
 .. code:: bash
 
