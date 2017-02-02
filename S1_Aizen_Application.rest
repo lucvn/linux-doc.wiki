@@ -596,7 +596,9 @@ Configuration for dev develop branch
 
     sudo a2enmod rewrite
     sudo a2enmod http2
+    sudo a2enmod status
 
+    sudo a2ensite status
     sudo a2ensite dev
     sudo a2ensite dev-develop
     sudo a2dissite 000-default
