@@ -901,7 +901,7 @@ Create git project folder
 
     sudo chmod +x hooks/post-receive
 
-📦 Setup nodejs repo
+📦 Setup node repo
 --------------------
 
 Download and install the Public Signing Key
