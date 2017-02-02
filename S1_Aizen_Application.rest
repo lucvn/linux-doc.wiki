@@ -511,7 +511,23 @@ Update configuration
 
     ::
 
-        bau
+        <IfModule mod_status.c>
+                <VirtualHost 192.168.56.111:1079>
+        	        ServerAdmin webmaster@localhost
+                	DocumentRoot /var/www/vhosts/dev/web
+
+                	ErrorLog /var/log/apache2/status-error.log
+                	LogLevel warn
+                	CustomLog /var/log/apache2/status-access.log combined
+
+                        ExtendedStatus On
+                        <Location /server-status>
+                	        SetHandler server-status
+                	        Require local
+                	        Require ip 192.168.56.111
+                	</Location>
+                </VirtualHost>
+        </IfModule>
 
 .. code:: bash
 
