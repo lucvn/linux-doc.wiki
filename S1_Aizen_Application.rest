@@ -929,6 +929,12 @@ Update the source list
 
     sudo apt-get install nodejs
 
+Install the latest Gulp CLI tools globally
+
+.. code:: bash
+
+    sudo npm install -g gulpjs/gulp-cli
+
 🏷 Client Side
 ====================
 
