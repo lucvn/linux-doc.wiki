@@ -901,8 +901,33 @@ Create git project folder
 
     sudo chmod +x hooks/post-receive
 
+📦 Setup nodejs repo
+--------------------
+
+Download and install the Public Signing Key
+
+.. code:: bash
+
+    wget -qO - https://deb.nodesource.com/gpgkey/nodesource.gpg.key | sudo apt-key add -
+
+Save the repository definition
+
+.. code:: bash
+
+    echo "https://deb.nodesource.com/node_7.x xenial main" | sudo tee -a /etc/apt/sources.list.d/node.list
+
+Update the source list
+
+.. code:: bash
+
+    sudo apt-get update
+
 ✳️ Install nodejs
 --------------------
+
+.. code:: bash
+
+    sudo apt-get install nodejs
 
 🏷 Client Side
 ====================
