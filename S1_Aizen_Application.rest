@@ -643,8 +643,6 @@ Configuration for dev develop branch
     sudo a2ensite dev-develop
     sudo a2dissite 000-default
 
-    # sudo apachectl -k graceful
-
 .. code:: bash
 
     sudo nano /etc/apache2/ports.conf
@@ -656,6 +654,12 @@ Configuration for dev develop branch
         Listen 192.168.56.111:1079
         Listen *:1080
         Listen *:1081
+
+Graceful restart
+
+.. code:: bash
+
+    # sudo apachectl -k graceful
 
 Location for main configuration file
 
