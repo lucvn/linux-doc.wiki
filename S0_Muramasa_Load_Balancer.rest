@@ -11,17 +11,17 @@ Apps             * Nginx (with SSL)
 ================ =====================
 
 🎰 Create virtual machine
--------------------------
+--------------------
 
 Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 
 🔰  Install ubuntu 16 (LTS)
---------------------------
+--------------------
 
 Follow the wizard
 
 🔢 Install SSH
----------------
+--------------------
 
 .. code:: bash
 
@@ -32,7 +32,7 @@ Follow the wizard
     sudo apt-get install nano openssh-server
 
 Temporary Configure network and hostname
-========================================
+====================
 
 Update network configuration to use a static IP address
 
@@ -59,15 +59,15 @@ Get temporary ip address
 
     sudo ifconfig|more
 
-****
+********************
 
 📟 Login with PUTTY (with temporary settings)
-==============================================
+====================
 
-****
+********************
 
 Configure network and hostname
-==============================
+====================
 
 Update network configuration to use a static IP address
 
@@ -137,7 +137,7 @@ Both should show ``muramasa`` now
     sudo hostname -f
 
 SSH config
-==========
+====================
 
 .. code:: bash
 
@@ -149,7 +149,7 @@ SSH config
 
 
 🏷 Client Side
-==============
+====================
 
 .. code:: bash
 
@@ -157,7 +157,7 @@ SSH config
     cat ~/.ssh/id_rsa.pub | ssh -p 22 vexxx@192.168.56.110 'cat >> .ssh/authorized_keys'
 
 💻 Server Side
-==============
+====================
 
 .. code:: bash
 
@@ -220,15 +220,15 @@ Shutdown to change network (Host-Only without DHCP)
 
     sudo shutdown -h now
 
-****
+********************
 
 📟  Relogin with PUTTY (with the new settings)
-==============================================
+====================
 
-****
+********************
 
 Useful shortcuts
-================
+====================
 
 .. code:: bash
 
@@ -242,7 +242,7 @@ Useful shortcuts
         alias network_restart='sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a'
 
 Disable ipv6
-============
+====================
 
 .. code:: bash
 
@@ -262,7 +262,7 @@ Disable ipv6
     sudo sysctl -p
 
 Install updates and reboot
-==========================
+====================
 
 Update the apt package database
 
@@ -285,7 +285,7 @@ Reboot
     sudo reboot
 
 Change the default shell to bash
-================================
+====================
 
 .. code:: bash
 
@@ -294,21 +294,21 @@ Change the default shell to bash
 Select *'No'* from the dialog
 
 Synchronize the system clock with a NTP
-=======================================
+====================
 
 .. code:: bash
 
     sudo apt-get install ntp ntpdate
 
 🔥 Install firewall
--------------------
+--------------------
 
 .. code:: bash
 
     sudo apt-get install ufw
 
 Disable AppArmor
-================
+====================
 
 You don't need it to configure a secure system, and it usually causes more problems than advantages
 
@@ -324,7 +324,7 @@ You don't need it to configure a secure system, and it usually causes more probl
     sudo apt-get remove apparmor apparmor-utils
 
 Disable IPv6
-============
+====================
 
 .. code:: bash
 
@@ -337,7 +337,7 @@ Disable IPv6
         IPV6=no
 
 Activate ufw
-============
+====================
 
 .. code:: bash
 
@@ -346,7 +346,7 @@ Activate ufw
     sudo ufw default deny
 
 Ufw rules
-=========
+====================
 
 .. code:: bash
 
@@ -375,14 +375,13 @@ Ufw rules
     # sudo ufw status verbose
 
 ⚙️  Install Nginx
------------------
+--------------------
 
 .. code:: bash
 
     sudo apt-get install nginx
 
 Generate SSL
-============
 
 .. code:: bash
 
@@ -392,7 +391,6 @@ Generate SSL
     sudo openssl dhparam 4096 -out /etc/nginx/cert/dhparam_4096.pem
 
 Configure nginx
-===============
 
 .. code:: bash
 
@@ -526,7 +524,7 @@ Enable and start the service
     sudo systemctl status nginx.service
 
 Managing Log Rotation Using Logrotate
-=====================================
+====================
 
 .. code:: bash
 
@@ -556,7 +554,7 @@ Managing Log Rotation Using Logrotate
         }
 
 📦 Setup varnish repo
-----------------------
+--------------------
 
 Download and install the Public Signing Key
 
@@ -577,7 +575,7 @@ Update the source list
     sudo apt-get update
 
 🐇 Install Varnish
--------------------
+--------------------
 
 .. code:: bash
 
@@ -588,7 +586,7 @@ Update the source list
     sudo apt-get install varnish
 
 Define backends
-===============
+====================
 
 .. code:: bash
 
@@ -669,7 +667,7 @@ Enable and start the service
     sudo systemctl status varnish.service
 
 📦 Setup elastic repo
-----------------------
+--------------------
 
 Download and install the Public Signing Key
 
@@ -748,7 +746,7 @@ Enable and start the service
     sudo systemctl status filebeat.service
 
 📐 Install Metricbeat
-----------------------
+--------------------
 
 .. code:: bash
 
