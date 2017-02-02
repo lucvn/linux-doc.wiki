@@ -1,10 +1,14 @@
-========= ==================
-Name      Muramasa
-========= ------------------
-IP        192.168.56.110
-========= ==================
-
-Load balancer (Nginx + SSL + Varnish + Filebeat + Metricbeat) - 192.168.56.110
+================ =====================
+Name             Muramasa
+---------------- ---------------------
+IP               192.168.56.110
+================ =====================
+Role             Load Balancer
+---------------- ---------------------
+Role             Nginx (with SSL)
+                 Varnish
+                 Filebeat + Metricbeat
+================ =====================
 
 🎰 Create virtual machine
 -------------------------
@@ -377,12 +381,18 @@ Ufw rules
 
     sudo apt-get install nginx
 
+Generate SSL
+============
+
 .. code:: bash
 
     cd /etc/nginx
     sudo mkdir cert
     sudo openssl req -x509 -nodes -sha256 -days 365 -newkey rsa:4096 -keyout /etc/nginx/cert/nginx.key -out /etc/nginx/cert/nginx.crt
     sudo openssl dhparam 4096 -out /etc/nginx/cert/dhparam_4096.pem
+
+Configure nginx
+===============
 
 .. code:: bash
 
