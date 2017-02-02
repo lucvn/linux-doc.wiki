@@ -2,12 +2,12 @@
 Name             Muramasa
 ---------------- ---------------------
 IP               192.168.56.110
-================ =====================
+---------------- ---------------------
 Role             Load Balancer
 ---------------- ---------------------
-Role             Nginx (with SSL)
-                 Varnish
-                 Filebeat + Metricbeat
+Apps             * Nginx (with SSL)
+                 * Varnish
+                 * Filebeat + Metricbeat
 ================ =====================
 
 🎰 Create virtual machine
