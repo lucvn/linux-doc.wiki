@@ -505,6 +505,16 @@ Update configuration
 
 .. code:: bash
 
+    sudo nano /etc/apache2/sites-available/status.conf
+
+*File content:*
+
+    ::
+
+        bau
+
+.. code:: bash
+
     sudo nano /etc/apache2/sites-available/dev.conf
 
 *File content:*
@@ -633,8 +643,7 @@ Configuration for dev develop branch
     sudo a2ensite dev-develop
     sudo a2dissite 000-default
 
-    sudo service apache2 restart
-    sudo service apache2 reload
+    # sudo apachectl -k graceful
 
 .. code:: bash
 
@@ -653,6 +662,16 @@ Location for main configuration file
 .. code:: bash
 
     # sudo nano /etc/apache2/apache2.conf
+
+Enable and start the service
+
+.. code:: bash
+
+    # Make sure systemd picks up the new configuration
+    sudo systemctl daemon-reload
+    sudo systemctl enable apache2.service
+    sudo systemctl restart apache2.service
+    sudo systemctl status apache2.service
 
 Managing Log Rotation Using Logrotate
 =====================================
