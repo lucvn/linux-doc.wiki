@@ -454,13 +454,13 @@ Save the repository definition
 
     echo "deb http://ppa.launchpad.net/ondrej/apache2/ubuntu xenial main" | sudo tee -a /etc/apt/sources.list.d/apache2.list
 
-Get the id for the missing public key
+Get the id for the missing key
 
 .. code:: bash
 
     sudo apt-get update
 
-Import the missing GPG key
+Import the missing key
 
 .. code:: bash
 
