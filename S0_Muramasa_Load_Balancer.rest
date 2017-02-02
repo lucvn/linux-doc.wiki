@@ -5,13 +5,13 @@ Create virtual machine
 
 Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 
-Install ubuntu 16 (LTS)
------------------------
+🔰  Install ubuntu 16 (LTS)
+--------------------------
 
 Follow the wizard :wink:
 
-Install SSH 
-----------------------
+🔢 Install SSH
+---------------
 
 .. code:: bash
 
@@ -218,7 +218,7 @@ Relogin with PUTTY (with the new settings)  :wink:
 ****
 
 Useful shortcuts
-----------------
+================
 
 .. code:: bash
 
@@ -232,7 +232,7 @@ Useful shortcuts
         alias network_restart='sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a'
 
 Disable ipv6
-------------
+============
 
 .. code:: bash
 
@@ -252,7 +252,7 @@ Disable ipv6
     sudo sysctl -p
 
 Install updates and reboot
---------------------------
+==========================
 
 Update the apt package database
 
@@ -275,7 +275,7 @@ Reboot
     sudo reboot
 
 Change the default shell to bash
---------------------------------
+================================
 
 .. code:: bash
 
@@ -291,7 +291,7 @@ Synchronize the system clock with a NTP
     sudo apt-get install ntp ntpdate
 
 🔥 Install firewall
-------------------
+-------------------
 
 .. code:: bash
 
