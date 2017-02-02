@@ -688,7 +688,7 @@ Update the source list
 
     sudo apt-get update
 
-📒 Install Filebeat
+📊 Install Filebeat
 --------------------
 
 .. code:: bash
