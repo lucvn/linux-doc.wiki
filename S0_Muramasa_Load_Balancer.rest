@@ -360,23 +360,23 @@ Ufw rules
 
 .. code:: bash
 
-    // HTTP ports (redirect to https)
+    # HTTP ports (redirect to https)
     sudo ufw allow 80/tcp
     sudo ufw allow 8080/tcp
     
-    // HTTPS ports
+    # HTTPS ports
     sudo ufw allow 443/tcp
     sudo ufw allow 1443/tcp
     
-    // From nginx to varnish
+    # From nginx to varnish
     sudo ufw allow from 192.168.56.110 to 192.168.56.110 port 1080 proto tcp
     sudo ufw allow from 192.168.56.110 to 192.168.56.110 port 1081 proto tcp
 
-    // From varnish to apache
+    # From varnish to apache
     sudo ufw allow from 192.168.56.110 to 192.168.56.111 port 1080 proto tcp
     sudo ufw allow from 192.168.56.110 to 192.168.56.111 port 1081 proto tcp
 
-    // Filebeat and metricbeat
+    # Filebeat and metricbeat
     sudo ufw allow from 192.168.56.110 to 192.168.56.114 port 1044 proto tcp
 
 .. code:: bash
