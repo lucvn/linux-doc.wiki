@@ -434,7 +434,7 @@ Ufw rules
     sudo systemctl restart mysql.service
 
 Generate databases and users
-----------------------------
+========================
 
 .. code:: bash
 
@@ -469,7 +469,7 @@ Generate databases and users
 
     exit
 
-🦇 Install Filebeat
+📦 Setup elastic repo
 --------------------
 
 Download and install the Public Signing Key
@@ -484,11 +484,17 @@ Save the repository definition
 
     echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
 
-Install the Filebeat package
+Update the source list
 
 .. code:: bash
 
     sudo apt-get update
+
+📊 Install Filebeat
+--------------------
+
+.. code:: bash
+
     sudo apt-get install filebeat
 
 Copy SSL Certificate
@@ -524,8 +530,8 @@ Configure Filebeat
         ...
         #output.elasticsearch:
           #hosts: ["localhost:9200"]
+
         output.logstash:
-          # The Logstash hosts
           hosts: ["192.168.56.114:1044"]
           bulk_max_size: 1024
 
@@ -540,13 +546,13 @@ Enable and start the service
     sudo systemctl daemon-reload
     sudo systemctl enable filebeat.service
     sudo systemctl restart filebeat.service
+    sudo systemctl status filebeat.service
 
 📐 Install Metricbeat
-----------------------
+--------------------
 
 .. code:: bash
 
-    sudo apt-get update 
     sudo apt-get install metricbeat
 
 Configure Metricbeat
@@ -561,8 +567,8 @@ Configure Metricbeat
 
         #output.elasticsearch:
           #hosts: ["localhost:9200"]
+
         output.logstash:
-          # The Logstash hosts
           hosts: ["192.168.56.114:1044"]
 
           ssl.certificate_authorities: ["/etc/pki/tls/cert/logstash-forwarder.crt"]
@@ -575,3 +581,4 @@ Enable and start the service
     sudo systemctl daemon-reload
     sudo systemctl enable metricbeat.service
     sudo systemctl restart metricbeat.service
+    sudo systemctl status metricbeat.service
