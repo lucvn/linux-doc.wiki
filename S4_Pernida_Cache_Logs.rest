@@ -460,8 +460,8 @@ Ufw rules
     sudo service nginx configtest
     sudo systemctl restart nginx.service
 
-☕️ Install Java 8 (Java 9 is buggy)
------------------
+📦 Setup java8 repo
+--------------------
 
 Save the repository definition
 
@@ -469,26 +469,33 @@ Save the repository definition
 
     echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu xenial main" | sudo tee /etc/apt/sources.list.d/webupd8team-java.list
 
-Get the id for the missing public key
+Get the id for the missing key
 
 .. code:: bash
 
     sudo apt-get update
 
-Import the missing GPG key
+Import the missing key
 
 .. code:: bash
 
     sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys __GPG_KEY_FROM_ABOVE__
 
-Install java package
+Update the source list
+
+.. code:: bash
+
+    sudo apt-get update
+
+☕️ Install Java 8
+-----------------
 
 .. code:: bash
 
     sudo apt-get install oracle-java8-installer
 
-💎 Install Elasticsearch
--------------------------
+📦 Setup elastic repo
+--------------------
 
 Download and install the Public Signing Key
 
@@ -502,11 +509,17 @@ Save the repository definition
 
     echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
 
-Install the Elasticsearch package
+Update the source list
 
 .. code:: bash
 
     sudo apt-get update
+
+💎 Install Elasticsearch
+-------------------------
+
+.. code:: bash
+
     sudo apt-get install elasticsearch
 
 Edit the configuration
