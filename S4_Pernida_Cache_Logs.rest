@@ -530,7 +530,7 @@ Update the source list
 
     sudo apt-get update
 
-☕️ Install Java 8
+♨️ Install Java 8
 --------------------
 
 .. code:: bash
