@@ -714,13 +714,13 @@ Enable and start the service
     sudo systemctl restart logstash.service
     sudo systemctl status logstash.service
 
-Test filebeat connection
+Test filebeat connection (after client instalation)
 
 .. code:: bash
 
     sudo curl -XGET 'http://192.168.56.114:1200/filebeat-*/_search?pretty'
 
-Test metricbeat connection
+Test metricbeat connection (after client instalation)
 
 .. code:: bash
 
