@@ -539,9 +539,11 @@ Enable and start the service
 
 .. code:: bash
 
+    # Make sure systemd picks up the new configuration
     sudo systemctl daemon-reload
     sudo systemctl enable elasticsearch.service
     sudo systemctl restart elasticsearch.service
+    sudo systemctl status elasticsearch.service
 
 😸 Install Kibana
 ------------------
@@ -569,9 +571,11 @@ Enable and start the service
 
 .. code:: bash
 
+    # Make sure systemd picks up the new configuration
     sudo systemctl daemon-reload
     sudo systemctl enable kibana.service
     sudo systemctl restart kibana.service
+    sudo systemctl status kibana.service
 
 📊 Install Logstash
 --------------------
@@ -660,9 +664,11 @@ Enable and start the service
 
 .. code:: bash
 
+    # Make sure systemd picks up the new configuration
     sudo systemctl daemon-reload
     sudo systemctl enable logstash.service
     sudo systemctl restart logstash.service
+    sudo systemctl status logstash.service
 
 Test filebeat connection
 
