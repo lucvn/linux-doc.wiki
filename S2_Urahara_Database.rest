@@ -367,7 +367,7 @@ Ufw rules
     # sudo netstat -taupen
     # sudo ufw status verbose
 
-🚈 Install MySQL
+🔍 Install MySQL
 ----------------
 
 .. code:: bash
