@@ -380,12 +380,14 @@ Ufw rules
     # sudo netstat -taupen
     # sudo ufw status verbose
 
-🤓 Install Nginx
------------------
+⚙️  Install Nginx
+--------------------
 
 .. code:: bash
 
     sudo apt-get install nginx
+
+Generate SSL
 
 .. code:: bash
 
@@ -455,10 +457,51 @@ Ufw rules
 
     sudo ln -s /etc/nginx/sites-available/kibana /etc/nginx/sites-enabled/kibana
 
+Test configuration
+
 .. code:: bash
 
     sudo service nginx configtest
+
+Enable and start the service
+
+.. code:: bash
+
+    # Make sure systemd picks up the new configuration
+    sudo systemctl daemon-reload
+    sudo systemctl enable nginx.service
     sudo systemctl restart nginx.service
+    sudo systemctl status nginx.service
+
+Managing Log Rotation Using Logrotate
+====================
+
+.. code:: bash
+
+    sudo nano /etc/logrotate.d/nginx
+
+*File content:*
+
+    ::
+
+        /var/log/nginx/*.log {
+                daily
+                missingok
+                rotate 7
+                compress
+                delaycompress
+                notifempty
+                create 0640 www-data adm
+                sharedscripts
+                prerotate
+                        if [ -d /etc/logrotate.d/httpd-prerotate ]; then \
+                                run-parts /etc/logrotate.d/httpd-prerotate; \
+                        fi \
+                endscript
+                postrotate
+                        invoke-rc.d nginx rotate >/dev/null 2>&1
+                endscript
+        }
 
 📦 Setup java8 repo
 --------------------
@@ -488,7 +531,7 @@ Update the source list
     sudo apt-get update
 
 ☕️ Install Java 8
------------------
+--------------------
 
 .. code:: bash
 
@@ -516,7 +559,7 @@ Update the source list
     sudo apt-get update
 
 💎 Install Elasticsearch
--------------------------
+--------------------
 
 .. code:: bash
 
@@ -546,7 +589,7 @@ Enable and start the service
     sudo systemctl status elasticsearch.service
 
 😸 Install Kibana
-------------------
+--------------------
 
 .. code:: bash
 
@@ -579,6 +622,7 @@ Enable and start the service
 
 📊 Install Logstash
 --------------------
+
 .. code:: bash
 
     sudo apt-get install logstash
