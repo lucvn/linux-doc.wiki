@@ -758,6 +758,12 @@ Enable and start the service
     sudo systemctl restart filebeat.service
     sudo systemctl status filebeat.service
 
+Import filebeat dashboards (after installing elasticsearch)
+
+.. code:: bash
+
+    sudo /usr/share/filebeat/scripts/import_dashboards -es http://192.168.56.114:1200
+
 📐 Install Metricbeat
 --------------------
 
@@ -792,3 +798,9 @@ Enable and start the service
     sudo systemctl enable metricbeat.service
     sudo systemctl restart metricbeat.service
     sudo systemctl status metricbeat.service
+
+Import metricbeat dashboards (after installing elasticsearch)
+
+.. code:: bash
+
+    sudo /usr/share/metricbeat/scripts/import_dashboards -es http://192.168.56.114:1200
