@@ -337,6 +337,9 @@ Synchronize the system clock with a NTP (network time protocol) server over the 
     // Kibana
     sudo ufw allow from 192.168.56.114 to 192.168.56.114 port 1601 proto tcp
 
+    # From filebeat and metricbeat to elastic search (remove the rule after importing the dashboards)
+    sudo ufw allow from 192.168.56.110 to 192.168.56.114 port 1200 proto tcp
+
 .. code:: bash
 
     # sudo netstat -taupen
