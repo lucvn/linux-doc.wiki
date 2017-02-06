@@ -395,13 +395,6 @@ Ufw rules
 
     sudo apt-get install acl
 
-🎩 Install composer
---------------------
-
-.. code:: bash
-
-    curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
-
 🐙 Install git
 --------------------
 
@@ -902,6 +895,13 @@ Create git project folder
 .. code:: bash
 
     sudo chmod +x hooks/post-receive
+
+🎩 Install composer
+--------------------
+
+.. code:: bash
+
+    curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 
 📦 Setup node repo
 --------------------
