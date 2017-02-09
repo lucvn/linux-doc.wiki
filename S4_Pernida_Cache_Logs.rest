@@ -727,3 +727,35 @@ Test metricbeat connection (after client instalation)
     sudo curl -XGET 'http://192.168.56.114:1200/metricbeat-*/_search?pretty'
 
 // TODO: ADD TEXT INDEXES
+
+*Input:*
+
+    ::
+
+        GET /metricbeat-*/_mapping/
+
+        PUT /metricbeat-*/_mapping/metricsets
+        {
+          "properties": {
+            "beat.name": {
+              "type": "text",
+              "fielddata": true
+            },
+            "system.process.state": {
+              "type": "text",
+              "fielddata": true
+            },
+            "system.process.name": {
+              "type": "text",
+              "fielddata": true
+            },
+            "system.network.name": {
+              "type": "text",
+              "fielddata": true
+            },
+            "system.filesystem.mount_point": {
+              "type": "text",
+              "fielddata": true
+            }
+          }
+        }
