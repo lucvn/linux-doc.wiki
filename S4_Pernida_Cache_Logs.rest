@@ -726,7 +726,7 @@ Test metricbeat connection (after client instalation)
 
     sudo curl -XGET 'http://192.168.56.114:1200/metricbeat-*/_search?pretty'
 
-// TODO: ADD TEXT INDEXES
+Use kibana console to add new indexes
 
 *Input:*
 
