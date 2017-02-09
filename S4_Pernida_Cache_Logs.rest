@@ -427,8 +427,8 @@ Generate SSL
             ssl_ciphers 'ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256';
             ssl_prefer_server_ciphers on;
 
-            auth_basic           "Restricted Access";
-            auth_basic_user_file /etc/nginx/htpasswd.users;
+            #auth_basic           "Restricted Access";
+            #auth_basic_user_file /etc/nginx/htpasswd.users;
 
             location / {
                 proxy_pass               http://192.168.56.114:1601;
@@ -639,6 +639,7 @@ Generate SSL Certificates
 
     ::
 
+        [v3_ca]
         subjectAltName = IP: 192.168.56.114
 
 .. code:: bash
