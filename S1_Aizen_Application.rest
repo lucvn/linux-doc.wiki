@@ -558,6 +558,8 @@ Configuration for the status module
     ::
 
         <IfModule mod_status.c>
+                ExtendedStatus On
+
                 <VirtualHost 192.168.56.111:1079>
         	        ServerAdmin webmaster@localhost
                 	DocumentRoot /var/www/vhosts/dev/web
@@ -566,7 +568,6 @@ Configuration for the status module
                 	LogLevel warn
                 	CustomLog /var/log/apache2/status-access.log combined
 
-                        ExtendedStatus On
                         <Location /server-status>
                 	        SetHandler server-status
                 	        Require local
