@@ -904,8 +904,8 @@ Restart the service
 
     cd /tmp
     sudo wget https://phar.phpunit.de/phpunit-6.0.phar
-    sudo chmod +x phpunit.phar
-    sudo mv phpunit.phar /usr/local/bin/phpunit
+    sudo chmod +x phpunit-6.0.phar
+    sudo mv phpunit-6.0.phar /usr/local/bin/phpunit
     sudo phpunit --version
 
 🎩 Install composer
