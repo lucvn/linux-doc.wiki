@@ -718,7 +718,7 @@ Enable configuration
 
     sudo nano /etc/apache2/ports.conf
 
-*Append to configuration file:*
+*Update existing settings:*
 
     ::
 
