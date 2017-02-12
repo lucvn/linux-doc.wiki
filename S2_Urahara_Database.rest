@@ -468,6 +468,10 @@ Enable and start the service
 
 .. code:: bash
 
+    CREATE USER 'metric'@'192.168.56.112' IDENTIFIED BY '';
+
+.. code:: bash
+
     # SELECT Host, User FROM mysql.user;
     # DROP USER 'dev'@'192.168.56.111';
 
