@@ -1204,6 +1204,7 @@ Configure Metricbeat
 
           # Apache hosts
           hosts: ["http://192.168.56.111:1079"]
+          server_status_path: "server-status"
 
         #output.elasticsearch:
           #hosts: ["localhost:9200"]
