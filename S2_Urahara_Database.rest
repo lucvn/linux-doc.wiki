@@ -439,8 +439,8 @@ Enable and start the service
     sudo systemctl restart mysql.service
     sudo systemctl status mysql.service
 
-Generate databases and users
-========================
+🎃 Generate databases and users
+--------------------
 
 .. code:: bash
 
