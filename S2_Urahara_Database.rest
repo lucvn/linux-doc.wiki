@@ -589,7 +589,7 @@ Configure Metricbeat
           username: metric
 
           # Password of hosts. Empty by default.
-          password: DuDrestr8metric
+          password: -----------
 
         #output.elasticsearch:
           #hosts: ["localhost:9200"]
