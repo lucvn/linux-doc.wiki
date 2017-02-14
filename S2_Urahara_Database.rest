@@ -386,10 +386,10 @@ Ufw rules
         [mysqld]
 
         #The server's default character set.
-        character-set-server = utf8
+        character-set-server = utf8mb4
 
         #The server's default collation.
-        collation-server = utf8_general_ci
+        collation-server = utf8mb4_unicode_ci
 
         # Change default port
         port = 1306
