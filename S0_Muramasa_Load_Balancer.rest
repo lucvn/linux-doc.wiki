@@ -692,7 +692,7 @@ Save the repository definition
 
 .. code:: bash
 
-    echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
+    echo "deb https://artifacts.elastic.co/packages/5.x/apt xenial main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
 
 Update the source list
 
