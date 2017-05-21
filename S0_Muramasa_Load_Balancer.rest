@@ -579,7 +579,7 @@ Save the repository definition
 
 .. code:: bash
 
-    echo "deb https://repo.varnish-cache.org/pkg/5.0.0/varnish_5.0.0-1_amd64.deb xenial main" | sudo tee -a /etc/apt/sources.list.d/varnish.list
+    echo "deb https://repo.varnish-cache.org/pkg/5.0.0/varnish_5.0.0-1_amd64.deb" | sudo tee -a /etc/apt/sources.list.d/varnish.list
 
 Update the source list
 
