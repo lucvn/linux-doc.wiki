@@ -8,8 +8,6 @@ Role  CDN
 Apps  ============ =============================
       Name         Ports
       ============ =============================
-      Mysql        | 1306
-      ------------ -----------------------------
       Filebeat     | -> 1044
       ------------ -----------------------------
       Metricbeat   | -> 1044
@@ -356,9 +354,6 @@ Ufw rules
 ====================
 
 .. code:: bash
-
-    // Database ports
-    sudo ufw allow 1306/tcp
 
     # From filebeat and metricbeat to logstash
     sudo ufw allow from 192.168.56.113 to 192.168.56.114 port 1044 proto tcp
