@@ -368,12 +368,12 @@ Ufw rules
     # sudo netstat -taupen
     # sudo ufw status verbose
 
-🔍 Install MySQL
+🔍 Install MySQL (MariaDB)
 ----------------
 
 .. code:: bash
 
-    sudo apt-get install mysql-server-5.7
+    sudo apt-get install mariadb-server
     sudo mysql_secure_installation
 
 .. code:: bash
