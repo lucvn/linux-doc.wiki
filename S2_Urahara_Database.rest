@@ -414,12 +414,6 @@ Ufw rules
         log_error = /var/log/mysql/dev-error.log
 
 
-        [mysqld_safe]
-
-        # Error logs
-        log_error = /var/log/mysql/dev-error.log
-
-
 .. code:: bash
 
     sudo nano /etc/mysql/my.cnf
