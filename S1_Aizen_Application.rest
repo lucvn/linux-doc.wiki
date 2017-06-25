@@ -948,7 +948,7 @@ Install the latest Gulp CLI tools globally
 
 .. code:: bash
 
-    sudo npm install -g gulpjs/gulp-cli
+    sudo npm install -g gulp-cli
 
 🏷 Client Side
 ====================
