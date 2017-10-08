@@ -653,14 +653,14 @@ Configuration for the dev-develop branch
 
         <VirtualHost *:1081>
         	ServerAdmin webmaster@localhost
-        	DocumentRoot /var/www/vhosts/dev-develop/web
+        	DocumentRoot /var/www/vhosts/dev-develop/public
 
         	ErrorLog /var/log/apache2/dev-develop-error.log
         	LogLevel warn
         	CustomLog /var/log/apache2/dev-develop-access.log combined
         </VirtualHost>
 
-        <Directory "/var/www/vhosts/dev-develop/web">
+        <Directory "/var/www/vhosts/dev-develop/public">
 
         	Options FollowSymlinks
         	AllowOverride None
