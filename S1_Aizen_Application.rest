@@ -541,7 +541,7 @@ Create DocumentRoots
 
     sudo mkdir /var/www/vhosts/dev-develop
     sudo mkdir /var/www/vhosts/dev-develop/public
-    echo "<h1 style=\"color: red;\">Develop</h1>" | sudo tee /var/www/vhosts/dev-develop/public/text.php
+    echo "<h1 style=\"color: red;\">Develop</h1>" | sudo tee /var/www/vhosts/dev-develop/public/test.php
     sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
     sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
 
