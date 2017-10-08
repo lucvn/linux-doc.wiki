@@ -563,7 +563,7 @@ Configuration for the status module
 
                 <VirtualHost 192.168.56.111:1079>
         	        ServerAdmin webmaster@localhost
-                	DocumentRoot /var/www/vhosts/dev/web
+                	DocumentRoot /var/www/vhosts/dev/public
 
                 	ErrorLog /var/log/apache2/status-error.log
                 	LogLevel warn
@@ -594,14 +594,14 @@ Configuration for the dev branch
 
         <VirtualHost *:1080>
         	ServerAdmin webmaster@localhost
-        	DocumentRoot /var/www/vhosts/dev/web
+        	DocumentRoot /var/www/vhosts/dev/public
 
         	ErrorLog /var/log/apache2/dev-error.log
         	LogLevel warn
         	CustomLog /var/log/apache2/dev-access.log combined
         </VirtualHost>
 
-        <Directory "/var/www/vhosts/dev/web">
+        <Directory "/var/www/vhosts/dev/public">
 
         	Options FollowSymlinks
         	AllowOverride None
