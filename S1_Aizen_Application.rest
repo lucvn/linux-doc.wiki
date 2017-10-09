@@ -990,7 +990,7 @@ Update ssh config
 
 .. code:: bash
 
-    cd c/www
+    cd /c/www
     composer create-project "symfony/skeleton:dev-4.0-experimental" dev
 
 .. code:: bash
