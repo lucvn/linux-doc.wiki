@@ -608,7 +608,7 @@ Configuration for the dev branch
         	Require all granted
 
                 <IfModule mod_dir.c>
-        	        DirectoryIndex app.php
+        	        DirectoryIndex index.php
         	</IfModule>
 
         	<IfModule mod_negotiation.c>
@@ -630,12 +630,12 @@ Configuration for the dev branch
         		RewriteCond %{REQUEST_FILENAME} -f
         		RewriteRule ^ - [L]
 
-        		RewriteRule ^ %{ENV:BASE}/app.php [L]
+        		RewriteRule ^ %{ENV:BASE}/index.php [L]
         	</IfModule>
 
         	<IfModule !mod_rewrite.c>
         		<IfModule mod_alias.c>
-        			RedirectMatch 302 ^/$ /app.php/
+        			RedirectMatch 302 ^/$ /index.php/
         		</IfModule>
         	</IfModule>
    
@@ -666,7 +666,7 @@ Configuration for the dev-develop branch
         	AllowOverride None
         	Require all granted
 
-        	DirectoryIndex app.php
+        	DirectoryIndex index.php
 
         	<IfModule mod_negotiation.c>
 	        	Options -MultiViews
@@ -687,12 +687,12 @@ Configuration for the dev-develop branch
         		RewriteCond %{REQUEST_FILENAME} -f
         		RewriteRule ^ - [L]
 
-        		RewriteRule ^ %{ENV:BASE}/app.php [L]
+        		RewriteRule ^ %{ENV:BASE}/index.php [L]
         	</IfModule>
 
         	<IfModule !mod_rewrite.c>
         		<IfModule mod_alias.c>
-        			RedirectMatch 302 ^/$ /app.php/
+        			RedirectMatch 302 ^/$ /index.php/
         		</IfModule>
         	</IfModule>
    
