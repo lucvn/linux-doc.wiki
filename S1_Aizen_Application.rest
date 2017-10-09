@@ -539,6 +539,9 @@ Create DocumentRoots
     echo "<h1 style=\"color: green;\">Live</h1>" | sudo tee /var/www/vhosts/dev/public/test.php
     sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
     sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev
+    cd /var/www/vhosts/dev
+    sudo setfacl -R -m u:"www-data":rwX var
+    sudo setfacl -dR -m u:"www-data":rwX var
 
     sudo mkdir /var/www/vhosts/dev-develop
     sudo mkdir /var/www/vhosts/dev-develop/var
@@ -546,6 +549,9 @@ Create DocumentRoots
     echo "<h1 style=\"color: red;\">Develop</h1>" | sudo tee /var/www/vhosts/dev-develop/public/test.php
     sudo setfacl -R -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
     sudo setfacl -dR -m u:git:rwX -m u:root:rwX /var/www/vhosts/dev-develop
+    cd /var/www/vhosts/dev-develop
+    sudo setfacl -R -m u:"www-data":rwX var
+    sudo setfacl -dR -m u:"www-data":rwX var
 
 Update configuration
 ====================
@@ -1023,28 +1029,6 @@ Update ssh config
     # add, commit, push (create branch develop)
      php -d memory_limit=-1 /c/ProgramData/ComposerSetup/bin/composer.phar update --prefer-source
 
-💻 Server Side
-====================
-
-.. code:: bash
-
-    cd /var/www/vhosts/dev
-    sudo setfacl -R -m u:"www-data":rwX var
-    sudo setfacl -dR -m u:"www-data":rwX var
-
-.. code:: bash
-
-    sudo composer update --prefer-source
-
-.. code:: bash
-
-    cd /var/www/vhosts/dev-develop
-    sudo setfacl -R -m u:"www-data":rwX var
-    sudo setfacl -dR -m u:"www-data":rwX var
-
-.. code:: bash
-
-    sudo composer update --prefer-source
 
 🎃 Useful commands
 --------------------
