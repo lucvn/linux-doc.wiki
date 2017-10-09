@@ -987,6 +987,12 @@ Update ssh config
 
         Host 192.168.56.111
             Port 1022
+
+.. code:: bash
+
+    cd c/www
+    composer create-project "symfony/skeleton:dev-4.0-experimental" dev
+
 .. code:: bash
 
     git clone git@192.168.56.111:/var/git/vhosts/dev /c/www/tmp
