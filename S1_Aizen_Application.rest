@@ -987,6 +987,15 @@ Update ssh config
 
         Host 192.168.56.111
             Port 1022
+.. code:: bash
+
+    git clone git@192.168.56.111:/var/git/vhosts/dev /c/www/tmp
+
+.. code:: bash
+
+    rm -Rf /c/www/dev/.git
+    mv /c/www/tmp/.git /c/www/dev
+    rm -Rf /c/www/tmp
 
 .. code:: bash
 
