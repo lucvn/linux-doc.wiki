@@ -1002,7 +1002,7 @@ Update ssh config
 .. code:: bash
 
     cd /c/www
-    composer create-project symfony/skeleton dev 4.0.0-BETA1
+    composer create-project symfony/skeleton dev 4.0.0-BETA1 --stability=beta
 
 .. code:: bash
 
