@@ -173,7 +173,7 @@ SSH config
 
     sudo nano /etc/ssh/sshd_config
 
-*Update existing settings:*
+*File content:*
 
     ::
 
