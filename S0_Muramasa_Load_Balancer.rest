@@ -199,7 +199,10 @@ SSH config
         # Authentication:
         LoginGraceTime 120
         PermitRootLogin no
+        PermitEmptyPasswords no
         StrictModes yes
+        IgnoreRhosts yes
+        MaxAuthTries 2
 
         RSAAuthentication yes
         PubkeyAuthentication yes
@@ -210,10 +213,6 @@ SSH config
         ChallengeResponseAuthentication no
         KerberosAuthentication no
         GSSAPIAuthentication no
-
-        IgnoreRhosts yes
-        PermitEmptyPasswords no
-        MaxAuthTries 2
 
         X11Forwarding no
         X11DisplayOffset 10
