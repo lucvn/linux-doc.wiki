@@ -1080,6 +1080,8 @@ Update ssh config
     cd /c/www
     composer create-project symfony/skeleton dev 4.0.0-BETA2 --stability=beta
 
+    composer require orm:@dev
+
 .. code:: bash
 
     git clone git@192.168.56.111:/var/git/vhosts/dev /c/www/tmp
