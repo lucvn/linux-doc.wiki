@@ -1003,9 +1003,6 @@ Restart the service
 
     curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 
-    # make command is required by symfony flex
-    sudo apt-get install build-essential
-
 📦 Setup node repo
 --------------------
 
