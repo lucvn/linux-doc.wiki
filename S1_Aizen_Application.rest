@@ -919,10 +919,6 @@ Enable modules
 
 .. code:: bash
 
-    sudo phpenmod mcrypt
-
-.. code:: bash
-
     sudo nano /etc/php/7.2/mods-available/dev.ini
 
 *File content:*
