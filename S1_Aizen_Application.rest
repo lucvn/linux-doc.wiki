@@ -1080,8 +1080,8 @@ Update ssh config
     cd /c/www
     composer create-project symfony/skeleton dev 4.0.0-BETA2 --stability=beta
 
-    composer require orm:@dev
-#    composer require-dev orm:@dev
+    composer require orm:@beta
+    #composer require-dev orm:@beta
 
 .. code:: bash
 
