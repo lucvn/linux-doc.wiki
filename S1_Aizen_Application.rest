@@ -910,7 +910,7 @@ Update the source list
 
 .. code:: bash
 
-    sudo apt-get install libapache2-mod-php7.2 php7.2 php7.2-mysql php7.2-imap php7.2-intl php7.2-mcrypt php7.2-curl php7.2-xml php-apcu
+    sudo apt-get install libapache2-mod-php7.2 php7.2 php7.2-mysql php7.2-imap php7.2-intl php7.2-curl php7.2-xml php-apcu
 
     # List modules
     # sudo php -m
