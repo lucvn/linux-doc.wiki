@@ -1016,7 +1016,7 @@ Save the repository definition
 
 .. code:: bash
 
-    echo "deb https://deb.nodesource.com/node_8.x xenial main" | sudo tee -a /etc/apt/sources.list.d/node.list
+    echo "deb https://deb.nodesource.com/node_9.x xenial main" | sudo tee -a /etc/apt/sources.list.d/node.list
 
 Update the source list
 
