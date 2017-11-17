@@ -1083,6 +1083,7 @@ Update ssh config
     cd /c/www/dev
 
     composer require orm:@beta
+    composer require twig:@beta
     composer require profiler:@beta
     #composer require-dev orm:@beta
 
