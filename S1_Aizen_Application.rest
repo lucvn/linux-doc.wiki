@@ -1084,6 +1084,7 @@ Update ssh config
 
     composer require orm:@beta
     composer require twig:@beta
+    composer require --dev maker:@beta
     composer require --dev profiler:@beta
 
 .. code:: bash
