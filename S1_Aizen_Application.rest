@@ -1078,14 +1078,14 @@ Update ssh config
 .. code:: bash
 
     cd /c/www
-    composer create-project symfony/skeleton dev --stability=beta
+    composer create-project symfony/skeleton dev
 
     cd /c/www/dev
 
-    composer require orm:@beta
-    composer require twig:@beta
-    composer require --dev maker:@beta
-    composer require --dev profiler:@beta
+    composer require orm
+    composer require twig
+    composer require --dev maker
+    composer require --dev profiler
 
 .. code:: bash
 
