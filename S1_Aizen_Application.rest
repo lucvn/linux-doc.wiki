@@ -1082,10 +1082,20 @@ Update ssh config
 
     cd /c/www/dev
 
+    composer require annotations
     composer require orm
+    composer require security
+    composer require translator
+    composer require validation
+    composer require serializer
     composer require twig
+    composer require twig-extensions
+    composer require mailer
     composer require --dev maker
     composer require --dev profiler
+    composer require --dev phpunit
+    composer require --dev req-checker
+    composer require --dev security-checker
 
 .. code:: bash
 
