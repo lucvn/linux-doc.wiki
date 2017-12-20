@@ -1091,6 +1091,7 @@ Update ssh config
     composer require validation
     composer require form
     composer require serializer
+    composer require asset
     composer require twig
     composer require twig-extensions
     composer require mailer
