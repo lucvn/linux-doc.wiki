@@ -636,6 +636,8 @@ Create DocumentRoots
     sudo setfacl -R -m u:"www-data":rwX var
     sudo setfacl -dR -m u:"www-data":rwX var
 
+    ln -s /home/vexxx/vhosts /var/www/vhosts
+   
 Update configuration
 ====================
 
