@@ -1089,6 +1089,7 @@ Update ssh config
     composer require security
     composer require translator
     composer require validation
+    composer require form
     composer require serializer
     composer require twig
     composer require twig-extensions
