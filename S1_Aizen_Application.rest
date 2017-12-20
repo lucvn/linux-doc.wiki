@@ -1051,11 +1051,11 @@ Copy C:\Program Files\php\php.ini-development to C:\Program Files\php\php.ini
     ::
 
         extension_dir = "ext"
-        extension = php_pdo_sqlite.dll
-        extension = php_pdo_mysql.dll
-        extension = php_curl.dll
-        extension = php_openssl.dll
-        extension = php_gd2.dll
+        extension = pdo_sqlite
+        extension = pdo_mysql
+        extension = curl
+        extension = openssl
+        extension = gd2
         date.timezone = Europe/Bucharest
 
 Install VC14
