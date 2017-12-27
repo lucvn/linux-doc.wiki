@@ -526,6 +526,11 @@ Enable and start the service
 
 .. code:: bash
 
+    CREATE USER 'dev_global'@'192.168.56.111' IDENTIFIED BY '';
+    GRANT ALL PRIVILEGES ON dev_global.* TO 'dev_global'@'192.168.56.111' WITH GRANT OPTION;
+
+.. code:: bash
+
     CREATE USER 'dev'@'192.168.56.111' IDENTIFIED BY '';
     GRANT ALL PRIVILEGES ON dev.* TO 'dev'@'192.168.56.111' WITH GRANT OPTION;
 
