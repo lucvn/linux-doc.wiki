@@ -1098,6 +1098,8 @@ Update ssh config
     composer require logger
     composer require --dev maker
     composer require --dev profiler
+    composer require --dev doctrine/doctrine-fixtures-bundle
+    composer require --dev fzaninotto/faker
     composer require --dev phpunit
     composer require --dev req-checker
     composer require --dev security-checker
