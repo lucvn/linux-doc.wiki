@@ -1096,6 +1096,7 @@ Update ssh config
     composer require twig-extensions
     composer require mailer
     composer require logger
+    composer require ramsey/uuid
     composer require --dev maker
     composer require --dev profiler
     composer require --dev doctrine/doctrine-fixtures-bundle
