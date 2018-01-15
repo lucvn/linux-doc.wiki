@@ -76,6 +76,7 @@ Remove apt mirrors
 ====================
 
 .. code:: bash
+
     sudo nano /etc/apt/sources.list
 
 Configure network and hostname
