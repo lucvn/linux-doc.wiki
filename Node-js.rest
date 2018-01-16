@@ -52,7 +52,7 @@ Uninstall node.js
     sudo npm install --save-dev try-thread-sleep
 
     sudo npm install --save-dev gulp-rename
-    sudo npm install --save-dev gulp-sass
+    sudo npm install --save-dev --unsafe-perm gulp-sass
     sudo npm install --save-dev gulp-autoprefixer
     sudo npm install --save-dev gulp-debug
     sudp npm install --save-dev vinyl-paths
