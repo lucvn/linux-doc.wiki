@@ -63,7 +63,8 @@ Uninstall node.js
 
 .. code:: bash
 
-    sudo npm install --save-dev necolas/normalize.css
+    #sudo npm install --save-dev necolas/normalize.css
+    sudo git clone -q git://github.com/necolas/normalize.css.git /var/www/vhosts/dev/bin/node_modules/normalize.css
 
 .. code:: bash
 
