@@ -125,6 +125,24 @@ Update network configuration to use a static IP address
         network 192.168.56.0
         broadcast 192.168.56.255
 
+        network:
+            ethernets:
+                enp0s3:
+                    addresses: []
+                    dhcp4: true
+                    optional: true
+                enp0s8:
+                    addresses: [192.168.56.111/24]
+                    dhcp4: no
+                    dhcp6: no
+                    optional: true
+            version: 2
+
+sudo netplan --debug generate
+sudo netplan apply
+sudo /etc/init.d/networking restart
+
+
 Update hosts
 
 .. code:: bash
