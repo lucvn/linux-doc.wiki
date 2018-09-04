@@ -65,7 +65,21 @@ Update network configuration to use a static IP address
 
 .. code:: bash
 
-    sudo nano /etc/netplan/50-cloud-init.yaml
+    sudo nano /etc/cloud/cloud.cfg.d/99-disable-network-config.cfg
+
+*File content:*
+
+    ::
+
+    network: {config: disabled}
+
+.. code:: bash
+
+    sudo rm -rf /etc/netplan/50-cloud-init.yaml
+
+.. code:: bash
+
+    sudo nano /etc/netplan/01-network-card.yaml
 
 *File content:*
 
@@ -83,9 +97,9 @@ Update network configuration to use a static IP address
 
 .. code:: bash
 
-    sudo networkctl status
+    # sudo networkctl status
     sudo netplan --debug generate
-    sudo netplan apply
+    # sudo netplan apply
 
 Update hosts
 
