@@ -85,10 +85,11 @@ Update network configuration to use a static IP address
                     addresses: [192.168.56.111/24]
             version: 2
 
-sudo netplan --debug generate
-sudo netplan apply
-sudo /etc/init.d/networking restart
+.. code:: bash
 
+    sudo netplan --debug generate
+    sudo netplan apply
+    sudo /etc/init.d/networking restart
 
 Update hosts
 
