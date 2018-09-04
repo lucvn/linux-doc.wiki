@@ -69,7 +69,7 @@ Update network configuration to use a static IP address
 
 .. code:: bash
 
-    sudo nano /etc/network/interfaces
+    sudo nano /etc/netplan/50-cloud-init.yaml
 
 *File content:*
 
