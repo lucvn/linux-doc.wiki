@@ -38,16 +38,6 @@ Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 
 Follow the wizard
 
-🔢 Install SSH
---------------------
-
-.. code:: bash
-
-    # sudo apt-get install -f
-    # sudo dpkg --configure -a
-    # sudo apt autoremove
-    sudo apt-get update
-
 ********************
 
 📟 Login with PUTTY (with temporary settings)
@@ -58,9 +48,15 @@ Follow the wizard
 Remove apt mirrors
 ====================
 
+*Update the configuration file:*
+
 .. code:: bash
 
     sudo nano /etc/apt/sources.list
+
+.. code:: bash
+
+    sudo apt-get update
 
 Configure network and hostname
 ====================
@@ -1314,3 +1310,10 @@ Enable and start the service
     sudo systemctl enable metricbeat.service
     sudo systemctl restart metricbeat.service
     sudo systemctl status metricbeat.service
+
+.. code:: bash
+
+    # sudo apt-get install -f
+    # sudo dpkg --configure -a
+    # sudo apt autoremove
+
