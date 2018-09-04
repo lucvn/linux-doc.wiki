@@ -21,7 +21,7 @@ Apps  =============== ==========================
 
 Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 
-🔰  Install ubuntu 16 (LTS)
+🔰  Install ubuntu 18 (LTS)
 --------------------
 
 Follow the wizard
