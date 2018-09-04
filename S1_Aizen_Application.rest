@@ -33,7 +33,7 @@ Apps  ============ =============================
 
 Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 
-🔰  Install ubuntu 16 (LTS)
+🔰  Install ubuntu 18 (LTS)
 --------------------
 
 Follow the wizard
@@ -47,35 +47,6 @@ Follow the wizard
     # sudo dpkg --configure -a
     # sudo apt autoremove
     sudo apt-get update
-    sudo apt-get install nano openssh-server
-
-Temporary Configure network and hostname
-====================
-
-Update network configuration to use a static IP address
-
-.. code:: bash
-
-    sudo nano /etc/network/interfaces
-
-*Append to configuration file:*
-
-    ::
-
-        auto enp0s8
-        iface enp0s8 inet dhcp
-
-Restart network
-
-.. code:: bash
-
-    sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a
-
-Get temporary ip address
-
-.. code:: bash
-
-    sudo ifconfig|more
 
 ********************
 
@@ -104,38 +75,14 @@ Update network configuration to use a static IP address
 
     ::
 
-        # This file describes the network interfaces available on your system
-        # and how to activate them. For more information, see interfaces(5).
-
-        source /etc/network/interfaces.d/*
-
-        # The loopback network interface
-        auto lo
-        iface lo inet loopback
-
-        # The primary network interface
-        auto enp0s3
-        iface enp0s3 inet dhcp
-
-        # The secondary network interface
-        auto enp0s8
-        iface enp0s8 inet static
-        address 192.168.56.111
-        netmask 255.255.255.0
-        network 192.168.56.0
-        broadcast 192.168.56.255
-
         network:
             ethernets:
                 enp0s3:
                     addresses: []
                     dhcp4: true
-                    optional: true
                 enp0s8:
-                    addresses: [192.168.56.111/24]
                     dhcp4: no
-                    dhcp6: no
-                    optional: true
+                    addresses: [192.168.56.111/24]
             version: 2
 
 sudo netplan --debug generate
