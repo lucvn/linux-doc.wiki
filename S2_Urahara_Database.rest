@@ -35,35 +35,6 @@ Follow the wizard
     # sudo dpkg --configure -a
     # sudo apt autoremove
     sudo apt-get update
-    sudo apt-get install nano openssh-server
-
-Temporary Configure network and hostname
-====================
-
-Update network configuration to use a static IP address
-
-.. code:: bash
-
-    sudo nano /etc/network/interfaces
-
-*Append to configuration file:*
-
-    ::
-
-        auto enp0s8
-        iface enp0s8 inet dhcp
-
-Restart network
-
-.. code:: bash
-
-    sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a
-
-Get temporary ip address
-
-.. code:: bash
-
-    sudo ifconfig|more
 
 ********************
 
