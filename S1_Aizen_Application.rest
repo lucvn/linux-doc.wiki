@@ -263,7 +263,6 @@ Useful shortcuts
     ::
   
         alias byebye='sudo shutdown -h now'
-        alias network_restart='sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a'
 
 Disable ipv6
 ====================
