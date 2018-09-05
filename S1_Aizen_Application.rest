@@ -130,13 +130,6 @@ Update hostname
 
         aizen
 
-Both should show ``aizen`` now
-
-.. code:: bash
-
-    sudo hostname
-    sudo hostname -f
-
 SSH config
 ====================
 
@@ -230,23 +223,6 @@ SSH config
         # Configure Idle Log Out Timeout Interval
         ClientAliveInterval 36000
         ClientAliveCountMax 0
-
-Override apt-daily timer
-
-.. code:: bash
-
-    sudo systemctl edit apt-daily.timer
-
-*File content:*
-
-    ::
-  
-        # apt-daily timer configuration override
-        [Timer]
-        OnBootSec=15min
-        OnUnitActiveSec=1d
-        AccuracySec=1h
-        RandomizedDelaySec=30min
 
 Update welcome banner
 
