@@ -155,6 +155,7 @@ SSH config
     # ssh-keygen -t rsa -b 4096 -C "lucian.voinea.2005@gmail.com"
     # cat ~/.ssh/id_rsa.pub | ssh -p 22 vexxx@192.168.48.100 'cat >> .ssh/authorized_keys'
     ssh-keygen -t ed25519 -C "lucian.voinea.2005@gmail.com"
+    # remove existing key for 192.168.48.100
     ssh-keygen -R 192.168.48.100
     ssh-copy-id -i ~/.ssh/id_ed25519.pub vexxx@192.168.48.100
 
