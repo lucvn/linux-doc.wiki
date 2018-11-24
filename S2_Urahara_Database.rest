@@ -420,6 +420,33 @@ Ufw rules
     # sudo netstat -taupen
     # sudo ufw status verbose
 
+📦 Setup mariadb repo
+--------------------
+
+Save the repository definition
+
+.. code:: bash
+
+    echo "deb http://mirror.zol.co.zw/mariadb/repo/10.3/ubuntu bionic main" | sudo tee -a /etc/apt/sources.list.d/mariadb.list
+
+Get the id for the missing key
+
+.. code:: bash
+
+    sudo apt-get update
+
+Import the missing key
+
+.. code:: bash
+
+    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys __GPG_KEY_FROM_ABOVE__
+
+Update the source list
+
+.. code:: bash
+
+    sudo apt-get update
+
 🔍 Install MySQL (MariaDB)
 ----------------
 
