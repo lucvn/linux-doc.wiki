@@ -542,7 +542,7 @@ Save the repository definition
 
 .. code:: bash
 
-    echo "deb http://ppa.launchpad.net/ondrej/apache2/ubuntu xenial main" | sudo tee -a /etc/apt/sources.list.d/apache2.list
+    echo "deb http://ppa.launchpad.net/ondrej/apache2/ubuntu bionic main" | sudo tee -a /etc/apt/sources.list.d/apache2.list
 
 Get the id for the missing key
 
@@ -849,7 +849,7 @@ Save the repository definition
 
 .. code:: bash
 
-    echo "deb http://ppa.launchpad.net/ondrej/php/ubuntu xenial main" | sudo tee -a /etc/apt/sources.list.d/php.list
+    echo "deb http://ppa.launchpad.net/ondrej/php/ubuntu bionic main" | sudo tee -a /etc/apt/sources.list.d/php.list
 
 Get the id for the missing key
 
@@ -980,7 +980,7 @@ Save the repository definition
 
 .. code:: bash
 
-    echo "deb https://deb.nodesource.com/node_9.x xenial main" | sudo tee -a /etc/apt/sources.list.d/node.list
+    echo "deb https://deb.nodesource.com/node_9.x bionic main" | sudo tee -a /etc/apt/sources.list.d/node.list
 
 Update the source list
 
