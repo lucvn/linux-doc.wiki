@@ -453,6 +453,11 @@ Update the source list
 .. code:: bash
 
     sudo apt-get install mariadb-server
+
+Secure configuration
+
+.. code:: bash
+
     sudo mysql_secure_installation
 
 .. code:: bash
