@@ -367,7 +367,9 @@ Synchronize the system clock with a NTP
 
 .. code:: bash
 
-    sudo apt-get install ntp ntpdate
+    sudo timedatectl set-timezone Europe/Bucharest
+    sudo timedatectl set-ntp on
+    sudo timedatectl
 
 🔥 Install firewall
 --------------------
