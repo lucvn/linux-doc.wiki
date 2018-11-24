@@ -481,7 +481,7 @@ Update the source list
         bind-address = 0.0.0.0
 
         # Slow query logs
-        #log_slow_queries = /var/log/mysql/dev-slowquery.log
+        slow_query_log_file = /var/log/mysql/dev-slowquery.log
         long_query_time = 1
         log-queries-not-using-indexes
 
