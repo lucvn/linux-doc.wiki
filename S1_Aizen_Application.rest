@@ -441,13 +441,6 @@ Ufw rules
     # sudo netstat -taupen
     # sudo ufw status verbose
 
-🔒 Install ACL
---------------------
-
-.. code:: bash
-
-    sudo apt-get install acl
-
 🐙 Install git
 --------------------
 
