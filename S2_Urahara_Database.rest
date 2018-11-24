@@ -410,7 +410,7 @@ Ufw rules
 .. code:: bash
 
     // Database ports
-    sudo ufw allow from 192.168.56.112 to any 1306/tcp
+    sudo ufw allow from 192.168.56.112 to any port 1306 proto tcp
 
     # From filebeat and metricbeat to logstash
     sudo ufw allow from 192.168.56.112 to 192.168.56.114 port 1044 proto tcp
