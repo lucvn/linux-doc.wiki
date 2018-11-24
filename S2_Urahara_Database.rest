@@ -509,9 +509,9 @@ Enable and start the service
 
     # Make sure systemd picks up the new configuration
     sudo systemctl daemon-reload
-    sudo systemctl enable mysql.service
-    sudo systemctl restart mysql.service
-    sudo systemctl status mysql.service
+    sudo systemctl enable mariadb.service
+    sudo systemctl restart mariadb.service
+    sudo systemctl status mariadb.service
 
 🎃 Generate databases and users
 --------------------
