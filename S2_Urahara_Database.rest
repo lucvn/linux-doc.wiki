@@ -26,16 +26,6 @@ Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 
 Follow the wizard
 
-🔢 Install SSH
---------------------
-
-.. code:: bash
-
-    # sudo apt-get install -f
-    # sudo dpkg --configure -a
-    # sudo apt autoremove
-    sudo apt-get update
-
 ********************
 
 📟 Login with PUTTY (with temporary settings)
@@ -46,9 +36,15 @@ Follow the wizard
 Remove apt mirrors
 ====================
 
+*Update the configuration file:*
+
 .. code:: bash
 
     sudo nano /etc/apt/sources.list
+
+.. code:: bash
+
+    sudo apt-get update
 
 Configure network and hostname
 ====================
@@ -57,32 +53,41 @@ Update network configuration to use a static IP address
 
 .. code:: bash
 
-    sudo nano /etc/network/interfaces
+    sudo nano /etc/cloud/cloud.cfg.d/99-disable-network-config.cfg
 
 *File content:*
 
     ::
 
-        # This file describes the network interfaces available on your system
-        # and how to activate them. For more information, see interfaces(5).
+    network: {config: disabled}
 
-        source /etc/network/interfaces.d/*
+.. code:: bash
 
-        # The loopback network interface
-        auto lo
-        iface lo inet loopback
+    sudo rm -rf /etc/netplan/50-cloud-init.yaml
 
-        # The primary network interface
-        auto enp0s3
-        iface enp0s3 inet dhcp
+.. code:: bash
 
-        # The secondary network interface
-        auto enp0s8
-        iface enp0s8 inet static
-        address 192.168.56.112
-        netmask 255.255.255.0
-        network 192.168.56.0
-        broadcast 192.168.56.255
+    sudo nano /etc/netplan/01-network-card.yaml
+
+*File content:*
+
+    ::
+
+        network:
+            ethernets:
+                enp0s3:
+                    addresses: []
+                    dhcp4: true
+                enp0s8:
+                    dhcp4: no
+                    addresses: [192.168.56.112/24]
+            version: 2
+
+.. code:: bash
+
+    # sudo networkctl status
+    sudo netplan --debug generate
+    # sudo netplan apply
 
 Update hosts
 
@@ -113,13 +118,6 @@ Update hostname
 
         urahara
 
-Both should show ``urahara`` now
-
-.. code:: bash
-
-    sudo hostname
-    sudo hostname -f
-
 SSH config
 ====================
 
@@ -131,6 +129,12 @@ SSH config
     chmod 700 .ssh
     chmod 640 .ssh/authorized_keys
 
+    cd /etc/ssh
+    sudo mkdir backup
+    sudo mv ssh_host_* ./backup/
+    sudo ssh-keygen -f /etc/ssh/ssh_host_rsa_key -N '' -t rsa -b 4096
+    # sudo ssh-keygen -f /etc/ssh/ssh_host_ed25519_key -N '' -t ed25519
+
 
 🏷 Client Side
 ====================
@@ -138,7 +142,11 @@ SSH config
 .. code:: bash
 
     ssh-keygen -t rsa -b 4096 -C "lucian.voinea.2005@gmail.com"
-    cat ~/.ssh/id_rsa.pub | ssh -p 22 vexxx@192.168.48.100 'cat >> .ssh/authorized_keys'
+    # ssh-keygen -t ed25519 -C "lucian.voinea.2005@gmail.com"
+    # remove existing key for 192.168.48.100
+    ssh-keygen -R 192.168.48.100
+    ssh-copy-id -i ~/.ssh/id_rsa.pub vexxx@192.168.48.100
+    # ssh-copy-id -i ~/.ssh/id_ed25519.pub vexxx@192.168.48.100
 
 💻 Server Side
 ====================
@@ -157,7 +165,7 @@ SSH config
 
         # HostKeys for protocol version 2
         HostKey /etc/ssh/ssh_host_rsa_key
-        HostKey /etc/ssh/ssh_host_ed25519_key
+        # HostKey /etc/ssh/ssh_host_ed25519_key
 
         #Privilege Separation is turned on for security
         UsePrivilegeSeparation yes
@@ -214,23 +222,6 @@ SSH config
         ClientAliveInterval 36000
         ClientAliveCountMax 0
 
-Override apt-daily timer
-
-.. code:: bash
-
-    sudo systemctl edit apt-daily.timer
-
-*File content:*
-
-    ::
-  
-        # apt-daily timer configuration override
-        [Timer]
-        OnBootSec=15min
-        OnUnitActiveSec=1d
-        AccuracySec=1h
-        RandomizedDelaySec=30min
-
 Update welcome banner
 
 .. code:: bash
@@ -270,7 +261,6 @@ Useful shortcuts
     ::
   
         alias byebye='sudo shutdown -h now'
-        alias network_restart='sudo ifdown --exclude=lo -a && sudo ifup --exclude=lo -a'
 
 Disable ipv6
 ====================
@@ -341,7 +331,6 @@ Install the latest updates
 
 .. code:: bash
 
-    sudo apt-get install apt-transport-https
     sudo apt-get upgrade
     sudo apt-get dist-upgrade
     sudo apt autoremove
@@ -366,7 +355,9 @@ Synchronize the system clock with a NTP
 
 .. code:: bash
 
-    sudo apt-get install ntp ntpdate
+    sudo timedatectl set-timezone Europe/Bucharest
+    sudo timedatectl set-ntp on
+    sudo timedatectl
 
 🔥 Install firewall
 --------------------
@@ -419,7 +410,7 @@ Ufw rules
 .. code:: bash
 
     // Database ports
-    sudo ufw allow 1306/tcp
+    sudo ufw allow from 192.168.56.112 to any 1306/tcp
 
     # From filebeat and metricbeat to logstash
     sudo ufw allow from 192.168.56.112 to 192.168.56.114 port 1044 proto tcp
