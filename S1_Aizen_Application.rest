@@ -950,17 +950,6 @@ Restart the service
 
     sudo systemctl restart apache2.service
 
-🦄 Install PHPUnit
---------------------
-
-.. code:: bash
-
-    cd /tmp
-    sudo wget https://phar.phpunit.de/phpunit-6.4.4.phar
-    sudo chmod +x phpunit-6.4.4.phar
-    sudo mv phpunit-6.4.4.phar /usr/local/bin/phpunit
-    sudo phpunit --version
-
 🎩 Install composer
 --------------------
 
@@ -1011,6 +1000,17 @@ Install the latest Gulp CLI tools globally
 .. code:: bash
 
     sudo npm install -g gulp-cli
+
+🦄 Install PHPUnit
+--------------------
+
+.. code:: bash
+
+    cd /tmp
+    sudo wget https://phar.phpunit.de/phpunit-6.4.4.phar
+    sudo chmod +x phpunit-6.4.4.phar
+    sudo mv phpunit-6.4.4.phar /usr/local/bin/phpunit
+    sudo phpunit --version
 
 🏷 Client Side
 ====================
