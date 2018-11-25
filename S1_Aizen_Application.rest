@@ -874,7 +874,7 @@ Update the source list
 
 .. code:: bash
 
-    sudo apt-get install libapache2-mod-php7.2 php7.2 php7.2-mysql php7.2-imap php7.2-intl php7.2-curl php7.2-xml php-apcu
+    sudo apt-get install libapache2-mod-php7.3 php7.3 php7.3-mysql php7.3-imap php7.3-intl php7.3-curl php7.3-xml php-apcu
 
     # List modules
     # sudo php -m
@@ -883,7 +883,7 @@ Enable modules
 
 .. code:: bash
 
-    sudo nano /etc/php/7.2/mods-available/dev.ini
+    sudo nano /etc/php/7.3/mods-available/dev.ini
 
 *File content:*
 
@@ -913,7 +913,7 @@ Enable configuration
 
 .. code:: bash
 
-    sudo nano /etc/php/7.2/mods-available/apcu.ini
+    sudo nano /etc/php/7./mods-available/apcu.ini
 
 *Append to configuration file:*
 
@@ -926,7 +926,7 @@ Enable configuration
 
 .. code:: bash
 
-    sudo nano /etc/php/7.2/mods-available/opcache.ini
+    sudo nano /etc/php/7.3/mods-available/opcache.ini
     
 Count php scripts
 
