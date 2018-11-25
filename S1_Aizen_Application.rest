@@ -53,6 +53,7 @@ Remove apt mirrors
 .. code:: bash
 
     sudo nano /etc/apt/sources.list
+    # restricted + universe (no src)
 
 .. code:: bash
 
