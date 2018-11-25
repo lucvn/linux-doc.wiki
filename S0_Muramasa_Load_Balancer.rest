@@ -43,6 +43,7 @@ Remove apt mirrors
 .. code:: bash
 
     sudo nano /etc/apt/sources.list
+    # restricted (no src)
 
 .. code:: bash
 
