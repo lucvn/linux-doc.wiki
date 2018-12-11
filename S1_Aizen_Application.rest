@@ -1095,7 +1095,7 @@ Update ssh config
 
 .. code:: bash
 
-    git remote add dev git@192.168.56.111:/var/git/vhosts/dev
+    git remote add dev ssh://git@192.168.56.111:1022/var/git/vhosts/dev
     git remote rm origin
 
 .. code:: bash
