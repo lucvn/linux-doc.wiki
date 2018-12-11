@@ -1080,7 +1080,7 @@ Update ssh config
 
 .. code:: bash
 
-    git clone git@192.168.56.111:/var/git/vhosts/dev /c/www/tmp
+    git clone ssh://git@192.168.56.111:1022/var/git/vhosts/dev /c/www/tmp
 
 .. code:: bash
 
