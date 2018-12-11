@@ -487,6 +487,16 @@ Use a restricted shell for git
 
         git:x:1001:1001:,,,:/home/git:/usr/bin/git-shell
 
+.. code:: bash
+
+    sudo nano /etc/shells
+
+*Append to configuration file:*
+
+    ::
+
+        /usr/bin/git-shell
+
 Create git project folder
 
 .. code:: bash
