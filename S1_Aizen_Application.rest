@@ -1009,7 +1009,7 @@ Install the latest Gulp CLI tools globally
 
 .. code:: bash
 
-    sudo npm install -g gulp-cli
+    sudo yarn global add gulp-cli
 
 🦄 Install PHPUnit
 --------------------
