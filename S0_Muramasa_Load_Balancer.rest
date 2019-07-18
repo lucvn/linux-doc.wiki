@@ -239,6 +239,18 @@ Update welcome banner
 
         Unauthorized or improper use of this system may result in disciplinary action, as well as civil and criminal penalties.
 
+Remove ads
+
+.. code:: bash
+
+    sudo nano /etc/default/motd-news
+
+*Update the configuration file:*
+
+    ::
+
+        ENABLED=0
+
 Shutdown to change network (Host-Only without DHCP)
 
 .. code:: bash
