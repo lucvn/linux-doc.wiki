@@ -253,7 +253,7 @@ Remove ads
 
 .. code:: bash
 
-    sudo nano /etc/issue.net
+    sudo nano /etc/default/motd-news
 
 *Update the configuration file:*
 
