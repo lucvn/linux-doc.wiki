@@ -332,6 +332,7 @@ Disable ipv6
 .. code:: bash
 
     sudo sysctl -p
+    cat /proc/sys/net/ipv6/conf/all/disable_ipv6
 
 Install updates and reboot
 ====================
