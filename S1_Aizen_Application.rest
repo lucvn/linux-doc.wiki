@@ -993,7 +993,7 @@ Save the repository definition
 
 .. code:: bash
 
-    echo "deb https://deb.nodesource.com/node_10.x bionic main" | sudo tee -a /etc/apt/sources.list.d/node.list
+    echo "deb https://deb.nodesource.com/node_12.x bionic main" | sudo tee -a /etc/apt/sources.list.d/node.list
 
 Update the source list
 
