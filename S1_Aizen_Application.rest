@@ -1053,11 +1053,12 @@ Copy C:\Program Files\php\php.ini-development to C:\Program Files\php\php.ini
     ::
 
         extension_dir = "ext"
-        extension = pdo_sqlite
-        extension = pdo_mysql
         extension = curl
-        extension = openssl
         extension = gd2
+        extension = mbstring
+        extension = openssl
+        extension = pdo_mysql
+        extension = pdo_sqlite
         date.timezone = Europe/Bucharest
 
 Install VC14
