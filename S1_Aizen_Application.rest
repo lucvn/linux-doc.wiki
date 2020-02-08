@@ -56,7 +56,7 @@ Follow the wizard
 
 ********************
 
-📟 Login with PUTTY (with temporary settings)
+📟 Login with PUTTY (with temporary settings #2)
 ====================
 
     ::
