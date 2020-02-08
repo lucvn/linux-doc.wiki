@@ -61,7 +61,8 @@ Follow the wizard
 
     ::
 
-        192.168.48.111@vexxx
+        ifconfig -a
+        192.168.48.???@vexxx
 
 ********************
 
