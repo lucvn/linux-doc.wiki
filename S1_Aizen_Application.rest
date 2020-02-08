@@ -41,13 +41,13 @@ Add two network cards (1 NAT + 1 Host-Only -> DHCP)
         DHCP: no
 
         HO temporary #2:
-        IP:   192.168.48.110
+        IP:   192.168.48.100
         MASK: 255.255.255.0
         DHCP: 
         ADDRESS: 192.168.48.1
         MASK: 255.255.255.0
-        LOWER: 192.168.48.111
-        UPPER: 192.168.48.111
+        LOWER: 192.168.48.110
+        UPPER: 192.168.48.254
 
 🔰  Install ubuntu 18 (LTS)
 --------------------
