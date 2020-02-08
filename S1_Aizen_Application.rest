@@ -33,6 +33,22 @@ Apps  ============ =============================
 
 Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 
+    ::
+
+        HO final: 
+        IP:   192.168.56.1
+        MASK: 255.255.255.0
+        DHCP: no
+
+        HO temporary #2:
+        IP:   192.168.48.110
+        MASK: 255.255.255.0
+        DHCP: 
+        ADDRESS: 192.168.48.1
+        MASK: 255.255.255.0
+        LOWER: 192.168.48.111
+        UPPER: 192.168.48.111
+
 🔰  Install ubuntu 18 (LTS)
 --------------------
 
