@@ -59,7 +59,9 @@ Follow the wizard
 📟 Login with PUTTY (with temporary settings)
 ====================
 
-    192.168.48.111@vexxx
+    ::
+
+        192.168.48.111@vexxx
 
 ********************
 
