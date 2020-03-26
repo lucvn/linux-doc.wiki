@@ -74,14 +74,16 @@ Remove apt mirrors
 .. code:: bash
 
     sudo nano /etc/apt/sources.list
-    # restricted + universe (no src)
+    # universe is needed for libc-client2007e
+
+*File content:*
 
     ::
 
-        deb http://ro.archive.ubuntu.com/ubuntu bionic main restricted universe
-        deb http://ro.archive.ubuntu.com/ubuntu bionic-updates main restricted universe
-        deb http://ro.archive.ubuntu.com/ubuntu bionic-backports main restricted universe
-        deb http://ro.archive.ubuntu.com/ubuntu bionic-security main restricted universe
+    deb http://ro.archive.ubuntu.com/ubuntu bionic main restricted universe
+    deb http://ro.archive.ubuntu.com/ubuntu bionic-updates main restricted universe
+    deb http://ro.archive.ubuntu.com/ubuntu bionic-backports main restricted universe
+    deb http://ro.archive.ubuntu.com/ubuntu bionic-security main restricted universe
 
 .. code:: bash
 
