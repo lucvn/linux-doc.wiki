@@ -928,7 +928,7 @@ Update the source list
 
 .. code:: bash
 
-    sudo apt-get install libapache2-mod-php7.3 php7.3 php7.3-mysql php7.3-imap php7.3-intl php7.3-curl php7.3-xml php-apcu
+    sudo apt-get install libapache2-mod-php7.4 php7.4 php7.4-mysql php7.4-imap php7.4-intl php7.4-curl php7.4-xml php-apcu
 
     # List modules
     # sudo php -m
