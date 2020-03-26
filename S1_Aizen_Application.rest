@@ -1152,7 +1152,7 @@ Update ssh config
 .. code:: bash
 
     # add, commit, push (create branch develop)
-     php -d memory_limit=-1 /c/ProgramData/ComposerSetup/bin/composer.phar update --prefer-source
+    composer update --prefer-source
 
 
 🎃 Useful commands
