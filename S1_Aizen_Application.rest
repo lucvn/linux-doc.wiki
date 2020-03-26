@@ -944,7 +944,7 @@ Enable modules
 
 .. code:: bash
 
-    sudo nano /etc/php/7.3/mods-available/dev.ini
+    sudo nano /etc/php/7.4/mods-available/dev.ini
 
 *File content:*
 
@@ -974,7 +974,7 @@ Enable configuration
 
 .. code:: bash
 
-    sudo nano /etc/php/7.3/mods-available/apcu.ini
+    sudo nano /etc/php/7.4/mods-available/apcu.ini
 
 *Append to configuration file:*
 
@@ -987,7 +987,7 @@ Enable configuration
 
 .. code:: bash
 
-    sudo nano /etc/php/7.3/mods-available/opcache.ini
+    sudo nano /etc/php/7.4/mods-available/opcache.ini
     
 Count php scripts
 
