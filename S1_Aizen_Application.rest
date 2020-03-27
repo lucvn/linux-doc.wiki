@@ -182,8 +182,8 @@ SSH config
     cd /etc/ssh
     sudo mkdir backup
     sudo mv ssh_host_* ./backup/
-    sudo ssh-keygen -f /etc/ssh/ssh_host_rsa_key -N '' -t rsa -b 4096
-    # sudo ssh-keygen -f /etc/ssh/ssh_host_ed25519_key -N '' -t ed25519
+    # sudo ssh-keygen -f /etc/ssh/ssh_host_rsa_key -N '' -t rsa -b 4096
+    sudo ssh-keygen -f /etc/ssh/ssh_host_ed25519_key -N '' -t ed25519
 
 
 🏷 Client Side
@@ -191,12 +191,12 @@ SSH config
 
 .. code:: bash
 
-    ssh-keygen -t rsa -b 4096 -C "lucian.voinea.2005@gmail.com"
-    # ssh-keygen -t ed25519 -C "lucian.voinea.2005@gmail.com"
+    # ssh-keygen -t rsa -b 4096 -C "lucian.voinea.2005@gmail.com"
+    ssh-keygen -t ed25519 -C "lucian.voinea.2005@gmail.com"
     # remove existing key for 192.168.48.100
     ssh-keygen -R 192.168.48.100
-    ssh-copy-id -i ~/.ssh/id_rsa.pub vexxx@192.168.48.100
-    # ssh-copy-id -i ~/.ssh/id_ed25519.pub vexxx@192.168.48.100
+    # ssh-copy-id -i ~/.ssh/id_rsa.pub vexxx@192.168.48.100
+    ssh-copy-id -i ~/.ssh/id_ed25519.pub vexxx@192.168.48.100
 
 💻 Server Side
 ====================
@@ -214,8 +214,8 @@ SSH config
         Protocol 2
 
         # HostKeys for protocol version 2
-        HostKey /etc/ssh/ssh_host_rsa_key
-        # HostKey /etc/ssh/ssh_host_ed25519_key
+        # HostKey /etc/ssh/ssh_host_rsa_key
+        HostKey /etc/ssh/ssh_host_ed25519_key
 
         #Privilege Separation is turned on for security
         UsePrivilegeSeparation yes
