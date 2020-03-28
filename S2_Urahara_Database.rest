@@ -21,6 +21,22 @@ Apps  =============== ==========================
 
 Add two network cards (1 NAT + 1 Host-Only -> DHCP)
 
+    ::
+
+        HO final: 
+        IP:   192.168.56.1
+        MASK: 255.255.255.0
+        DHCP: no
+
+        HO temporary #2:
+        IP:   192.168.48.100
+        MASK: 255.255.255.0
+        DHCP: 
+        ADDRESS: 192.168.48.1
+        MASK: 255.255.255.0
+        LOWER: 192.168.48.110
+        UPPER: 192.168.48.254
+
 🔰  Install ubuntu 18 (LTS)
 --------------------
 
@@ -28,8 +44,13 @@ Follow the wizard
 
 ********************
 
-📟 Login with PUTTY (with temporary settings)
+📟 Login with PUTTY (with temporary settings #2)
 ====================
+
+    ::
+
+        ifconfig -a
+        192.168.48.???@vexxx
 
 ********************
 
@@ -41,7 +62,18 @@ Remove apt mirrors
 .. code:: bash
 
     sudo nano /etc/apt/sources.list
-    # restricted (no src)
+
+*File content:*
+
+    ::
+
+    deb http://ro.archive.ubuntu.com/ubuntu bionic main restricted
+
+    deb http://ro.archive.ubuntu.com/ubuntu bionic-updates main restricted
+
+    deb http://ro.archive.ubuntu.com/ubuntu bionic-backports main restricted
+
+    deb http://ro.archive.ubuntu.com/ubuntu bionic-security main restricted
 
 .. code:: bash
 
