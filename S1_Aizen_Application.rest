@@ -74,7 +74,7 @@ Remove apt mirrors
 .. code:: bash
 
     sudo nano /etc/apt/sources.list
-    # universe is needed for libc-client2007e
+    # universe is needed for libc-client2007e (PHP)
 
 *File content:*
 
