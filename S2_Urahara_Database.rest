@@ -477,7 +477,7 @@ Save the repository definition
 
 .. code:: bash
 
-    echo "deb http://mirror.zol.co.zw/mariadb/repo/10.3/ubuntu bionic main" | sudo tee -a /etc/apt/sources.list.d/mariadb.list
+    echo "deb http://mirror.zol.co.zw/mariadb/repo/10.4/ubuntu bionic main" | sudo tee -a /etc/apt/sources.list.d/mariadb.list
 
 Get the id for the missing key
 
