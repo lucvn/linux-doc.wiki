@@ -537,11 +537,11 @@ Configure nginx
 
 .. code:: bash
 
-    sudo rm /etc/nginx/sites-enabled/default
+    sudo rm /etc/nginx/conf.d/default.conf
 
 .. code:: bash
 
-    sudo nano /etc/nginx/sites-available/dev
+    sudo nano /etc/nginx/conf.d/dev.conf
 
 *File content:*
 
@@ -594,7 +594,7 @@ Configure nginx
 
 .. code:: bash
 
-    sudo nano /etc/nginx/sites-available/dev-develop
+    sudo nano /etc/nginx/conf.d/dev-develop.conf
 
 *File content:*
 
@@ -644,11 +644,6 @@ Configure nginx
                 proxy_set_header         X-Forwarded-Port  1443;
             }
         }
-
-.. code:: bash
-
-    sudo ln -s /etc/nginx/sites-available/dev /etc/nginx/sites-enabled/dev
-    sudo ln -s /etc/nginx/sites-available/dev-develop /etc/nginx/sites-enabled/dev-develop
 
 Test configuration
 
