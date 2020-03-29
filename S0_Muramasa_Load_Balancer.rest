@@ -490,6 +490,33 @@ Ufw rules
     # sudo netstat -taupen
     # sudo ufw status verbose
 
+📦 Setup mariadb repo
+--------------------
+
+Save the repository definition
+
+.. code:: bash
+
+    echo "deb https://nginx.org/packages/ubuntu/ bionic nginx" | sudo tee -a /etc/apt/sources.list.d/nginx.list
+
+Get the id for the missing key
+
+.. code:: bash
+
+    sudo apt-get update
+
+Import the missing key
+
+.. code:: bash
+
+    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys __GPG_KEY_FROM_ABOVE__
+
+Update the source list
+
+.. code:: bash
+
+    sudo apt-get update
+
 ⚙️  Install Nginx
 --------------------
 
