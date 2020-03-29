@@ -659,36 +659,6 @@ Enable and start the service
     sudo systemctl restart nginx.service
     sudo systemctl status nginx.service
 
-Managing Log Rotation Using Logrotate
-====================
-
-.. code:: bash
-
-    sudo nano /etc/logrotate.d/nginx
-
-*File content:*
-
-    ::
-
-        /var/log/nginx/*.log {
-                daily
-                missingok
-                rotate 7
-                compress
-                delaycompress
-                notifempty
-                create 0640 www-data adm
-                sharedscripts
-                prerotate
-                        if [ -d /etc/logrotate.d/httpd-prerotate ]; then \
-                                run-parts /etc/logrotate.d/httpd-prerotate; \
-                        fi \
-                endscript
-                postrotate
-                        invoke-rc.d nginx rotate >/dev/null 2>&1
-                endscript
-        }
-
 📦 Setup varnish repo
 --------------------
 
