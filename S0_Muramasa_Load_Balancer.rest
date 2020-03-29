@@ -186,8 +186,8 @@ SSH config
     ssh-keygen -t ed25519 -C "lucian.voinea.2005@gmail.com"
     # remove existing key for 192.168.48.100
     ssh-keygen -R 192.168.48.100
-    # ssh-copy-id -i ~/.ssh/id_rsa.pub vexxx@192.168.48.100
-    ssh-copy-id -i ~/.ssh/id_ed25519.pub vexxx@192.168.48.100
+    # ssh-copy-id -i ~/.ssh/id_rsa.pub vexxx@192.168.48.???
+    ssh-copy-id -i ~/.ssh/id_ed25519.pub vexxx@192.168.48.???
 
 💻 Server Side
 ====================
