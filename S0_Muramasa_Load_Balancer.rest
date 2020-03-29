@@ -667,25 +667,13 @@ Download and install the Public Signing Key
 
 .. code:: bash
 
-    wget -qO - https://repo.varnish-cache.org/GPG-key.txt | sudo apt-key add -
-
-Install dependencies manually
-
-.. code:: bash
-
-    sudo apt-get install libedit2 libjemalloc1 build-essential
+    wget -qO - https://packagecloud.io/varnishcache/varnish60lts/gpgkey | sudo apt-key add -
 
 Save the repository definition
 
 .. code:: bash
 
-    #echo "deb https://repo.varnish-cache.org/pkg/5.0.0/varnish_5.0.0-1_amd64.deb" | sudo tee -a /etc/apt/sources.list.d/varnish.list
-
-.. code:: bash
-
-    sudo curl -o /tmp/varnish_5.0.0-1_amd64.deb https://repo.varnish-cache.org/pkg/5.0.0/varnish_5.0.0-1_amd64.deb
-    sudo dpkg -i /tmp/varnish_5.0.0-1_amd64.deb
-    sudo rm /tmp/varnish_5.0.0-1_amd64.deb
+    echo "deb https://packagecloud.io/varnishcache/varnish60lts/ubuntu/ bionic main" | sudo tee -a /etc/apt/sources.list.d/varnish.list
 
 Update the source list
 
