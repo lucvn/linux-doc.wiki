@@ -558,7 +558,6 @@ Configure nginx
             error_log  /var/log/nginx/dev-error.log;
             access_log /var/log/nginx/dev-access.log combined;
 
-            ssl                 on;
             ssl_certificate     /etc/nginx/cert/nginx.crt;
             ssl_certificate_key /etc/nginx/cert/nginx.key;
             ssl_dhparam         /etc/nginx/cert/dhparam_4096.pem;
@@ -611,7 +610,6 @@ Configure nginx
             error_log  /var/log/nginx/dev-develop-error.log;
             access_log /var/log/nginx/dev-develop-access.log combined;
 
-            ssl                 on;
             ssl_certificate     /etc/nginx/cert/nginx.crt;
             ssl_certificate_key /etc/nginx/cert/nginx.key;
             ssl_dhparam         /etc/nginx/cert/dhparam_4096.pem;
