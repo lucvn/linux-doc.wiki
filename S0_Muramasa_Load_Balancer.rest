@@ -490,7 +490,7 @@ Ufw rules
     # sudo netstat -taupen
     # sudo ufw status verbose
 
-📦 Setup mariadb repo
+📦 Setup nginx repo
 --------------------
 
 Save the repository definition
