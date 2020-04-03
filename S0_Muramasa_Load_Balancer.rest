@@ -699,6 +699,8 @@ Define backends
 
     ::
 
+        vcl 6.0;
+
         backend dev {
             .host = "192.168.56.111";
             .port = "1080";
@@ -711,6 +713,8 @@ Define backends
 *File content:*
 
     ::
+
+        vcl 6.0;
 
         backend dev_develop {
             .host = "192.168.56.111";
@@ -725,7 +729,7 @@ Define backends
 
     ::
 
-        vcl 4.0;
+        vcl 6.0;
 
         include "dev.vcl";
         include "dev-develop.vcl";
