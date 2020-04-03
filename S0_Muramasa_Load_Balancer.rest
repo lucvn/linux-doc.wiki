@@ -752,11 +752,14 @@ Define backends
 .. code:: bash
 
     sudo nano /lib/systemd/system/varnish.service
+    sudo nano /etc/systemd/system/varnish.service.d/dev.conf
 
 *Update existing settings:*
 
     ::
 
+        [Service]
+        ExecStart=
         ExecStart=/usr/sbin/varnishd -a 192.168.56.110:1080 -a 192.168.56.110:1081 -T localhost:6082 -f /etc/varnish/main.vcl -S /etc/varnish/secret -s malloc,256M
 
 Enable and start the service
