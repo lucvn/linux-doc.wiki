@@ -688,6 +688,13 @@ Update the source list
 
     sudo apt-get install varnish
 
+Generate secret
+====================
+
+.. code:: bash
+
+    sudo dd if=/dev/random of=/etc/varnish/secret count=1
+
 Define backends
 ====================
 
