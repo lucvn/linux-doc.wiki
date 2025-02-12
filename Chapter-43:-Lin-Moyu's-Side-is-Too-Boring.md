@@ -32,7 +32,6 @@ Agility      : 150
 Spirit       : 200
 Constitution : 320
 Skills       : None
-
 ```
 
 The attributes matched the standard for a level 19 monster. Not very strong, and no skills. Such wild monsters were no match for them.
