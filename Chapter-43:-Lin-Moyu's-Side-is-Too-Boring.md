@@ -25,12 +25,14 @@ The knight's signature skill. The mermaid monster seemed greatly insulted. It su
 
 ```code
 [Mermaid Tribe Soldier]
-[Level: 19]
-[Strength: 300]
-[Agility: 150]
-[Spirit: 200]
-[Constitution: 320]
-[Skills: None]
+
+Level        : 19
+Strength     : 300
+Agility      : 150
+Spirit       : 200
+Constitution : 320
+Skills       : None
+
 ```
 
 The attributes matched the standard for a level 19 monster. Not very strong, and no skills. Such wild monsters were no match for them.
