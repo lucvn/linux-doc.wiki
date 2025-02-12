@@ -2,34 +2,45 @@ Since you requested some formatting changes, here's your text with the adjustmen
 
 ## Chapter 69: Completing the Trial, Never Teaming Up Again
 
-**Killed Mermaid Queen**
+**[Killed Mermaid Queen]**
 
 ```
 Experience:             +80000
 ```
 
-**Obtained Silver-grade weapon: Mermaid Queen's Longsword**
+**[Obtained Silver-grade weapon: Mermaid Queen's Longsword]**
 
 ```
 Strength:               +50
 Constitution:           +50
 Warrior skill power:    +10%
-Usable after level 20
 ```
+*Usable after level 20*
 
-**Obtained Silver-grade weapon: Mermaid Queen's Staff**
+**[Obtained Silver-grade weapon: Mermaid Queen's Staff]**
 
 ```
 Spirit:                 +50
 Constitution:           +50
 Mage skill power:       +10%
-Usable after level 20
 ```
+*Usable after level 20*
 
-**Obtained Mermaid's Tear**
+**[Obtained Mermaid's Tear]**
 
 ```
 Quantity:               x1
+```
+
+**[Mermaid Queen (Boss-level Monster)]**
+
+```
+Level:                  24
+Strength:               5000
+Agility:                6000
+Spirit:                 5000
+Constitution:           6000
+Skills:                 Terrifying Scream, Tidal Wave, Queen's Lament
 ```
 
 
