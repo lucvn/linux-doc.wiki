@@ -1,6 +1,3 @@
-Here is the chapter with the stats formatted as code blocks and the names in bold:
-
-```markdown
 # Chapter 43: Lin Moyu's Side is Too Boring
 
 **Wang Zihao** chose Hell difficulty without hesitation. In his view, killing one monster on Hell difficulty was equivalent to killing 5 on Normal. Moreover, he had extreme confidence in his combat power.
@@ -110,6 +107,3 @@ Strong skills and powerful summons. This career was going to be incredible.
 **Lin Moyu**'s side was too boring. Two skeleton warriors guarded the orb, killing monsters as they appeared, not lasting 0.5 seconds. The examiners didn't want to watch anymore and turned to observe other candidates.
 
 **Xia Xue** gripped her staff, casting spells. She chose Normal difficulty, so the monsters weren't strong. Basically two skills could kill one. She constantly adjusted her skill intensity, trying to minimize spirit power consumption. Though somewhat monotonous, it was much more interesting than **Lin Moyu**'s side.
-```
-
-Let me know if there's anything else you need!
