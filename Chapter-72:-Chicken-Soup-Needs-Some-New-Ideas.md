@@ -1,5 +1,3 @@
-
-
 ### Chapter 72: Chicken Soup Needs Some New Ideas
 
 ---
