@@ -1,136 +1,169 @@
-## Chapter 68: Steamrolling Through, Cover Your Ears
+Since you requested some formatting changes, here's your text with the adjustments made as per your instructions:
 
-The 20 skeleton warriors steamrolled ahead. They didn't care what kind of enhanced elite monster it was, they just charged in and slaughtered everything. Basically no monster could last more than 5 seconds.
+## Chapter 69: Completing the Trial, Never Teaming Up Again
 
-> "There aren't many monsters in this dungeon."
-
-The monsters were scattered and few, so experience gain was slow. It would be better to gather a batch of monsters and use Corpse Explosion for a satisfying blast.
-
-He didn't summon more skeleton warriors, as it wouldn't increase efficiency.
-
-**Jiang Taotao** never imagined clearing a dungeon could be so easy. Usually she was the most exhausted when doing dungeons. As a knight, she had to be at the front, watching every monster attack. She had to firmly hold aggro while protecting teammates. Now she just followed behind, not needing to do anything.
-
-> "Necromancer, this career is pretty amazing," she thought to herself.
-
-**Duan Gao** and **Miao Yu** had similar thoughts. After entering the dungeon, there was a winding passage, like being in a cave. The humidity was even heavier than outside, with a rotten smell added to the fishy odor. **Ning Yiyi** had been covering her nose since entering the dungeon.
-
-After walking for a while, they finally reached the end of the passage. A huge cavern appeared ahead. Jumping down from the passage end was a 50-meter drop. A giant python was coiled in the center of the cavern. The python was at least 30 meters tall, with a diameter over 1 meter. Black scales like armor covered its body, reflecting a metallic sheen.
-
-**Lin Moyu**'s group had attracted the python's attention, its huge eyes looking at them. If they dared jump down, they would surely face the python's powerful attack. Detection flew out.
-
-```
-[Mermaid Queen's Pet Snake (Elite Boss)]
-[Level: 23]
-[Strength: 3600]
-[Agility: 5500]
-[Spirit: 3000]
-[Constitution: 5000]
-[Skills: Lash, Death Coil, Venom]
-```
-
-Such a huge python being called the Mermaid Queen's pet snake was rather amusing. This was the highest attribute monster Lin Moyu had seen. Much higher than the Goblin King. Very close to the skeleton warriors, even surpassing them in agility.
-
-**Jiang Taotao** didn't hesitate, "I'll tank it."
-
-**Lin Moyu** shook his head, "No need."
-
-None of them moved, but the skeleton warriors had already charged down. Lin Moyu still didn't summon more skeleton warriors. In his view, 20 were more than enough. The skeleton warriors leapt up, pouncing on the giant python. The python rose up, smashing several skeleton warriors away with loud bangs.
-
-**Skill: Lash!**
-
-The python's tail whipped out, sweeping away several more skeleton warriors. Half of the 20 skeleton warriors were knocked away in the first clash. The python's reaction was unexpectedly agile. The remaining skeleton warriors couldn't land on its body. The python swam swiftly through the cavern, its huge tail constantly whipping away skeleton warriors.
-
-The skeleton warriors' attacks could only land occasionally, not even able to use skills. The skeleton warriors seemed at a disadvantage, but they weren't taking much damage. After all, with 5400 constitution, their defense was not low.
-
-**Jiang Taotao** looked anxious, "It's too agile, what do we do?"
-
-**Lin Moyu** said softly, "It's fine."
-
-His palm glowed faintly as he gently pointed at the giant python.
-
-**Skill: Slow Curse.**
-
-A red light suddenly filled the cavern, everyone hearing a faint hum. As if something terrible had descended. A red shackle symbol appeared above the python's head. In an instant, the python's speed slowed. Slowed by a full 100%.
-
-Now the skeleton warriors easily caught the python. Their blades fell frantically, hacking at the python's scales. Then skills erupted, dealing even more damage. Blood sprayed, scales shattered. The python screamed continuously.
-
-> "Is this a curse?" Jiang Taotao recognized the red symbol above the python's head.
-
-**Lin Moyu** nodded, "Yes."
-
-Necromancers weren't just summoners, but also mages. Having lost its speed advantage, the python could only engage in melee with the skeleton warriors.
-
-**Skill: Death Coil.**
-
-The skill activated, the python's body coiling around several skeleton warriors. The skeleton warriors were violently squeezed, making cracking sounds. It was chilling to hear. But the skeleton warriors were too sturdy. Though the sound was scary, they weren't really hurt. And the coiled skeleton warriors' blades never stopped. They still hacked at the python's body. The python couldn't take it and released the skeleton warriors, spitting venom.
-
-The cavern instantly became unbearably foul, nauseating. The skeleton warriors were splashed with venom. Lin Moyu sensed they took some damage, but still not too serious. With balanced attributes, no pain, no fear, the skeleton warriors were nearly perfect. The python tried everything but still couldn't do much to the skeleton warriors. And under the curse, it had lost its greatest advantage - speed.
-
-After two minutes of struggle, the python collapsed with a boom. Its eyes filled with unwillingness.
+The gates of the Mermaid Queen's palace opened.
+A strange aura swept out.
+Azure light enveloped the space.
+Along with the light appeared the **Mermaid Queen**.
+Noble, elegant, beautiful.
+Though not human, it didn't prevent appreciation of her beauty.
+"So beautiful," **Ning Yiyi's** eyes misted over, her pupils losing focus.
+She unconsciously walked towards the Mermaid Queen.
+**Lin Moyu** pulled her back.
+Not just Ning Yiyi, but **Jiang Taotao** was also affected.
+Lin Moyu, **Miao Yu**, and **Duan Gao** remained normal.
+Miao Yu exclaimed, "It's a charm spell!"
+She quickly cast a skill, beams of light falling on everyone.
+> Skill: Clarity.
+Ning Yiyi snapped awake, "What happened to me?"
+Jiang Taotao also shuddered, her pupils regaining focus, "What happened?"
+Miao Yu looked at the Mermaid Queen, "She has an innate charm ability. You and Yiyi were affected. I used Clarity to dispel it."
+Lin Moyu, Duan Gao, and Miao Yu had higher spirit power, so the Mermaid Queen's innate charm didn't affect them.
+Ning Yiyi felt scared, "That was terrifying."
+Jiang Taotao took a deep breath, "Well, she's a boss. It's normal to have some special abilities."
+She had experienced many dungeons. Though not high level, some bosses did have special skills.
+Catching people off guard.
+She had almost fallen for it this time too.
+The Mermaid Queen looked at the dead elite mermaid soldiers, then at the skeleton warriors.
+Suddenly she let out a scream.
+Though beautiful, the Mermaid Queen's scream was unbearably shrill.
+Everyone painfully covered their ears.
+The Mermaid Queen's scream raised waves, whipping up fierce winds.
+The many corpses on the ground were instantly scattered in all directions.
+Lin Moyu's eyes tightened slightly. He had originally planned to use Corpse Explosion when the Mermaid Queen approached.
+He hadn't expected her to scatter the corpses first.
+The skeleton warriors charged forward against the fierce wind.
+Facing the at least 5-meter tall Mermaid Queen, the skeleton warriors seemed tiny.
+The skeleton warriors looked fragile, but the Mermaid Queen's fierce winds couldn't blow them away.
+As the skeleton warriors advanced, Detection followed.
 
 ```
-[Killed Level 23 Mermaid Queen's Pet Snake, Experience +50000]
-[Obtained Silver-grade armor, Snake Skin Armor]
-[Obtained Mid-level Monster Crystal Core]
+[Mermaid Queen (Boss-level Monster)]
+[Level: 24]
+[Strength: 5000]
+[Agility: 6000]
+[Spirit: 5000]
+[Constitution: 6000]
+[Skills: Terrifying Scream, Tidal Wave, Queen's Lament]
 ```
 
-**Jiang Taotao**'s mouth twitched, hardly believing it, "Is it over just like that?"
-
-"It's over."
-
-**Lin Moyu** said as he leapt down, landing steadily after bouncing off the cavern wall. **Jiang Taotao** and the others were still dazed, unable to react. **Ning Yiyi** smiled brightly, happier the more amazing **Lin Moyu** was.
-
-> "Stop daydreaming, let's go."
-
-She said as she gracefully leapt down, light as a butterfly. Much more elegant than Lin Moyu. Jiang Taotao and the others finally snapped out of it and jumped down.
-
-Passing through the cavern, a sea of blue entered their view. Ahead was a magnificent palace. The Mermaid Queen's palace. All the foul odors had vanished without a trace. Instead, there was a faint fragrance here. The whole environment had changed, clean and tidy. From where they stood to the palace gates, patrols of guards were making rounds. Each patrol consisted of three mermaid soldiers. They wore armor and wielded tridents, looking formidable. No one used Detection, as it would attract their attention. These military-looking mermaid monsters weren't far apart. One wrong move could pull a large group.
-
-> "1, 2, 3..."
-
-> "Wow, there are 60 patrol teams, a total of 180 mermaid monsters."
-
-**Ning Yiyi** counted, sticking out her tongue. The number was a bit scary. **Jiang Taotao** added, "And they all look like enhanced elite monsters." Dealing with one such monster was difficult, three at once would be the limit. Based on **Jiang Taotao**'s experience, they would pull three monsters from a corner, clear them bit by bit. Gradually clearing through. It would be time-consuming and laborious, but safer.
-
-**Ning Yiyi** looked at **Lin Moyu**, "So many monsters, what do we do?"
-
-**Lin Moyu** was actually happy to see so many monsters. The more monsters, the better.
-
-> "Simple."
-
-As he spoke, 20 skeleton warriors had already charged out. The sudden appearance of the skeleton warriors immediately attracted the mermaid soldiers' attention. Team after team of soldiers chased after the skeleton warriors. Luring monsters? Was he trying to draw away so many monsters? That wasn't a bad idea. As the skeleton warriors attracted attention, **Lin Moyu**'s Detection followed.
+The Mermaid Queen's attributes were extremely high, surpassing the skeleton warriors in agility and constitution.
+Her strength and spirit were also very close to the skeleton warriors.
+After all, she was a level 24 dungeon boss, a leader-class monster.
+The skeleton warriors were only level 17, a full 7 levels lower.
+Jiang Taotao was also shocked seeing the Mermaid Queen's attributes.
+She swallowed, "Compared to other dungeons, the Mermaid Queen's attributes are higher."
+"Using normal tactics, it would take at least an hour to defeat her."
+By normal tactics, Jiang Taotao meant with a full team composition.
+Six people: one tank, two support, three damage dealers.
+That way they could slowly wear down the dungeon boss.
+But now...
+She couldn't estimate at all what would happen next.
+Lin Moyu's presence completely broke her existing knowledge.
+Could the gap between careers really be this large?
+She couldn't understand.
+The 20 skeleton warriors surrounded the Mermaid Queen, launching fierce attacks.
+The Mermaid Queen wielded a huge trident, constantly sweeping it around.
+Each time the skeleton warriors were knocked back, only to get up and attack again.
+Lin Moyu could sense the skeleton warriors were being injured by the Mermaid Queen's attacks.
+The Mermaid Queen's 5000 strength was enough to damage the skeleton warriors.
+And with 6000 constitution, the skeleton warriors' damage to her was greatly reduced.
+The skeleton warriors surrounding the Mermaid Queen gave the illusion of wolves attacking a lion.
+At this rate, it was hard to say if 20 skeleton warriors could defeat the Mermaid Queen.
+After several rounds of attacks, some skeleton warriors' bones began to crack.
+Their movements also started slowing.
+Jiang Taotao noticed this, "Duan Gao, buff us. Be ready to fight anytime."
+She planned to step in when the skeleton warriors couldn't hold on.
+Lin Moyu said softly, "No need."
+His palm glowed faintly.
+A huge red net fell from the sky.
+> Skill: Slow Curse!
+A red shackle symbol appeared above the Mermaid Queen's head, her speed halved.
+Her combat power sharply decreased.
+She sensed the curse and glowed, screaming again.
+> Skill: Tidal Wave!
+Azure light filled the space as huge waves surged forth, instantly scattering the skeleton warriors.
+The massive waves rose up, sweeping the skeleton warriors into the sky.
+The skeleton warriors spun in the huge waves, torn by the immense force.
+Several skeleton warriors were badly injured in the waves.
+Their bones shattered.
+Lin Moyu immediately recalled them.
+Jiang Taotao gripped her sword and shield tightly, feeling it would soon be her turn.
+As the skill ended and the waves disappeared, the skeleton warriors fell from the sky.
+At this moment, Lin Moyu pointed.
+Cold wind howled as a mass of black appeared.
+He had released all 88 remaining skeleton warriors.
+The skeleton warriors charged at the Mermaid Queen like lightning as soon as they appeared.
+"So many!"
+"How can there be so many summons?"
+"It's terrifying."
+Only now did they realize Lin Moyu hadn't released all his summons before.
+He had only used a portion.
+Jiang Taotao even wondered, if Lin Moyu was willing, could he easily eliminate all those mermaid monsters blocking the mountain path?
+Just a few of those big explosions would be enough.
+Nearly a hundred skeleton warriors surrounded and attacked the Mermaid Queen.
+In the blink of an eye, skeleton warriors covered the Mermaid Queen's entire body.
+They activated skills one after another, constantly striking the Mermaid Queen.
+The Mermaid Queen's skin split open as she screamed incessantly.
+She wildly swung her trident, her whole body thrashing about.
+Under the Slow Curse, her speed was halved. She couldn't shake off the skeleton warriors.
+Suddenly, crying sounds entered their ears.
+> Skill: Queen's Lament!
+The Mermaid Queen used her skill.
+Amidst the crying, Jiang Taotao and Ning Yiyi were affected again.
+Their pupils lost focus once more.
+Miao Yu quickly used Clarity.
+But this time Clarity had no effect.
+"It's not working. My level is too low, Clarity can't counter the boss's skill."
+Lin Moyu said softly, "It's fine."
+As long as he wasn't affected, it was fine.
+He held Ning Yiyi back while Miao Yu held Jiang Taotao.
+Lin Moyu's spirit was high enough to resist.
+The skeleton warriors were even less affected.
+They had no emotions, no pain, no fear.
+Chivalry was impossible for them.
+The skeleton warriors' blades never stopped for a second.
+With her skill ineffective, the Mermaid Queen attacked with her trident again.
+As her skill ended, Ning Yiyi and Jiang Taotao recovered.
+Both looked scared.
+The skill was too terrifying. They had no resistance at all.
+Azure light erupted again as huge waves rolled in.
+The waves swept up some skeleton warriors, but others clung tightly to the Mermaid Queen.
+They continued attacking with their other hand holding their blades.
+This time, the waves weren't very effective.
+The battle lasted a full three minutes.
+The Mermaid Queen finally fell with a last cry.
 
 ```
-[Mermaid Elite Soldier (Enhanced Elite Monster)]
-[Level: 22]
-[Strength: 2200]
-[Agility: 1400]
-[Spirit: 1000]
-[Constitution: 2400]
-[Skill: Stunning Sweep]
+[Killed Mermaid Queen, Experience +80000]
+[Obtained Silver-grade weapon: Mermaid Queen's Longsword]
+[Obtained Silver-grade weapon: Mermaid Queen's Staff]
+[Obtained Mermaid's Tear x1]
+[Mermaid Queen's Longsword: Silver-grade, Strength +50, Constitution +50, Warrior skill power +10%, usable after level 20]
+[Mermaid Queen's Staff: Silver-grade, Spirit +50, Constitution +50, Mage skill power +10%, usable after level 20]
 ```
 
-Seeing the mermaid elite soldiers' attributes, he had a grasp of the situation. Soon, all 180 mermaid elite soldiers were gathered by the skeleton warriors. Then the skeleton warriors ran straight back to **Lin Moyu**'s position, bringing the monsters with them. **Jiang Taotao**'s hair stood on end. What was **Lin Moyu** doing...
+Seeing the notifications, Jiang Taotao excitedly clenched her fists.
+Besides the Mermaid's Tear, they got two Silver-grade weapons.
+Much better attributes than Bronze-grade weapons.
+The 10% skill power boost would greatly increase combat power for various careers.
+Ning Yiyi jumped happily, "Yay, we completed the trial mission!"
+"We're one step closer to Creation God Academy!"
+Jiang Taotao smiled, "If we complete a few more trials and level up more, we'll definitely get into Creation God Academy."
+"We owe this to Lin Moyu. Without him, we probably couldn't have completed the trial."
+Miao Yu said softly, "That's right. Ling Zhen was the worst."
+"Don't mention that guy. We'll never team up with someone like that again."
+Jiang Taotao gritted her teeth, despising people like Ling Zhen the most.
+Lin Moyu calculated the time.
+About half an hour had passed since they entered the dungeon.
+The standoff outside might still be ongoing.
+Even if other teams entered the dungeon, they probably wouldn't clear it so quickly.
+"Yiyi, do you have a cooldown talisman?"
+Ning Yiyi's eyes sparkled, immediately understanding Lin Moyu's idea.
+She giggled, "Of course I do."
 
-The skeleton warriors stopped 60 meters from Lin Moyu, suddenly turning to unleash their skills. The mermaid elite soldiers also unleashed their skills simultaneously. Their tridents swept out glowing arcs.
+## Chapter 119: I'm the Tank, So That's How It Can Be Done
 
-**Skill: Berserk Strike**
-
-**Skill: Stunning Sweep**
-
-The two skills collided, skill light shooting into the sky, brilliant as fireworks. The skeleton warriors' attributes were too high. Especially when using skills, their attributes surpassed the mermaid elite soldiers several times over. In the skill collision, the skeleton warriors completely overwhelmed them. A mermaid elite soldier fell with a cry.
-
-> "Cover your ears," Lin Moyu said to Ning Yiyi.
-
-> "Oh." Ning Yiyi quickly covered her ears.
-
-**Jiang Taotao** and the others hadn't understood what was happening when a huge boom nearly knocked them over. Then several more booms followed.
-
-**Skill: Corpse Explosion!**
-
-After several thunderous explosions, everything fell silent. **Jiang Taotao** and the others were stunned by the flood of experience notifications.
-
-> "This..."
-> "My god, what just happened?"
-> "How is this possible, how did he do it..."
-> "What skill is this, a massive explosion? How is it so
+Though **Ning Yiyi** didn't understand, she still obediently followed instructions.
+Standing
