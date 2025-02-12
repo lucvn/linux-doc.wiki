@@ -1,4 +1,4 @@
-## Chapter 43: Lin Moyu's Side is Too Boring
+# Chapter 43: Lin Moyu's Side is Too Boring
 
 **Wang Zihao** chose Hell difficulty without hesitation. In his view, killing one monster on Hell difficulty was equivalent to killing 5 on Normal. Moreover, he had extreme confidence in his combat power.
 
@@ -76,13 +76,13 @@ A light orb appeared in front of **Lin Moyu**. The orb rotated in the air, looki
 
 **[Worf Beastman Warrior (Elite)]**
 
-```markdown
-- **Level:** 13
-- **Strength:** 500
-- **Agility:** 300
-- **Spirit:** 150
-- **Constitution:** 400
-```
+| Attribute     | Value  |
+| ------------- | ------ |
+| **Level**     | 13     |
+| **Strength**  | 500    |
+| **Agility**   | 300    |
+| **Spirit**    | 150    |
+| **Constitution** | 400 |
 
 These attributes... Very weak. Much weaker than Nightmare difficulty monsters in the West Sea Mine dungeon.
 
