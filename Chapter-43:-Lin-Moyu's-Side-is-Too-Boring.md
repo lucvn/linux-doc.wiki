@@ -2,6 +2,39 @@ Since you requested some formatting changes, here's your text with the adjustmen
 
 ## Chapter 69: Completing the Trial, Never Teaming Up Again
 
+Sure! Here’s the entire formatted information in markdown for you to copy:
+
+```
+**Killed Mermaid Queen**
+
+Experience:           +80000
+```
+
+```
+**Obtained Silver-grade weapon: Mermaid Queen's Longsword**
+
+Strength:             +50
+Constitution:         +50
+Warrior skill power:  +10%
+Usable after level 20
+```
+
+```
+**Obtained Silver-grade weapon: Mermaid Queen's Staff**
+
+Spirit:               +50
+Constitution:         +50
+Mage skill power:     +10%
+Usable after level 20
+```
+
+```
+**Obtained Mermaid's Tear**
+
+Quantity:             x1
+```
+
+
 The gates of the Mermaid Queen's palace opened.
 A strange aura swept out.
 Azure light enveloped the space.
