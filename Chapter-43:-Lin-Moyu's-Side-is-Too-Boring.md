@@ -82,3 +82,31 @@ A light orb appeared in front of **Lin Moyu**. The orb rotated in the air, looki
 - **Agility:** 300
 - **Spirit:** 150
 - **Constitution:** 400
+```
+
+These attributes... Very weak. Much weaker than Nightmare difficulty monsters in the West Sea Mine dungeon.
+
+**Lin Moyu** immediately understood. After all, this was an exam, meant to accommodate most people. If monsters were too strong, it would lead to mass elimination. That would defeat the purpose of the exam. The exam's goal wasn't to eliminate candidates, but to select outstanding talents.
+
+The skeleton warrior's blade had already fallen on the Worf Beastman. Flesh torn open. With just one slash, the Worf Beastman was near death. As the Worf Beastman tried to counterattack, a second slash fell. The Worf Beastman died miserably.
+
+> "Two slashes."
+
+**Lin Moyu** observed, then summoned another skeleton warrior with a point of his finger. The two skeleton warriors guarded the light orb, waiting for monsters to appear. Five seconds later, a second Worf Beastman appeared. The two skeleton warriors immediately attacked, killing it instantly.
+
+> "Too simple."
+
+After several rounds, he understood that 5 seconds after killing a monster, another would appear. This round tested each career's sustained combat ability.
+
+The examiners were stunned.
+
+> "How are **Lin Moyu**'s summons so strong?"
+> "Stronger than any summoner's we've seen before."
+> "And he has two of them."
+> "This career... is amazing."
+
+Strong skills and powerful summons. This career was going to be incredible.
+
+**Lin Moyu**'s side was too boring. Two skeleton warriors guarded the orb, killing monsters as they appeared, not lasting 0.5 seconds. The examiners didn't want to watch anymore and turned to observe other candidates.
+
+**Xia Xue** gripped her staff, casting spells. She chose Normal difficulty, so the monsters weren't strong. Basically two skills could kill one. She constantly adjusted her skill intensity, trying to minimize spirit power consumption. Though somewhat monotonous, it was much more interesting than **Lin Moyu**'s side.
