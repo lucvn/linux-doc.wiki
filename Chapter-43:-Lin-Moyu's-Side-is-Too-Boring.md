@@ -81,6 +81,7 @@ After exchanging a few words with Zhang Qian, Lu Yun walked back. He took out a 
 Xu Da responded and walked into the transition magic array with some trepidation. The array rumbled into operation, accompanied by a burst of brilliant light, and Xu Da's transition was complete.
 
 | [Lifestyle Career]     | [Farmer]   |
+| [Lifestyle Career]     | [Farmer]   |
 
 Xu Da's face paled slightly, not expecting to become a farmer.
 
