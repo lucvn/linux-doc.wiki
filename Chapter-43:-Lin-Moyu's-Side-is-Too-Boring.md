@@ -1,4 +1,4 @@
-# Chapter 43: Lin Moyu's Side is Too Boring
+## Chapter 43: Lin Moyu's Side is Too Boring
 
 **Wang Zihao** chose Hell difficulty without hesitation. In his view, killing one monster on Hell difficulty was equivalent to killing 5 on Normal. Moreover, he had extreme confidence in his combat power.
 
