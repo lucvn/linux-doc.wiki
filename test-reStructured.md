@@ -1,5 +1,4 @@
-Chapter 1: The Career Transition Ceremony Begins
-================================================
+# Chapter 1: The Career Transition Ceremony Begins
 
 In the Divine Summer Empire, Jiangning Province, West Sea City.
 
@@ -9,11 +8,11 @@ Today, over 100 third-year high school students at West Sea First High School we
 
 The students sat upright, listening attentively to Principal Lu Yun's speech.
 
-``Students, after three years of study, you have all learned and mastered the theoretical knowledge about career professionals,'' Principal Lu Yun began.
+"Students, after three years of study, you have all learned and mastered the theoretical knowledge about career professionals," Principal Lu Yun began.
 
-``Today is the day of your career transition, a day that will determine your future lives.''
+"Today is the day of your career transition, a day that will determine your future lives."
 
-``I won't say much more, but I hope that each of you can reach the heights of student Su Qianxing and become pillars of our human race.''
+"I won't say much more, but I hope that each of you can reach the heights of student Su Qianxing and become pillars of our human race."
 
 The Su Qianxing mentioned by Lu Yun was once a student at First High School who transitioned into a Holy Mage and is currently a powerful figure at level 80.
 
@@ -51,7 +50,7 @@ There were trash combat professionals and god-tier support professionals.
 
 As a beam of light shot into the sky, the transition magic array was fully set up.
 
-Lu Yun waved his hand, ``Follow me, let's go!''
+Lu Yun waved his hand, "Follow me, let's go!"
 
 He led the more than 100 third-year students towards the playground.
 
@@ -65,11 +64,11 @@ Others who excelled in their studies only became lifestyle professionals.
 
 Although he and Xia Xue were known as the two geniuses of First High, what career he would actually transition into would only be known once he entered the array.
 
-A hand patted his shoulder, and Gao Yang approached with a smile, ``What career do you want to transition into the most?''
+A hand patted his shoulder, and Gao Yang approached with a smile, "What career do you want to transition into the most?"
 
 Lin Moyu looked at him and shook his head without answering.
 
-Gao Yang continued smiling, ``Come on, tell me. It doesn't hurt to say. Let me tell you, I want to become a knight the most. Look at my tall and strong build, I'd definitely look imposing as a knight, and I could protect girls too.''
+Gao Yang continued smiling, "Come on, tell me. It doesn't hurt to say. Let me tell you, I want to become a knight the most. Look at my tall and strong build, I'd definitely look imposing as a knight, and I could protect girls too."
 
 His physique was indeed suitable for the knight career.
 
@@ -87,29 +86,29 @@ Many people thought Lin Moyu was strange.
 
 After saying a few more words, Gao Yang went to talk to others.
 
-Someone pulled Gao Yang aside, ``What were you talking to the mute about? He won't answer you anyway.''
+Someone pulled Gao Yang aside, "What were you talking to the mute about? He won't answer you anyway."
 
-``Yeah, just because his grades are a bit better, what's so great about that?''
+"Yeah, just because his grades are a bit better, what's so great about that?"
 
-``We don't even know what career he'll transition into today. It might just be a lifestyle career.''
+"We don't even know what career he'll transition into today. It might just be a lifestyle career."
 
 The group chatted among themselves. Lin Moyu wasn't very popular among his classmates, with many thinking he was too cold and arrogant.
 
 They thought he looked down on others because of his good grades.
 
-Gao Yang smiled and said, ``Actually, Moyu just doesn't like talking much.''
+Gao Yang smiled and said, "Actually, Moyu just doesn't like talking much."
 
 Unfortunately, no one believed him.
 
 Lin Moyu wouldn't bother to explain. There was no need.
 
-The group arrived in front of the magic array. Lu Yun stepped forward and respectfully addressed an elderly man, ``Master Zhang, thank you for your trouble today.''
+The group arrived in front of the magic array. Lu Yun stepped forward and respectfully addressed an elderly man, "Master Zhang, thank you for your trouble today."
 
-Master Zhang shook his head, ``It's what I should do.''
+Master Zhang shook his head, "It's what I should do."
 
 Master Zhang didn't hide his personal information, which was visible to everyone.
 
-[Zhang Qian, Level 52, Array Master.]
+**[Zhang Qian, Level 52, Array Master.]**
 
 Lin Moyu was slightly surprised. An Array Master, and at such a high level of 52.
 
@@ -119,22 +118,22 @@ Array Masters were highly sought after on the battlefield. Once they set up an a
 
 After exchanging a few words with Zhang Qian, Lu Yun walked back.
 
-He took out a list and looked at the students, ``Next, I'll call out names, and those students will enter the transition magic array.''
+He took out a list and looked at the students, "Next, I'll call out names, and those students will enter the transition magic array."
 
-``We've taught you everything you need to know, and you all understand it. Don't be nervous, just relax.''
+"We've taught you everything you need to know, and you all understand it. Don't be nervous, just relax."
 
-``First, Xu Da!''
+"First, Xu Da!"
 
 Xu Da responded and walked into the transition magic array with some trepidation.
 
 The array rumbled into operation, accompanied by a burst of brilliant light, and Xu Da's transition was complete.
 
-[Lifestyle Career: Farmer]
+**[Lifestyle Career: Farmer]**
 
 Xu Da's face paled slightly, not expecting to become a farmer.
 
-``Xu Da became a farmer.''
+"Xu Da became a farmer."
 
-``Being a farmer is fine too. If he can upgrade to become a Great Farming Artisan or even a Saint Farming Artisan in the future, it's still a good career.''
+"Being a farmer is fine too. If he can upgrade to become a Great Farming Artisan or even a Saint Farming Artisan in the future, it's still a good career."
 
-``Yes, among lifestyle careers, farmer isn't bad at all.''
+"Yes, among lifestyle careers, farmer isn't bad at all."
